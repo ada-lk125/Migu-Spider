@@ -1,0 +1,35 @@
+﻿赛季,主队编号,客队编号,原比分,采用比分,来源,原因,日期
+1934/1935,630,681,2:1,0:0,https://www.transfermarkt.us/racing-club-santander_donostia-fc/index/spielbericht/2419588,逐场替代来源和最终表各字段一致,1934-12-01
+1940/1941,142,13,1:1,0:0,https://www.transfermarkt.us/zaragoza-cf_athletic-aviacion/index/spielbericht/2419295,逐场替代来源和最终表各字段一致,1941-02-01
+1940/1941,714,142,3:0,0:0,https://www.transfermarkt.us/rcd-espanol_zaragoza-cf/index/spielbericht/2419300,逐场替代来源和最终表各字段一致,1941-02-08
+1943/1944,681,13,2:0,0:0,https://www.transfermarkt.us/real-sociedad_atletico-aviacion/index/spielbericht/2418718,逐场替代来源和最终表各字段一致,1943-12-11
+1967/1968,621,11422,1:1,0:0,https://www.transfermarkt.us/athletic-bilbao_cd-sabadell-cf/index/spielbericht/2409863,逐场替代来源和最终表各字段一致,1968-04-27
+1968/1969,621,897,2:3,0:0,https://www.transfermarkt.us/athletic-bilbao_rc-deportivo-coruna/index/spielbericht/2409431,逐场替代来源和最终表各字段一致,1968-10-19
+1976/1977,1087,418,0:1,0:0,https://www.transfermarkt.us/ud-salamanca_real-madrid/index/spielbericht/2407072,逐场替代来源和最终表各字段一致,1976-09-04
+1987/1988,1049,2687,1:1,0:1,https://www.transfermarkt.us/valencia-cf_cadiz-cf/index/spielbericht/2404268,逐场替代来源和最终表各字段一致,1988-04-23
+1988/1989,236,2448,1:0,0:0,https://www.transfermarkt.us/cd-logrones_sporting-gijon/index/spielbericht/2318805,逐场替代来源和最终表各字段一致,1989-04-01
+1993/1994,3239,648,1:1,0:0,https://www.transfermarkt.us/ue-lleida_cd-tenerife/index/spielbericht/2348914,逐场替代来源和最终表各字段一致,1994-01-22
+1993/1994,648,366,0:2,0:0,https://www.transfermarkt.us/cd-tenerife_real-valladolid-deportivo/index/spielbericht/2349044,逐场替代来源和最终表各字段一致,1994-04-09
+2004/2005,331,1532,4:2,3:2,https://github.com/Jack-Tilley/es-espana,逐场替代来源和最终表各字段一致,2004-10-17
+2007/2008,714,3302,1:3,1:2,https://www.transfermarkt.us/rcd-espanyol-barcelona_ud-almeria/index/spielbericht/79155,逐场替代来源和最终表各字段一致,2008-05-18
+1969/1970,621,,43:20,44:20,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1969/1970,1531,,32:43,32:44,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1970/1971,621,,38:30,40:31,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1970/1971,118067,,26:30,27:32,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1971/1972,150,,24:44,25:45,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1971/1972,368,,34:44,35:45,https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=71,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+2021/2022,418,,81:32,80:31,https://www.lotto-bw.de/imperia/md/gluexmagazin-nr33-16-08-2022.pdf#page=11,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+2021/2022,367,,40:51,39:50,https://www.lotto-bw.de/imperia/md/gluexmagazin-nr33-16-08-2022.pdf#page=11,积分终表进失球；正式档案或同期刊物与逐场重算一致；原 Transfermarkt 字段留存,
+1979/1980,118067,1087,缺场；BDFutbol 列行政记录为 0:0,0:3,https://126goals.com/historiales/espana/temporadas/1979-80-primera | https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1979-80 | https://assets.laliga.com/assets/2019/12/17/originals/9a0f7782c1b200e81776eeb7be0ee540.pdf#page=72,恢复已举行的场上比分；西甲官方年报终表列萨拉曼卡34分，复算与客场3比0一致。保留最初纪律记录作对照。,1980-04-27
+1934/1935,630,681,0:0,2:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist2839.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1934-12-01
+1940/1941,142,13,0:0,1:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist3949.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1941-02-01
+1940/1941,714,142,0:0,3:0,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist3949.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1941-02-08
+1943/1944,681,13,0:0,2:0,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist3949.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1943-12-11
+1967/1968,621,11422,0:0,1:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist5969.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1968-04-27
+1968/1969,621,897,0:0,2:3,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist5969.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1968-10-19
+1976/1977,1087,418,0:0,0:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist6979.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1976-09-04
+1987/1988,1049,2687,0:1,1:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist7989.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1988-04-23
+1988/1989,236,2448,0:0,1:0,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist7989.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1989-04-01
+1993/1994,3239,648,0:0,1:1,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist8999.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1994-01-22
+1993/1994,648,366,0:0,0:2,https://github.com/jalapic/engsoccerdata/blob/master/data-raw/spain.csv | https://www.rsssf.org/tabless/spanhist8999.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,1994-04-09
+2007/2008,714,3302,1:2,1:3,https://elpais.com/diario/2008/05/19/deportes/1211148017_850215.html | https://www.rsssf.org/tabless/span08.html,重新对照独立结果档案与赛季终表，恢复比赛原比分,2008-05-18

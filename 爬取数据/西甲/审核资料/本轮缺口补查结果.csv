@@ -1,0 +1,91 @@
+﻿赛季,指标代码,状态,覆盖比赛数,赛季比赛数,取得实体数,采用来源,实际范围,补查轮次
+1973/1974,player_key_passes,部分核验,1,306,10,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+1973/1974,player_saves,部分核验,1,306,2,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+1973/1974,player_shots_on_target,部分核验,1,306,7,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+1973/1974,team_saves,部分核验,1,306,2,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+1973/1974,team_successful_clearances,部分核验,1,306,2,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+1973/1974,team_successful_interceptions,部分核验,1,306,2,https://github.com/hudl/open-data,StatsBomb公开样本覆盖1/306场；只计已取得场次，整季总值未知,首次补查
+2004/2005,player_key_passes,部分核验,7,380,34,https://github.com/hudl/open-data,StatsBomb公开样本覆盖7/380场；只计已取得场次，整季总值未知,首次补查
+2004/2005,team_successful_clearances,部分核验,7,380,7,https://github.com/hudl/open-data,StatsBomb公开样本覆盖7/380场；只计已取得场次，整季总值未知,首次补查
+2004/2005,team_successful_interceptions,部分核验,7,380,7,https://github.com/hudl/open-data,StatsBomb公开样本覆盖7/380场；只计已取得场次，整季总值未知,首次补查
+2005/2006,player_key_passes,部分核验,17,380,76,https://github.com/hudl/open-data,StatsBomb公开样本覆盖17/380场；只计已取得场次，整季总值未知,首次补查
+2005/2006,team_successful_interceptions,部分核验,17,380,17,https://github.com/hudl/open-data,StatsBomb公开样本覆盖17/380场；只计已取得场次，整季总值未知,首次补查
+2006/2007,player_key_passes,部分核验,26,380,127,https://github.com/hudl/open-data,StatsBomb公开样本覆盖26/380场；只计已取得场次，整季总值未知,首次补查
+2006/2007,team_successful_interceptions,部分核验,26,380,20,https://github.com/hudl/open-data,StatsBomb公开样本覆盖26/380场；只计已取得场次，整季总值未知,首次补查
+2007/2008,player_key_passes,部分核验,27,380,144,https://github.com/hudl/open-data,StatsBomb公开样本覆盖27/380场；只计已取得场次，整季总值未知,首次补查
+2007/2008,team_successful_interceptions,部分核验,27,380,20,https://github.com/hudl/open-data,StatsBomb公开样本覆盖27/380场；只计已取得场次，整季总值未知,首次补查
+2008/2009,player_key_passes,部分核验,31,380,104,https://github.com/hudl/open-data,StatsBomb公开样本覆盖31/380场；只计已取得场次，整季总值未知,首次补查
+2008/2009,team_successful_interceptions,部分核验,31,380,19,https://github.com/hudl/open-data,StatsBomb公开样本覆盖31/380场；只计已取得场次，整季总值未知,首次补查
+2009/2010,player_key_passes,部分核验,35,380,144,https://github.com/hudl/open-data,StatsBomb公开样本覆盖35/380场；只计已取得场次，整季总值未知,首次补查
+2009/2010,team_successful_interceptions,部分核验,35,380,20,https://github.com/hudl/open-data,StatsBomb公开样本覆盖35/380场；只计已取得场次，整季总值未知,首次补查
+1999/2000,player_saves,部分核验,,380,3,https://fbref.com/en/squads/53a2f082/1999-2000/Real-Madrid-Stats,FBref 搜索索引可核3个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+1999/2000,team_saves,部分核验,,380,2,https://fbref.com/en/squads/53a2f082/1999-2000/Real-Madrid-Stats,FBref 搜索索引可核2个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2000/2001,player_saves,部分核验,,380,2,https://fbref.com/en/squads/53a2f082/2000-2001/Real-Madrid-Stats,FBref 搜索索引可核2个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2000/2001,team_saves,部分核验,,380,3,https://fbref.com/en/squads/53a2f082/2000-2001/Real-Madrid-Stats,FBref 搜索索引可核3个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2001/2002,player_saves,部分核验,,380,4,https://fbref.com/en/squads/53a2f082/2001-2002/c12/Real-Madrid-Stats-La-Liga,FBref 搜索索引可核4个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2001/2002,team_saves,部分核验,,380,7,https://fbref.com/en/squads/53a2f082/2001-2002/c12/Real-Madrid-Stats-La-Liga,FBref 搜索索引可核7个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2002/2003,player_saves,部分核验,,380,2,https://fbref.com/en/squads/53a2f082/2002-2003/all_comps/Real-Madrid-Stats-All-Competitions,FBref 搜索索引可核2个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2002/2003,team_saves,部分核验,,380,3,https://fbref.com/en/squads/53a2f082/2002-2003/all_comps/Real-Madrid-Stats-All-Competitions,FBref 搜索索引可核3个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2003/2004,player_saves,部分核验,,380,3,https://fbref.com/en/squads/53a2f082/2003-2004/all_comps/Real-Madrid-Stats-All-Competitions,FBref 搜索索引可核3个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2003/2004,player_shots_on_target,部分核验,,380,3,https://fbref.com/en/squads/53a2f082/2003-2004/all_comps/Real-Madrid-Stats-All-Competitions,FBref 搜索索引可核3个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+2003/2004,team_saves,部分核验,,380,2,https://fbref.com/en/squads/53a2f082/2003-2004/all_comps/Real-Madrid-Stats-All-Competitions,FBref 搜索索引可核2个实体的西甲赛季总值；未取得完整榜单与逐场明细,首次补查
+1953/1954,player_assists,部分核验,1,240,2,https://patrimoniodigital.castillalamancha.es/bidicam/en/catalogo_imagenes/grupo.do?path=1553427#page=5,战报明确记载的事件，涉及1/240场；为已证次数下限，该场完整统计与整季总值未知,首次补查
+1954/1955,player_assists,部分核验,1,240,2,https://hemeroteca-paginas.lavanguardia.com/LVE07/HEM/1954/09/28/LVG19540928-025.pdf#page=1,战报明确记载的事件，涉及1/240场；为已证次数下限，该场完整统计与整季总值未知,首次补查
+1972/1973,player_assists,部分核验,1,306,3,https://www.atleticodemadrid.com/atm/liga-1972-73,战报明确记载的事件，涉及1/306场；为已证次数下限，该场完整统计与整季总值未知,首次补查
+1972/1973,player_saves,部分核验,1,306,1,https://www.atleticodemadrid.com/atm/liga-1972-73,战报明确记载的事件，涉及1/306场；为已证次数下限，该场完整统计与整季总值未知,首次补查
+1972/1973,team_saves,部分核验,1,306,1,https://www.atleticodemadrid.com/atm/liga-1972-73,战报明确记载的事件，涉及1/306场；为已证次数下限，该场完整统计与整季总值未知,首次补查
+2000/2001,team_possession,部分核验,,380,11,https://www.researchgate.net/publication/330715973_EL_TIEMPO_DE_POSESION_COMO_VARIABLE_NO_DETERMINANTE_DEL_RESULTADO_EN_LOS_PARTIDOS_DE_FUTBOL,论文表0可定位11/20队。原文标为2001/2002，所取各队积分、进失球和排列逐一锁定在2000/2001，统计口径为全样本分钟加权,首次补查
+2004/2005,team_possession,部分核验,1,380,2,https://sportsci.sportsci.org/2016/WCPASabstracts/CarlosLago.pdf#page=8,实际覆盖1/380场。公开研究讲稿提供整场控球率，各球队整季值未知,首次补查
+1931/1932,player_assists,部分核验,1,90,2,https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001110093#page=6,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1931/1932,player_key_passes,部分核验,1,90,1,https://hemeroteca-paginas.mundodeportivo.com/EMD02/HEM/1931/12/28/MD19311228-003.pdf#page=1,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1931/1932,player_saves,部分核验,1,90,1,https://liburutegibiltegi.bizkaia.eus/bitstream/id/70545/b11274396_1931_12_22.pdf#page=3,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1931/1932,player_shots_on_target,部分核验,1,90,1,https://liburutegibiltegi.bizkaia.eus/bitstream/id/70545/b11274396_1931_12_22.pdf#page=3,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1931/1932,team_saves,部分核验,1,90,1,https://liburutegibiltegi.bizkaia.eus/bitstream/id/70545/b11274396_1931_12_22.pdf#page=3,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1931/1932,team_successful_clearances,部分核验,1,90,1,https://liburutegibiltegi.bizkaia.eus/bitstream/id/70545/b11274396_1931_12_22.pdf#page=3,部分事件，涉及1/90场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1960/1961,player_saves,部分核验,1,240,1,https://www.lavanguardia.com/20150419/54430027044/le-han-parado-un-penalti-a-kubala-xavier-g-luque.html?facet=amp,部分事件，涉及1/240场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1960/1961,player_shots_on_target,部分核验,1,240,1,https://www.lavanguardia.com/20150419/54430027044/le-han-parado-un-penalti-a-kubala-xavier-g-luque.html?facet=amp,部分事件，涉及1/240场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1960/1961,team_saves,部分核验,1,240,1,https://www.lavanguardia.com/20150419/54430027044/le-han-parado-un-penalti-a-kubala-xavier-g-luque.html?facet=amp,部分事件，涉及1/240场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1975/1976,player_assists,部分核验,1,306,1,https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20250412/1002443436/primer-gol-tente-sanchez-encajo-valencia.html?facet=amp,部分事件，涉及1/306场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1977/1978,player_saves,部分核验,1,306,1,https://hemeroteca-paginas.mundodeportivo.com/EMD01/HEM/1978/02/27/MD19780227-006.pdf#page=1,部分事件，涉及1/306场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1977/1978,team_saves,部分核验,1,306,1,https://hemeroteca-paginas.mundodeportivo.com/EMD01/HEM/1978/02/27/MD19780227-006.pdf#page=1,部分事件，涉及1/306场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1979/1980,player_assists,部分核验,1,305,2,https://ligashistoricas.blogspot.com/search/label/Santillana,部分事件，涉及1/305场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1979/1980,player_saves,部分核验,1,305,1,https://elpais.com/diario/1979/09/11/deportes/305848809_850215.html,部分事件，涉及1/305场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1979/1980,player_shots_on_target,部分核验,1,305,1,https://elpais.com/diario/1979/09/11/deportes/305848809_850215.html,部分事件，涉及1/305场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1979/1980,team_saves,部分核验,1,305,1,https://elpais.com/diario/1979/09/11/deportes/305848809_850215.html,部分事件，涉及1/305场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1989/1990,player_saves,部分核验,3,380,2,https://www.transfermarkt.us/jose-manuel-ochotorena/elfmeterstatistik/spieler/255175,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1989/1990,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/jose-manuel-ochotorena/elfmeterstatistik/spieler/255175,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1989/1990,team_saves,部分核验,3,380,2,https://www.transfermarkt.us/jose-manuel-ochotorena/elfmeterstatistik/spieler/255175,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1990/1991,player_saves,部分核验,3,380,2,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1990/1991,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1990/1991,team_saves,部分核验,3,380,2,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1991/1992,player_saves,部分核验,3,380,2,https://www.transfermarkt.us/juan-carlos-unzue/elfmeterstatistik/spieler/7722,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1991/1992,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/juan-carlos-unzue/elfmeterstatistik/spieler/7722,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1991/1992,team_saves,部分核验,3,380,2,https://www.transfermarkt.us/juan-carlos-unzue/elfmeterstatistik/spieler/7722,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1992/1993,player_saves,部分核验,1,380,1,https://www.transfermarkt.us/jose-manuel-sempere/elfmeterstatistik/spieler/283002,部分事件，涉及1/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1992/1993,player_shots_on_target,部分核验,1,380,1,https://www.transfermarkt.us/jose-manuel-sempere/elfmeterstatistik/spieler/283002,部分事件，涉及1/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1992/1993,team_saves,部分核验,1,380,1,https://www.transfermarkt.us/jose-manuel-sempere/elfmeterstatistik/spieler/283002,部分事件，涉及1/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1993/1994,player_saves,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1993/1994,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1993/1994,team_saves,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1994/1995,player_saves,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1994/1995,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1994/1995,team_saves,部分核验,3,380,3,https://www.transfermarkt.us/andoni-zubizarreta/elfmeterstatistik/spieler/8117,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1995/1996,player_saves,部分核验,2,462,2,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及2/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1995/1996,player_shots_on_target,部分核验,2,462,1,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及2/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1995/1996,team_saves,部分核验,2,462,1,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及2/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1996/1997,player_saves,部分核验,1,462,1,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及1/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1996/1997,player_shots_on_target,部分核验,1,462,1,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及1/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1996/1997,team_saves,部分核验,1,462,1,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及1/462场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1997/1998,player_saves,部分核验,3,380,3,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1997/1998,player_shots_on_target,部分核验,3,380,3,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1997/1998,team_saves,部分核验,3,380,3,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及3/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1998/1999,player_saves,部分核验,4,380,4,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及4/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1998/1999,player_shots_on_target,部分核验,4,380,4,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及4/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1998/1999,team_saves,部分核验,4,380,4,https://www.transfermarkt.us/bodo-illgner/elfmeterstatistik/spieler/24474,部分事件，涉及4/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1998/1999,team_successful_interceptions,部分核验,1,380,1,https://www.ultimahora.es/deportes/otros-deportes/1999/05/31/960811/mallorca-cae-bernabeu-partido-marcado-por-mal-arbitraje.html,部分事件，涉及1/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+1999/2000,player_shots_on_target,部分核验,2,380,2,https://www.transfermarkt.us/jacques-songoo/elfmeterstatistik/spieler/102615,部分事件，涉及2/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+2000/2001,player_shots_on_target,部分核验,1,380,1,https://www.transfermarkt.us/julen-lopetegui/elfmeterstatistik/spieler/101570,部分事件，涉及1/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+2001/2002,player_shots_on_target,部分核验,5,380,5,https://www.transfermarkt.us/julen-lopetegui/elfmeterstatistik/spieler/101570,部分事件，涉及5/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+2002/2003,player_shots_on_target,部分核验,2,380,2,https://www.transfermarkt.us/santiago-canizares/elfmeterstatistik/spieler/7562,部分事件，涉及2/380场。已证次数为下限，按取得且口径明确的事件计，未覆盖场次的整季总值未知。,再次补查
+2002/2003,team_possession,部分核验,38,380,20,https://www.infoatleti.es/partido/20020901,Infoatleti公开马竞对手场次，覆盖38/380场。马竞两季均覆盖其全部38场联赛，对手只含与马竞交手的比赛。,再次补查
+2003/2004,team_possession,部分核验,38,380,20,https://www.infoatleti.es/partido/20030831,Infoatleti公开马竞对手场次，覆盖38/380场。马竞两季均覆盖其全部38场联赛，对手只含与马竞交手的比赛。,再次补查

@@ -1,0 +1,6 @@
+﻿scope,metric,raw_field,relation,decision,evidence
+英超 2006/2007–2018/2019,球员关键传球,total_att_assist; goal_assist,field_semantics,total_att_assist 为包括助攻的创造机会。先关联当季同源 goal_assist 再相减。它与 Key Pass 标签相似，录入使用原字段名。,https://www.statsperform.com/opta-event-definitions/ | https://www.premierleague.com/en/news/1224239 | https://www.fotmob.com/leagues/47/stats/season/12776/players/total_att_assist/premier-league
+五大联赛 2017/2018,球员关键传球,Wyscout 302; Openplay key_passes - assists,definition_differs,Wyscout 旧标签要求明确得分机会。Openplay 是可关联射门的前序事件，扣除该来源记录的进球助攻后再对照。,https://dataglossary.wyscout.com/key_pass/ | https://github.com/nlbair/openplay/releases/download/data-v0.1.0
+英超 2006/2007–2012/2013,球队扑救,teams/saves; players/saves + teams=ID,incomplete_endpoint,直榜数量不足或联赛合计偏低，采用按当场球队切分的球员榜。逐人核对各队加总与全季值，并保留直榜差异。,https://www.premierleague.com/en/stats/clarification
+英超 1992/1993–2005/2006,四项历史技术统计,赛季端点及历史点球汇总,public_coverage_break,官网公开说明列出 2006/2007 的详细统计起点。早期端点实查部分有残片，具体范围逐季登记。未证实为赛事规则变动。,https://www.premierleague.com/en/stats/clarification
+英超与其他四联赛,球员射正、球员及球队扑救,ontarget_scoring_att; saves; shots_on_target,direct_or_replay,Opta 射正区分末位防守者阻挡。一脚击中门框而未进球通常不计射正；扑救使用门将扑救字段，点球大战排除。Openplay 的未封堵被扑射门定义留作对照。,https://www.statsperform.com/opta-event-definitions/ | https://github.com/nlbair/openplay/releases/download/data-v0.1.0

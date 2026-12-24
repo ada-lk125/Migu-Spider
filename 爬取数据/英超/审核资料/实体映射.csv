@@ -1,0 +1,1567 @@
+﻿league,season,subject,entity_id,entity,source_ids,internal_id,mapping_status
+EPL,1992/1993,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-024,Nottingham Forest,fjelstul:T-024,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-026,Sheffield United,fjelstul:T-026,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-056,Oldham Athletic,fjelstul:T-056,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-112,Ipswich Town,fjelstul:T-112,,待内部匹配
+EPL,1992/1993,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-026,Sheffield United,fjelstul:T-026,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-056,Oldham Athletic,fjelstul:T-056,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-084,Swindon Town,fjelstul:T-084,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-112,Ipswich Town,fjelstul:T-112,,待内部匹配
+EPL,1993/1994,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-024,Nottingham Forest,fjelstul:T-024,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-112,Ipswich Town,fjelstul:T-112,,待内部匹配
+EPL,1994/1995,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-024,Nottingham Forest,fjelstul:T-024,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1995/1996,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-024,Nottingham Forest,fjelstul:T-024,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1996/1997,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-041,Barnsley,fjelstul:T-041,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1997/1998,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-024,Nottingham Forest,fjelstul:T-024,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,1998/1999,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-027,Sheffield Wednesday,fjelstul:T-027,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-050,Bradford City,fjelstul:T-050,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-085,Watford,fjelstul:T-085,,待内部匹配
+EPL,1999/2000,team,fjelstul:T-121,Wimbledon,fjelstul:T-121,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-050,Bradford City,fjelstul:T-050,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-060,Coventry City,fjelstul:T-060,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2000/2001,team,fjelstul:T-112,Ipswich Town,fjelstul:T-112,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2001/2002,team,fjelstul:T-112,Ipswich Town,fjelstul:T-112,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2002/2003,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-012,Wolverhampton Wanderers,fjelstul:T-012,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-071,Leeds United,fjelstul:T-071,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2003/2004,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2004/2005,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2005/2006,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-026,Sheffield United,fjelstul:T-026,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-080,Reading,fjelstul:T-080,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-085,Watford,fjelstul:T-085,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-090,Charlton Athletic,fjelstul:T-090,,待内部匹配
+EPL,2006/2007,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-006,Derby County,fjelstul:T-006,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-080,Reading,fjelstul:T-080,,待内部匹配
+EPL,2007/2008,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-052,Hull City,fjelstul:T-052,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2008/2009,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-005,Burnley,fjelstul:T-005,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-012,Wolverhampton Wanderers,fjelstul:T-012,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-052,Hull City,fjelstul:T-052,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-078,Portsmouth,fjelstul:T-078,,待内部匹配
+EPL,2009/2010,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-012,Wolverhampton Wanderers,fjelstul:T-012,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-015,Birmingham City,fjelstul:T-015,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-038,Blackpool,fjelstul:T-038,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2010/2011,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-003,Blackburn Rovers,fjelstul:T-003,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-004,Bolton Wanderers,fjelstul:T-004,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-012,Wolverhampton Wanderers,fjelstul:T-012,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2011/2012,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-080,Reading,fjelstul:T-080,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2012/2013,team,fjelstul:T-122,Wigan Athletic,fjelstul:T-122,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-052,Hull City,fjelstul:T-052,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-055,Fulham,fjelstul:T-055,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-067,Cardiff City,fjelstul:T-067,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2013/2014,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-005,Burnley,fjelstul:T-005,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-052,Hull City,fjelstul:T-052,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-079,Queens Park Rangers,fjelstul:T-079,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2014/2015,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-002,Aston Villa,fjelstul:T-002,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-032,Newcastle United,fjelstul:T-032,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-076,Norwich City,fjelstul:T-076,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-085,Watford,fjelstul:T-085,,待内部匹配
+EPL,2015/2016,team,fjelstul:T-102,Bournemouth,fjelstul:T-102,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-005,Burnley,fjelstul:T-005,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-007,Everton,fjelstul:T-007,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-010,Stoke City,fjelstul:T-010,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-013,Sunderland,fjelstul:T-013,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-021,Manchester City,fjelstul:T-021,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-022,Manchester United,fjelstul:T-022,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-029,Arsenal,fjelstul:T-029,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-030,Liverpool,fjelstul:T-030,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-036,Leicester City,fjelstul:T-036,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-045,Middlesbrough,fjelstul:T-045,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-051,Chelsea,fjelstul:T-051,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-052,Hull City,fjelstul:T-052,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-063,West Ham United,fjelstul:T-063,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-081,Southampton,fjelstul:T-081,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-083,Swansea City,fjelstul:T-083,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-085,Watford,fjelstul:T-085,,待内部匹配
+EPL,2016/2017,team,fjelstul:T-102,Bournemouth,fjelstul:T-102,,待内部匹配
+EPL,2017/2018,player,wyscout:10108,Kevin Long,wyscout:10108,,待内部匹配
+EPL,2017/2018,player,wyscout:10131,Jordan Pickford,wyscout:10131,,待内部匹配
+EPL,2017/2018,player,wyscout:101652,Faustino Marcos Alberto Rojo,wyscout:101652,,待内部匹配
+EPL,2017/2018,player,wyscout:10252,Sam Clucas,wyscout:10252,,待内部匹配
+EPL,2017/2018,player,wyscout:104851,Martin Dúbravka,wyscout:104851,,待内部匹配
+EPL,2017/2018,player,wyscout:105333,Willian Borges da Silva,wyscout:105333,,待内部匹配
+EPL,2017/2018,player,wyscout:105338,Henrikh Mkhitaryan,wyscout:105338,,待内部匹配
+EPL,2017/2018,player,wyscout:105339,Fernando Luiz Rosa,wyscout:105339,,待内部匹配
+EPL,2017/2018,player,wyscout:10663,Andre Gray,wyscout:10663,,待内部匹配
+EPL,2017/2018,player,wyscout:107,Erik Pieters,wyscout:107,,待内部匹配
+EPL,2017/2018,player,wyscout:11066,Raheem Shaquille Sterling,wyscout:11066,,待内部匹配
+EPL,2017/2018,player,wyscout:11078,Tom Smith,wyscout:11078,,待内部匹配
+EPL,2017/2018,player,wyscout:11152,Moussa Sidi Yaya Dembélé,wyscout:11152,,待内部匹配
+EPL,2017/2018,player,wyscout:11294,Scott Arfield,wyscout:11294,,待内部匹配
+EPL,2017/2018,player,wyscout:116,Georginio Wijnaldum,wyscout:116,,待内部匹配
+EPL,2017/2018,player,wyscout:11669,Callum Wilson,wyscout:11669,,待内部匹配
+EPL,2017/2018,player,wyscout:119630,Islam Slimani,wyscout:119630,,待内部匹配
+EPL,2017/2018,player,wyscout:119951,Ahmed Hegazy,wyscout:119951,,待内部匹配
+EPL,2017/2018,player,wyscout:120,Jürgen Locadia,wyscout:120,,待内部匹配
+EPL,2017/2018,player,wyscout:120339,Mohamed Naser Elsayed Elneny,wyscout:120339,,待内部匹配
+EPL,2017/2018,player,wyscout:120353,Mohamed  Salah Ghaly,wyscout:120353,,待内部匹配
+EPL,2017/2018,player,wyscout:12242,Nick Pope,wyscout:12242,,待内部匹配
+EPL,2017/2018,player,wyscout:12536,Dwight Gayle,wyscout:12536,,待内部匹配
+EPL,2017/2018,player,wyscout:127537,Luka Milivojević,wyscout:127537,,待内部匹配
+EPL,2017/2018,player,wyscout:128214,Aleksandar Mitrović,wyscout:128214,,待内部匹配
+EPL,2017/2018,player,wyscout:12829,Jamie Vardy,wyscout:12829,,待内部匹配
+EPL,2017/2018,player,wyscout:134,Bruno Martins Indi,wyscout:134,,待内部匹配
+EPL,2017/2018,player,wyscout:134102,Nathan Aké,wyscout:134102,,待内部匹配
+EPL,2017/2018,player,wyscout:134294,Isaac Hayden,wyscout:134294,,待内部匹配
+EPL,2017/2018,player,wyscout:134351,Benik Afobe,wyscout:134351,,待内部匹配
+EPL,2017/2018,player,wyscout:134502,Aymeric  Laporte,wyscout:134502,,待内部匹配
+EPL,2017/2018,player,wyscout:13451,Connor Goldson,wyscout:13451,,待内部匹配
+EPL,2017/2018,player,wyscout:134513,Anthony Martial,wyscout:134513,,待内部匹配
+EPL,2017/2018,player,wyscout:13484,Bamidele Alli,wyscout:13484,,待内部匹配
+EPL,2017/2018,player,wyscout:135103,Andreas Christensen,wyscout:135103,,待内部匹配
+EPL,2017/2018,player,wyscout:135114,Pierre-Emile Højbjerg,wyscout:135114,,待内部匹配
+EPL,2017/2018,player,wyscout:136441,Ben Davies,wyscout:136441,,待内部匹配
+EPL,2017/2018,player,wyscout:145692,El-Hadji Baye Oumar Niasse,wyscout:145692,,待内部匹配
+EPL,2017/2018,player,wyscout:14688,Sebastian Prödl,wyscout:14688,,待内部匹配
+EPL,2017/2018,player,wyscout:14703,Marko Arnautović,wyscout:14703,,待内部匹配
+EPL,2017/2018,player,wyscout:14748,Antonio Rüdiger,wyscout:14748,,待内部匹配
+EPL,2017/2018,player,wyscout:14763,Shinji Okazaki,wyscout:14763,,待内部匹配
+EPL,2017/2018,player,wyscout:14796,Chris Löwe,wyscout:14796,,待内部匹配
+EPL,2017/2018,player,wyscout:14808,İlkay Gündoğan,wyscout:14808,,待内部匹配
+EPL,2017/2018,player,wyscout:14853,Christian Fuchs,wyscout:14853,,待内部匹配
+EPL,2017/2018,player,wyscout:14869,Sead Kolašinac,wyscout:14869,,待内部匹配
+EPL,2017/2018,player,wyscout:14870,Joël Andre Job Matip,wyscout:14870,,待内部匹配
+EPL,2017/2018,player,wyscout:14886,Muhamed Bešić,wyscout:14886,,待内部匹配
+EPL,2017/2018,player,wyscout:149019,Danny Simpson,wyscout:149019,,待内部匹配
+EPL,2017/2018,player,wyscout:14911,Heung-Min Son,wyscout:14911,,待内部匹配
+EPL,2017/2018,player,wyscout:15054,Mame Biram Diouf,wyscout:15054,,待内部匹配
+EPL,2017/2018,player,wyscout:15175,Loris Karius,wyscout:15175,,待内部匹配
+EPL,2017/2018,player,wyscout:15198,Jean-Eric Maxim Choupo-Moting,wyscout:15198,,待内部匹配
+EPL,2017/2018,player,wyscout:15526,Pascal Groß,wyscout:15526,,待内部匹配
+EPL,2017/2018,player,wyscout:15808,Roberto Firmino Barbosa de Oliveira,wyscout:15808,,待内部匹配
+EPL,2017/2018,player,wyscout:15823,Daniel Williams,wyscout:15823,,待内部匹配
+EPL,2017/2018,player,wyscout:160,Daryl Janmaat,wyscout:160,,待内部匹配
+EPL,2017/2018,player,wyscout:16122,Elias Kachunga,wyscout:16122,,待内部匹配
+EPL,2017/2018,player,wyscout:16436,Collin Quaner,wyscout:16436,,待内部匹配
+EPL,2017/2018,player,wyscout:167145,Héctor Bellerín Moruno,wyscout:167145,,待内部匹配
+EPL,2017/2018,player,wyscout:171283,Calum Chambers,wyscout:171283,,待内部匹配
+EPL,2017/2018,player,wyscout:173,Rajiv van La Parra,wyscout:173,,待内部匹配
+EPL,2017/2018,player,wyscout:179,Luciano Narsingh,wyscout:179,,待内部匹配
+EPL,2017/2018,player,wyscout:18550,Emre Can,wyscout:18550,,待内部匹配
+EPL,2017/2018,player,wyscout:189821,Marvin  Zeegelaar,wyscout:189821,,待内部匹配
+EPL,2017/2018,player,wyscout:192748,Matty James,wyscout:192748,,待内部匹配
+EPL,2017/2018,player,wyscout:20420,Zlatan Ibrahimović,wyscout:20420,,待内部匹配
+EPL,2017/2018,player,wyscout:20441,Erik Lamela,wyscout:20441,,待内部匹配
+EPL,2017/2018,player,wyscout:20505,Stefano Okaka Chuka,wyscout:20505,,待内部匹配
+EPL,2017/2018,player,wyscout:20593,Roberto Maximiliano Pereyra,wyscout:20593,,待内部匹配
+EPL,2017/2018,player,wyscout:20606,Sergio Germán Romero,wyscout:20606,,待内部匹配
+EPL,2017/2018,player,wyscout:20612,Shkodran Mustafi,wyscout:20612,,待内部匹配
+EPL,2017/2018,player,wyscout:20620,Pedro  Mba Obiang Avomo,wyscout:20620,,待内部匹配
+EPL,2017/2018,player,wyscout:207164,Papa Alioune N'Diaye,wyscout:207164,,待内部匹配
+EPL,2017/2018,player,wyscout:20855,Matias Ezequiel Schelotto,wyscout:20855,,待内部匹配
+EPL,2017/2018,player,wyscout:20857,Manolo Gabbiadini,wyscout:20857,,待内部匹配
+EPL,2017/2018,player,wyscout:210044,Eric  Dier,wyscout:210044,,待内部匹配
+EPL,2017/2018,player,wyscout:21100,Angelo Obinze Ogbonna,wyscout:21100,,待内部匹配
+EPL,2017/2018,player,wyscout:21160,Miguel Ángel Britos Cabrera,wyscout:21160,,待内部匹配
+EPL,2017/2018,player,wyscout:21164,Federico Fernández,wyscout:21164,,待内部匹配
+EPL,2017/2018,player,wyscout:21333,Yohan Benalouane,wyscout:21333,,待内部匹配
+EPL,2017/2018,player,wyscout:214654,Steve Mounié,wyscout:214654,,待内部匹配
+EPL,2017/2018,player,wyscout:215983,Sofiane Boufal,wyscout:215983,,待内部匹配
+EPL,2017/2018,player,wyscout:222220,Andrew Robertson,wyscout:222220,,待内部匹配
+EPL,2017/2018,player,wyscout:224206,Sam Byram,wyscout:224206,,待内部匹配
+EPL,2017/2018,player,wyscout:22889,Davide Zappacosta,wyscout:22889,,待内部匹配
+EPL,2017/2018,player,wyscout:230020,Alex Iwobi,wyscout:230020,,待内部匹配
+EPL,2017/2018,player,wyscout:230883,Ayoze Pérez Gutiérrez,wyscout:230883,,待内部匹配
+EPL,2017/2018,player,wyscout:235555,Ruben Loftus-Cheek,wyscout:235555,,待内部匹配
+EPL,2017/2018,player,wyscout:239411,Tyrone Mings,wyscout:239411,,待内部匹配
+EPL,2017/2018,player,wyscout:240032,Jan Bednarek,wyscout:240032,,待内部匹配
+EPL,2017/2018,player,wyscout:240070,Harry Winks,wyscout:240070,,待内部匹配
+EPL,2017/2018,player,wyscout:241564,Oleksandr Zinchenko,wyscout:241564,,待内部匹配
+EPL,2017/2018,player,wyscout:245364,Leroy Sané,wyscout:245364,,待内部匹配
+EPL,2017/2018,player,wyscout:245813,Lys Mousset,wyscout:245813,,待内部匹配
+EPL,2017/2018,player,wyscout:246866,Alfie Mawson,wyscout:246866,,待内部匹配
+EPL,2017/2018,player,wyscout:247248,Solly March,wyscout:247248,,待内部匹配
+EPL,2017/2018,player,wyscout:252365,DeAndre Yedlin,wyscout:252365,,待内部匹配
+EPL,2017/2018,player,wyscout:25381,Hugo Lloris,wyscout:25381,,待内部匹配
+EPL,2017/2018,player,wyscout:25393,Dejan Lovren,wyscout:25393,,待内部匹配
+EPL,2017/2018,player,wyscout:25413,Alexandre Lacazette,wyscout:25413,,待内部匹配
+EPL,2017/2018,player,wyscout:25415,Jérémy Pied,wyscout:25415,,待内部匹配
+EPL,2017/2018,player,wyscout:25430,Mamadou Sakho,wyscout:25430,,待内部匹配
+EPL,2017/2018,player,wyscout:254898,Robert Kenedy Nunes do Nascimento,wyscout:254898,,待内部匹配
+EPL,2017/2018,player,wyscout:25537,Grzegorz Krychowiak,wyscout:25537,,待内部匹配
+EPL,2017/2018,player,wyscout:25553,César Azpilicueta Tanco,wyscout:25553,,待内部匹配
+EPL,2017/2018,player,wyscout:25571,Jordan Ayew,wyscout:25571,,待内部匹配
+EPL,2017/2018,player,wyscout:25572,André Ayew Pelé,wyscout:25572,,待内部匹配
+EPL,2017/2018,player,wyscout:255935,Isaiah Brown,wyscout:255935,,待内部匹配
+EPL,2017/2018,player,wyscout:25604,Henri Saivet,wyscout:25604,,待内部匹配
+EPL,2017/2018,player,wyscout:25662,David Ospina Ramírez,wyscout:25662,,待内部匹配
+EPL,2017/2018,player,wyscout:256998,Eric Bertrand  Bailly,wyscout:256998,,待内部匹配
+EPL,2017/2018,player,wyscout:25706,Idrissa Gana Gueye,wyscout:25706,,待内部匹配
+EPL,2017/2018,player,wyscout:25707,Eden Hazard,wyscout:25707,,待内部匹配
+EPL,2017/2018,player,wyscout:25747,Sadio Mané,wyscout:25747,,待内部匹配
+EPL,2017/2018,player,wyscout:25785,Serge Aurier,wyscout:25785,,待内部匹配
+EPL,2017/2018,player,wyscout:257899,Joe Gomez,wyscout:257899,,待内部匹配
+EPL,2017/2018,player,wyscout:25798,Etienne Capoue,wyscout:25798,,待内部匹配
+EPL,2017/2018,player,wyscout:25804,Moussa Sissoko,wyscout:25804,,待内部匹配
+EPL,2017/2018,player,wyscout:258162,Renato Júnior Luz Sanches,wyscout:258162,,待内部匹配
+EPL,2017/2018,player,wyscout:25854,Kurt Happy Zouma,wyscout:25854,,待内部匹配
+EPL,2017/2018,player,wyscout:25865,Bakary Sako,wyscout:25865,,待内部匹配
+EPL,2017/2018,player,wyscout:25867,Pierre-Emerick Aubameyang,wyscout:25867,,待内部匹配
+EPL,2017/2018,player,wyscout:25885,Molla Wagué,wyscout:25885,,待内部匹配
+EPL,2017/2018,player,wyscout:25950,Anthony Knockaert,wyscout:25950,,待内部匹配
+EPL,2017/2018,player,wyscout:259531,Emerson Hyndman,wyscout:259531,,待内部匹配
+EPL,2017/2018,player,wyscout:26010,Olivier Giroud,wyscout:26010,,待内部匹配
+EPL,2017/2018,player,wyscout:261,Nacer Chadli,wyscout:261,,待内部匹配
+EPL,2017/2018,player,wyscout:26136,Benjamin Mendy,wyscout:26136,,待内部匹配
+EPL,2017/2018,player,wyscout:26150,Riyad Mahrez,wyscout:26150,,待内部匹配
+EPL,2017/2018,player,wyscout:262,Leroy Fer,wyscout:262,,待内部匹配
+EPL,2017/2018,player,wyscout:26495,Gaëtan Bong Songo,wyscout:26495,,待内部匹配
+EPL,2017/2018,player,wyscout:26499,Arthur Masuaku,wyscout:26499,,待内部匹配
+EPL,2017/2018,player,wyscout:265318,Edimilson Fernandes,wyscout:265318,,待内部匹配
+EPL,2017/2018,player,wyscout:265366,Onyinye Wilfred Ndidi,wyscout:265366,,待内部匹配
+EPL,2017/2018,player,wyscout:265673,Bernardo Mota Veiga de Carvalho e Silva,wyscout:265673,,待内部匹配
+EPL,2017/2018,player,wyscout:26610,Diafra Sakho,wyscout:26610,,待内部匹配
+EPL,2017/2018,player,wyscout:268776,Wesley Hoedt,wyscout:268776,,待内部匹配
+EPL,2017/2018,player,wyscout:274488,Joe Lolley,wyscout:274488,,待内部匹配
+EPL,2017/2018,player,wyscout:277002,Fousseni Diabaté,wyscout:277002,,待内部匹配
+EPL,2017/2018,player,wyscout:279709,Kasey Palmer,wyscout:279709,,待内部匹配
+EPL,2017/2018,player,wyscout:279717,Ainsley Maitland-Niles,wyscout:279717,,待内部匹配
+EPL,2017/2018,player,wyscout:281135,Matt Targett,wyscout:281135,,待内部匹配
+EPL,2017/2018,player,wyscout:282550,Florent Hadergjonaj,wyscout:282550,,待内部匹配
+EPL,2017/2018,player,wyscout:28291,Tiemoué Bakayoko,wyscout:28291,,待内部匹配
+EPL,2017/2018,player,wyscout:28292,Abdoulaye Doucouré,wyscout:28292,,待内部匹配
+EPL,2017/2018,player,wyscout:283142,Demarai Gray,wyscout:283142,,待内部匹配
+EPL,2017/2018,player,wyscout:284,Mike van der Hoorn,wyscout:284,,待内部匹配
+EPL,2017/2018,player,wyscout:284476,Nikola Vlašić,wyscout:284476,,待内部匹配
+EPL,2017/2018,player,wyscout:285508,Kelechi Promise Iheanacho,wyscout:285508,,待内部匹配
+EPL,2017/2018,player,wyscout:286825,Jonjoe Kenny,wyscout:286825,,待内部匹配
+EPL,2017/2018,player,wyscout:286831,Dominic Solanke,wyscout:286831,,待内部匹配
+EPL,2017/2018,player,wyscout:288865,Oliver McBurnie,wyscout:288865,,待内部匹配
+EPL,2017/2018,player,wyscout:293686,Jacob Murphy,wyscout:293686,,待内部匹配
+EPL,2017/2018,player,wyscout:293687,Dominic Calvert-Lewin,wyscout:293687,,待内部匹配
+EPL,2017/2018,player,wyscout:29640,Mario Lemina,wyscout:29640,,待内部匹配
+EPL,2017/2018,player,wyscout:302518,Lewis Cook,wyscout:302518,,待内部匹配
+EPL,2017/2018,player,wyscout:302520,Joshua Sims,wyscout:302520,,待内部匹配
+EPL,2017/2018,player,wyscout:303357,Philip Billing,wyscout:303357,,待内部匹配
+EPL,2017/2018,player,wyscout:31528,N'Golo Kanté,wyscout:31528,,待内部匹配
+EPL,2017/2018,player,wyscout:32636,Cenk Tosun,wyscout:32636,,待内部匹配
+EPL,2017/2018,player,wyscout:3278,Bruno Saltor Grau,wyscout:3278,,待内部匹配
+EPL,2017/2018,player,wyscout:32968,Nordin Amrabat,wyscout:32968,,待内部匹配
+EPL,2017/2018,player,wyscout:3319,Mesut Özil,wyscout:3319,,待内部匹配
+EPL,2017/2018,player,wyscout:3324,Álvaro Borja Morata Martín,wyscout:3324,,待内部匹配
+EPL,2017/2018,player,wyscout:3326,Jesé Rodríguez Ruiz,wyscout:3326,,待内部匹配
+EPL,2017/2018,player,wyscout:332605,Ramadan Sobhi,wyscout:332605,,待内部匹配
+EPL,2017/2018,player,wyscout:3327,José Luis Sanmartín Mato,wyscout:3327,,待内部匹配
+EPL,2017/2018,player,wyscout:3348,Gerard Deulofeu Lázaro,wyscout:3348,,待内部匹配
+EPL,2017/2018,player,wyscout:3350,Francesc Fàbregas i Soler,wyscout:3350,,待内部匹配
+EPL,2017/2018,player,wyscout:3351,Francisco Femenía Far,wyscout:3351,,待内部匹配
+EPL,2017/2018,player,wyscout:3360,Pedro Eliezer Rodríguez Ledesma,wyscout:3360,,待内部匹配
+EPL,2017/2018,player,wyscout:3361,Alexis Alejandro Sánchez Sánchez,wyscout:3361,,待内部匹配
+EPL,2017/2018,player,wyscout:337225,Rolando Aarons,wyscout:337225,,待内部匹配
+EPL,2017/2018,player,wyscout:339789,Mikel Merino Zazón,wyscout:339789,,待内部匹配
+EPL,2017/2018,player,wyscout:340,Rhu-endly Martina,wyscout:340,,待内部匹配
+EPL,2017/2018,player,wyscout:340386,Gabriel Fernando de Jesus,wyscout:340386,,待内部匹配
+EPL,2017/2018,player,wyscout:3413,Ander Herrera Agüera,wyscout:3413,,待内部匹配
+EPL,2017/2018,player,wyscout:3424,Fernando Llorente Torres,wyscout:3424,,待内部匹配
+EPL,2017/2018,player,wyscout:3429,Thibaut Courtois,wyscout:3429,,待内部匹配
+EPL,2017/2018,player,wyscout:3436,Javier Manquillo Gaitán,wyscout:3436,,待内部匹配
+EPL,2017/2018,player,wyscout:343951,Tammy Abraham,wyscout:343951,,待内部匹配
+EPL,2017/2018,player,wyscout:346071,Oliver Burke,wyscout:346071,,待内部匹配
+EPL,2017/2018,player,wyscout:346101,Trent Alexander-Arnold,wyscout:346101,,待内部匹配
+EPL,2017/2018,player,wyscout:346158,Eddie Nketiah,wyscout:346158,,待内部匹配
+EPL,2017/2018,player,wyscout:350976,Ben Chilwell,wyscout:350976,,待内部匹配
+EPL,2017/2018,player,wyscout:3523,Florian Lejeune,wyscout:3523,,待内部匹配
+EPL,2017/2018,player,wyscout:353236,Tom Davies,wyscout:353236,,待内部匹配
+EPL,2017/2018,player,wyscout:3551,Wilfredo Daniel Caballero,wyscout:3551,,待内部匹配
+EPL,2017/2018,player,wyscout:3557,Jesús Gámez Duarte,wyscout:3557,,待内部匹配
+EPL,2017/2018,player,wyscout:355937,Mason Holgate,wyscout:355937,,待内部匹配
+EPL,2017/2018,player,wyscout:3560,Ignacio Monreal Eraso,wyscout:3560,,待内部匹配
+EPL,2017/2018,player,wyscout:3577,José Salomón Rondón Giménez,wyscout:3577,,待内部匹配
+EPL,2017/2018,player,wyscout:3582,Adrián San Miguel del Castillo,wyscout:3582,,待内部匹配
+EPL,2017/2018,player,wyscout:36,Toby Alderweireld,wyscout:36,,待内部匹配
+EPL,2017/2018,player,wyscout:3657,Tomer Hemed,wyscout:3657,,待内部匹配
+EPL,2017/2018,player,wyscout:3662,Claudio Andrés Bravo Muñoz,wyscout:3662,,待内部匹配
+EPL,2017/2018,player,wyscout:370,Virgil van Dijk,wyscout:370,,待内部匹配
+EPL,2017/2018,player,wyscout:377071,Richarlison de Andrade,wyscout:377071,,待内部匹配
+EPL,2017/2018,player,wyscout:37725,Cheikhou Kouyaté,wyscout:37725,,待内部匹配
+EPL,2017/2018,player,wyscout:37726,Chancel Mbemba Mangulu,wyscout:37726,,待内部匹配
+EPL,2017/2018,player,wyscout:38,Daley Blind,wyscout:38,,待内部匹配
+EPL,2017/2018,player,wyscout:3802,Philippe Coutinho Correia,wyscout:3802,,待内部匹配
+EPL,2017/2018,player,wyscout:38021,Kevin De Bruyne,wyscout:38021,,待内部匹配
+EPL,2017/2018,player,wyscout:38031,Christian Benteke Liolo,wyscout:38031,,待内部匹配
+EPL,2017/2018,player,wyscout:38093,Michy Batshuayi Tunga,wyscout:38093,,待内部匹配
+EPL,2017/2018,player,wyscout:383,Dušan Tadić,wyscout:383,,待内部匹配
+EPL,2017/2018,player,wyscout:38377,Laurent Depoitre,wyscout:38377,,待内部匹配
+EPL,2017/2018,player,wyscout:3928,Vicente Iborra De La Fuente,wyscout:3928,,待内部匹配
+EPL,2017/2018,player,wyscout:397098,Reiss Nelson,wyscout:397098,,待内部匹配
+EPL,2017/2018,player,wyscout:397168,Timothy Fosu-Mensah,wyscout:397168,,待内部匹配
+EPL,2017/2018,player,wyscout:397178,Marcus Rashford,wyscout:397178,,待内部匹配
+EPL,2017/2018,player,wyscout:399514,Tyrese Campbell,wyscout:399514,,待内部匹配
+EPL,2017/2018,player,wyscout:399564,Lasse Sørensen,wyscout:399564,,待内部匹配
+EPL,2017/2018,player,wyscout:402884,Kyle Walker-Peters,wyscout:402884,,待内部匹配
+EPL,2017/2018,player,wyscout:404397,Brahim Abdelkader Diaz,wyscout:404397,,待内部匹配
+EPL,2017/2018,player,wyscout:406682,Ademola Lookman,wyscout:406682,,待内部匹配
+EPL,2017/2018,player,wyscout:40765,Lucas Rodrigues Moura da Silva,wyscout:40765,,待内部匹配
+EPL,2017/2018,player,wyscout:40787,Emerson Palmieri dos Santos,wyscout:40787,,待内部匹配
+EPL,2017/2018,player,wyscout:41174,Manuel Lanzini,wyscout:41174,,待内部匹配
+EPL,2017/2018,player,wyscout:419784,Hamza Choudhury,wyscout:419784,,待内部匹配
+EPL,2017/2018,player,wyscout:4255,José Leonardo Ulloa,wyscout:4255,,待内部匹配
+EPL,2017/2018,player,wyscout:434159,Sam Field,wyscout:434159,,待内部匹配
+EPL,2017/2018,player,wyscout:4365,Roque Mesa Quevedo,wyscout:4365,,待内部匹配
+EPL,2017/2018,player,wyscout:442211,Abdelhamid Sabiri,wyscout:442211,,待内部匹配
+EPL,2017/2018,player,wyscout:447205,Phil Foden,wyscout:447205,,待内部匹配
+EPL,2017/2018,player,wyscout:450826,Callum Hudson-Odoi,wyscout:450826,,待内部匹配
+EPL,2017/2018,player,wyscout:454,Patrick  van Aanholt,wyscout:454,,待内部匹配
+EPL,2017/2018,player,wyscout:466,Davy Pröpper,wyscout:466,,待内部匹配
+EPL,2017/2018,player,wyscout:471,Wilfried Guemiand Bony,wyscout:471,,待内部匹配
+EPL,2017/2018,player,wyscout:48,Jan Vertonghen,wyscout:48,,待内部匹配
+EPL,2017/2018,player,wyscout:486252,Aaron Wan-Bissaka,wyscout:486252,,待内部匹配
+EPL,2017/2018,player,wyscout:4908,Alberto Moreno Pérez,wyscout:4908,,待内部匹配
+EPL,2017/2018,player,wyscout:49859,Aleksandar Dragović,wyscout:49859,,待内部匹配
+EPL,2017/2018,player,wyscout:49872,Xherdan Shaqiri,wyscout:49872,,待内部匹配
+EPL,2017/2018,player,wyscout:49876,Granit Xhaka,wyscout:49876,,待内部匹配
+EPL,2017/2018,player,wyscout:49971,Moritz Bauer,wyscout:49971,,待内部匹配
+EPL,2017/2018,player,wyscout:5281,Allan-Romeo Nyom,wyscout:5281,,待内部匹配
+EPL,2017/2018,player,wyscout:54,Christian  Dannemann Eriksen,wyscout:54,,待内部匹配
+EPL,2017/2018,player,wyscout:55224,Alexander Sørloth,wyscout:55224,,待内部匹配
+EPL,2017/2018,player,wyscout:55979,Mathias Jattah-Njie Jørgensen,wyscout:55979,,待内部匹配
+EPL,2017/2018,player,wyscout:56,Davy Klaassen,wyscout:56,,待内部匹配
+EPL,2017/2018,player,wyscout:56038,Jonas Lössl,wyscout:56038,,待内部匹配
+EPL,2017/2018,player,wyscout:58978,Geoff Cameron,wyscout:58978,,待内部匹配
+EPL,2017/2018,player,wyscout:5911,Sandro  Ramírez Castillo,wyscout:5911,,待内部匹配
+EPL,2017/2018,player,wyscout:61390,Mathew Ryan,wyscout:61390,,待内部匹配
+EPL,2017/2018,player,wyscout:61941,Fraser Forster,wyscout:61941,,待内部匹配
+EPL,2017/2018,player,wyscout:61961,Beram Kayal,wyscout:61961,,待内部匹配
+EPL,2017/2018,player,wyscout:61962,Sung-Yeung Ki,wyscout:61962,,待内部匹配
+EPL,2017/2018,player,wyscout:61967,Victor Wanyama,wyscout:61967,,待内部匹配
+EPL,2017/2018,player,wyscout:61979,Kyle Bartley,wyscout:61979,,待内部匹配
+EPL,2017/2018,player,wyscout:61988,Steven Davis,wyscout:61988,,待内部匹配
+EPL,2017/2018,player,wyscout:62224,Ryan Fraser,wyscout:62224,,待内部匹配
+EPL,2017/2018,player,wyscout:62389,Aaron Mooy,wyscout:62389,,待内部匹配
+EPL,2017/2018,player,wyscout:64966,Markus Suttner,wyscout:64966,,待内部匹配
+EPL,2017/2018,player,wyscout:68085,Christian Kabasele,wyscout:68085,,待内部匹配
+EPL,2017/2018,player,wyscout:70083,Danilo Luiz da Silva,wyscout:70083,,待内部匹配
+EPL,2017/2018,player,wyscout:70086,Nicolás Hernán Otamendi,wyscout:70086,,待内部匹配
+EPL,2017/2018,player,wyscout:70092,Steven Defour,wyscout:70092,,待内部匹配
+EPL,2017/2018,player,wyscout:70122,Nemanja Matić,wyscout:70122,,待内部匹配
+EPL,2017/2018,player,wyscout:70156,André Martín Carrillo Díaz,wyscout:70156,,待内部匹配
+EPL,2017/2018,player,wyscout:70215,Christian  Atsu Twasam,wyscout:70215,,待内部匹配
+EPL,2017/2018,player,wyscout:703,Maya Yoshida,wyscout:703,,待内部匹配
+EPL,2017/2018,player,wyscout:70389,Cédric Ricardo Alves Soares,wyscout:70389,,待内部匹配
+EPL,2017/2018,player,wyscout:70403,Adrien Sebastian Perruchet Silva,wyscout:70403,,待内部匹配
+EPL,2017/2018,player,wyscout:70965,João Mário Naval da Costa Eduardo,wyscout:70965,,待内部匹配
+EPL,2017/2018,player,wyscout:71654,Ederson Santana de Moraes,wyscout:71654,,待内部匹配
+EPL,2017/2018,player,wyscout:71703,Victor Nilsson Lindelöf,wyscout:71703,,待内部匹配
+EPL,2017/2018,player,wyscout:74,Ragnar Klavan,wyscout:74,,待内部匹配
+EPL,2017/2018,player,wyscout:77502,Tom Heaton,wyscout:77502,,待内部匹配
+EPL,2017/2018,player,wyscout:77536,Michel Vorm,wyscout:77536,,待内部匹配
+EPL,2017/2018,player,wyscout:77546,Ashley Williams,wyscout:77546,,待内部匹配
+EPL,2017/2018,player,wyscout:77548,Joe Allen,wyscout:77548,,待内部匹配
+EPL,2017/2018,player,wyscout:77552,Nathan Dyer,wyscout:77552,,待内部匹配
+EPL,2017/2018,player,wyscout:77557,Wayne Routledge,wyscout:77557,,待内部匹配
+EPL,2017/2018,player,wyscout:77558,Gylfi Þór Sigurðsson,wyscout:77558,,待内部匹配
+EPL,2017/2018,player,wyscout:7847,Łukasz Fabiański,wyscout:7847,,待内部匹配
+EPL,2017/2018,player,wyscout:7853,Kieran  Gibbs,wyscout:7853,,待内部匹配
+EPL,2017/2018,player,wyscout:7855,Laurent Koscielny,wyscout:7855,,待内部匹配
+EPL,2017/2018,player,wyscout:7856,Per Mertesacker,wyscout:7856,,待内部匹配
+EPL,2017/2018,player,wyscout:7868,Alex Oxlade-Chamberlain,wyscout:7868,,待内部匹配
+EPL,2017/2018,player,wyscout:7870,Aaron Ramsey,wyscout:7870,,待内部匹配
+EPL,2017/2018,player,wyscout:7873,Jack Wilshere,wyscout:7873,,待内部匹配
+EPL,2017/2018,player,wyscout:7879,Theo  Walcott,wyscout:7879,,待内部匹配
+EPL,2017/2018,player,wyscout:7882,Petr Čech,wyscout:7882,,待内部匹配
+EPL,2017/2018,player,wyscout:7885,Ryan Bertrand,wyscout:7885,,待内部匹配
+EPL,2017/2018,player,wyscout:7887,Gary  Cahill,wyscout:7887,,待内部匹配
+EPL,2017/2018,player,wyscout:7888,Nathaniel Chalobah,wyscout:7888,,待内部匹配
+EPL,2017/2018,player,wyscout:7892,David Luiz Moreira Marinho,wyscout:7892,,待内部匹配
+EPL,2017/2018,player,wyscout:7899,Oriol Romeu Vidal,wyscout:7899,,待内部匹配
+EPL,2017/2018,player,wyscout:7905,Romelu Lukaku Menama,wyscout:7905,,待内部匹配
+EPL,2017/2018,player,wyscout:7906,Juan Manuel Mata García,wyscout:7906,,待内部匹配
+EPL,2017/2018,player,wyscout:7907,Daniel Sturridge,wyscout:7907,,待内部匹配
+EPL,2017/2018,player,wyscout:7910,David de Gea Quintana,wyscout:7910,,待内部匹配
+EPL,2017/2018,player,wyscout:7914,Jonny Evans,wyscout:7914,,待内部匹配
+EPL,2017/2018,player,wyscout:7919,Michael Keane,wyscout:7919,,待内部匹配
+EPL,2017/2018,player,wyscout:7922,Chris Smalling,wyscout:7922,,待内部匹配
+EPL,2017/2018,player,wyscout:7928,Michael Carrick,wyscout:7928,,待内部匹配
+EPL,2017/2018,player,wyscout:7929,Tom Cleverley,wyscout:7929,,待内部匹配
+EPL,2017/2018,player,wyscout:7932,Darren  Fletcher,wyscout:7932,,待内部匹配
+EPL,2017/2018,player,wyscout:7934,Jesse Lingard,wyscout:7934,,待内部匹配
+EPL,2017/2018,player,wyscout:7936,Paul Pogba,wyscout:7936,,待内部匹配
+EPL,2017/2018,player,wyscout:7938,Luis Antonio Valencia Mosquera,wyscout:7938,,待内部匹配
+EPL,2017/2018,player,wyscout:7939,Ashley  Young,wyscout:7939,,待内部匹配
+EPL,2017/2018,player,wyscout:7941,Javier Hernández Balcázar,wyscout:7941,,待内部匹配
+EPL,2017/2018,player,wyscout:7944,Wayne Rooney,wyscout:7944,,待内部匹配
+EPL,2017/2018,player,wyscout:7945,Daniel Nii Tackie Mensah Welbeck,wyscout:7945,,待内部匹配
+EPL,2017/2018,player,wyscout:7957,Glen Johnson,wyscout:7957,,待内部匹配
+EPL,2017/2018,player,wyscout:7958,Martin Kelly,wyscout:7958,,待内部匹配
+EPL,2017/2018,player,wyscout:7961,Charlie Adam,wyscout:7961,,待内部匹配
+EPL,2017/2018,player,wyscout:7964,Jordan Brian Henderson,wyscout:7964,,待内部匹配
+EPL,2017/2018,player,wyscout:7967,Jonjo Shelvey,wyscout:7967,,待内部匹配
+EPL,2017/2018,player,wyscout:7970,Andy Carroll,wyscout:7970,,待内部匹配
+EPL,2017/2018,player,wyscout:7974,Rob Elliot,wyscout:7974,,待内部匹配
+EPL,2017/2018,player,wyscout:7978,Paul Dummett,wyscout:7978,,待内部匹配
+EPL,2017/2018,player,wyscout:7988,Yohan Cabaye,wyscout:7988,,待内部匹配
+EPL,2017/2018,player,wyscout:7989,Dan Gosling,wyscout:7989,,待内部匹配
+EPL,2017/2018,player,wyscout:8004,Ciaran Clark,wyscout:8004,,待内部匹配
+EPL,2017/2018,player,wyscout:8005,James Michael Collins,wyscout:8005,,待内部匹配
+EPL,2017/2018,player,wyscout:8013,Marc Albrighton,wyscout:8013,,待内部匹配
+EPL,2017/2018,player,wyscout:8032,Marcos  Alonso Mendoza,wyscout:8032,,待内部匹配
+EPL,2017/2018,player,wyscout:8066,Ben Hamer,wyscout:8066,,待内部匹配
+EPL,2017/2018,player,wyscout:8086,Dale Stephens,wyscout:8086,,待内部匹配
+EPL,2017/2018,player,wyscout:8094,Jack Butland,wyscout:8094,,待内部匹配
+EPL,2017/2018,player,wyscout:8096,Glyn Oliver Myhill,wyscout:8096,,待内部匹配
+EPL,2017/2018,player,wyscout:8116,Nathan Redmond,wyscout:8116,,待内部匹配
+EPL,2017/2018,player,wyscout:8125,Jack Cork,wyscout:8125,,待内部匹配
+EPL,2017/2018,player,wyscout:8126,José Miguel da Rocha Fonte,wyscout:8126,,待内部匹配
+EPL,2017/2018,player,wyscout:8135,Luke Shaw,wyscout:8135,,待内部匹配
+EPL,2017/2018,player,wyscout:8136,Jack Stephens,wyscout:8136,,待内部匹配
+EPL,2017/2018,player,wyscout:8140,Adam Lallana,wyscout:8140,,待内部匹配
+EPL,2017/2018,player,wyscout:8142,Jason Puncheon,wyscout:8142,,待内部匹配
+EPL,2017/2018,player,wyscout:8144,James  Ward-Prowse,wyscout:8144,,待内部匹配
+EPL,2017/2018,player,wyscout:8186,Scott Dann,wyscout:8186,,待内部匹配
+EPL,2017/2018,player,wyscout:8192,Martin Olsson,wyscout:8192,,待内部匹配
+EPL,2017/2018,player,wyscout:8221,Joel Ward,wyscout:8221,,待内部匹配
+EPL,2017/2018,player,wyscout:8239,Leighton Baines,wyscout:8239,,待内部匹配
+EPL,2017/2018,player,wyscout:8240,Séamus Coleman,wyscout:8240,,待内部匹配
+EPL,2017/2018,player,wyscout:8242,Shane Duffy,wyscout:8242,,待内部匹配
+EPL,2017/2018,player,wyscout:8245,Phil Jagielka,wyscout:8245,,待内部匹配
+EPL,2017/2018,player,wyscout:8246,Ross Barkley,wyscout:8246,,待内部匹配
+EPL,2017/2018,player,wyscout:8249,Marouane Fellaini-Bakkioui,wyscout:8249,,待内部匹配
+EPL,2017/2018,player,wyscout:8266,Heurelho da Silva Gomes,wyscout:8266,,待内部匹配
+EPL,2017/2018,player,wyscout:8277,Kyle Walker,wyscout:8277,,待内部匹配
+EPL,2017/2018,player,wyscout:8284,Aaron  Lennon,wyscout:8284,,待内部匹配
+EPL,2017/2018,player,wyscout:8285,Jake Livermore,wyscout:8285,,待内部匹配
+EPL,2017/2018,player,wyscout:8290,Alex  Pritchard,wyscout:8290,,待内部匹配
+EPL,2017/2018,player,wyscout:8292,Danny Rose,wyscout:8292,,待内部匹配
+EPL,2017/2018,player,wyscout:8296,Jermain  Defoe,wyscout:8296,,待内部匹配
+EPL,2017/2018,player,wyscout:8301,Joe Hart,wyscout:8301,,待内部匹配
+EPL,2017/2018,player,wyscout:8307,Vincent Kompany,wyscout:8307,,待内部匹配
+EPL,2017/2018,player,wyscout:8313,Pablo Javier Zabaleta Girod,wyscout:8313,,待内部匹配
+EPL,2017/2018,player,wyscout:8314,Gareth Barry,wyscout:8314,,待内部匹配
+EPL,2017/2018,player,wyscout:8317,David Josué Jiménez Silva,wyscout:8317,,待内部匹配
+EPL,2017/2018,player,wyscout:8319,James Milner,wyscout:8319,,待内部匹配
+EPL,2017/2018,player,wyscout:8324,Gnégnéri Yaya Touré,wyscout:8324,,待内部匹配
+EPL,2017/2018,player,wyscout:8325,Sergio Leonel Agüero del Castillo,wyscout:8325,,待内部匹配
+EPL,2017/2018,player,wyscout:8336,Kyle Naughton,wyscout:8336,,待内部匹配
+EPL,2017/2018,player,wyscout:8351,Andrew Surman,wyscout:8351,,待内部匹配
+EPL,2017/2018,player,wyscout:8358,Ben Foster,wyscout:8358,,待内部匹配
+EPL,2017/2018,player,wyscout:8360,Craig Dawson,wyscout:8360,,待内部匹配
+EPL,2017/2018,player,wyscout:8370,Chris Brunt,wyscout:8370,,待内部匹配
+EPL,2017/2018,player,wyscout:8374,James  Morrison,wyscout:8374,,待内部匹配
+EPL,2017/2018,player,wyscout:8384,Shane  Long,wyscout:8384,,待内部匹配
+EPL,2017/2018,player,wyscout:8391,Julián Speroni,wyscout:8391,,待内部匹配
+EPL,2017/2018,player,wyscout:8392,Nathaniel Clyne,wyscout:8392,,待内部匹配
+EPL,2017/2018,player,wyscout:8416,Glenn Murray,wyscout:8416,,待内部匹配
+EPL,2017/2018,player,wyscout:8422,Wilfried Zaha,wyscout:8422,,待内部匹配
+EPL,2017/2018,player,wyscout:8425,Wayne  Hennessey,wyscout:8425,,待内部匹配
+EPL,2017/2018,player,wyscout:8433,Stephen Ward,wyscout:8433,,待内部匹配
+EPL,2017/2018,player,wyscout:8460,Adam Smith,wyscout:8460,,待内部匹配
+EPL,2017/2018,player,wyscout:8464,Fabian Delph,wyscout:8464,,待内部匹配
+EPL,2017/2018,player,wyscout:8471,Andros Townsend,wyscout:8471,,待内部匹配
+EPL,2017/2018,player,wyscout:8480,Kasper Schmeichel,wyscout:8480,,待内部匹配
+EPL,2017/2018,player,wyscout:8488,Wes Morgan,wyscout:8488,,待内部匹配
+EPL,2017/2018,player,wyscout:8495,Danny Drinkwater,wyscout:8495,,待内部匹配
+EPL,2017/2018,player,wyscout:8498,Andy King,wyscout:8498,,待内部匹配
+EPL,2017/2018,player,wyscout:8501,Jeffrey  Schlupp,wyscout:8501,,待内部匹配
+EPL,2017/2018,player,wyscout:8514,Simon Mignolet,wyscout:8514,,待内部匹配
+EPL,2017/2018,player,wyscout:8516,Phil Bardsley,wyscout:8516,,待内部匹配
+EPL,2017/2018,player,wyscout:8530,James McClean,wyscout:8530,,待内部匹配
+EPL,2017/2018,player,wyscout:8554,James Tomkins,wyscout:8554,,待内部匹配
+EPL,2017/2018,player,wyscout:8561,Mark Noble,wyscout:8561,,待内部匹配
+EPL,2017/2018,player,wyscout:8580,Alex McCarthy,wyscout:8580,,待内部匹配
+EPL,2017/2018,player,wyscout:8582,Aaron Cresswell,wyscout:8582,,待内部匹配
+EPL,2017/2018,player,wyscout:8620,Mohamed Diamé,wyscout:8620,,待内部匹配
+EPL,2017/2018,player,wyscout:8623,James McArthur,wyscout:8623,,待内部匹配
+EPL,2017/2018,player,wyscout:86239,Guido Marcelo Carrillo,wyscout:86239,,待内部匹配
+EPL,2017/2018,player,wyscout:8625,Victor Moses,wyscout:8625,,待内部匹配
+EPL,2017/2018,player,wyscout:8627,Ben Watson,wyscout:8627,,待内部匹配
+EPL,2017/2018,player,wyscout:86308,Claudio Ariel Yacob,wyscout:86308,,待内部匹配
+EPL,2017/2018,player,wyscout:8643,Matthew Lowton,wyscout:8643,,待内部匹配
+EPL,2017/2018,player,wyscout:8653,Harry  Maguire,wyscout:8653,,待内部匹配
+EPL,2017/2018,player,wyscout:8677,Michail Antonio,wyscout:8677,,待内部匹配
+EPL,2017/2018,player,wyscout:8686,Hal Robson-Kanu,wyscout:8686,,待内部匹配
+EPL,2017/2018,player,wyscout:8717,Harry Kane,wyscout:8717,,待内部匹配
+EPL,2017/2018,player,wyscout:8726,Asmir Begović,wyscout:8726,,待内部匹配
+EPL,2017/2018,player,wyscout:8731,Ryan Shawcross,wyscout:8731,,待内部匹配
+EPL,2017/2018,player,wyscout:8747,Peter Crouch,wyscout:8747,,待内部匹配
+EPL,2017/2018,player,wyscout:8826,Karl Darlow,wyscout:8826,,待内部匹配
+EPL,2017/2018,player,wyscout:8833,Jamal Lascelles,wyscout:8833,,待内部匹配
+EPL,2017/2018,player,wyscout:8889,Adrian Mariappa,wyscout:8889,,待内部匹配
+EPL,2017/2018,player,wyscout:8897,Jonathan Hogg,wyscout:8897,,待内部匹配
+EPL,2017/2018,player,wyscout:8903,Troy Deeney,wyscout:8903,,待内部匹配
+EPL,2017/2018,player,wyscout:8925,Ashley Westwood,wyscout:8925,,待内部匹配
+EPL,2017/2018,player,wyscout:8935,Lee Grant,wyscout:8935,,待内部匹配
+EPL,2017/2018,player,wyscout:8944,Ben Mee,wyscout:8944,,待内部匹配
+EPL,2017/2018,player,wyscout:8945,Kieran Trippier,wyscout:8945,,待内部匹配
+EPL,2017/2018,player,wyscout:8953,Charlie Austin,wyscout:8953,,待内部匹配
+EPL,2017/2018,player,wyscout:8955,Danny Ings,wyscout:8955,,待内部匹配
+EPL,2017/2018,player,wyscout:8958,Jay Rodriguez,wyscout:8958,,待内部匹配
+EPL,2017/2018,player,wyscout:8959,Junior Stanislas,wyscout:8959,,待内部匹配
+EPL,2017/2018,player,wyscout:8976,Tom Carroll,wyscout:8976,,待内部匹配
+EPL,2017/2018,player,wyscout:8980,Jeff Hendrick,wyscout:8980,,待内部匹配
+EPL,2017/2018,player,wyscout:8981,Will Hughes,wyscout:8981,,待内部匹配
+EPL,2017/2018,player,wyscout:8992,Paulo Dino Gazzaniga,wyscout:8992,,待内部匹配
+EPL,2017/2018,player,wyscout:9097,Lewis Dunk,wyscout:9097,,待内部匹配
+EPL,2017/2018,player,wyscout:9123,Ashley Barnes,wyscout:9123,,待内部匹配
+EPL,2017/2018,player,wyscout:9127,Sam Vokes,wyscout:9127,,待内部匹配
+EPL,2017/2018,player,wyscout:91381,José Heriberto Izquierdo Mena,wyscout:91381,,待内部匹配
+EPL,2017/2018,player,wyscout:9164,Charlie Taylor,wyscout:9164,,待内部匹配
+EPL,2017/2018,player,wyscout:9179,Nahki Wells,wyscout:9179,,待内部匹配
+EPL,2017/2018,player,wyscout:9194,Yannick Bolasie Yala,wyscout:9194,,待内部匹配
+EPL,2017/2018,player,wyscout:9206,Chris Wood,wyscout:9206,,待内部匹配
+EPL,2017/2018,player,wyscout:9227,Matt Ritchie,wyscout:9227,,待内部匹配
+EPL,2017/2018,player,wyscout:9277,Steve Cook,wyscout:9277,,待内部匹配
+EPL,2017/2018,player,wyscout:9279,Simon Francis,wyscout:9279,,待内部匹配
+EPL,2017/2018,player,wyscout:9280,Scott Malone,wyscout:9280,,待内部匹配
+EPL,2017/2018,player,wyscout:9283,Harry Arter,wyscout:9283,,待内部匹配
+EPL,2017/2018,player,wyscout:9285,Charlie Daniels,wyscout:9285,,待内部匹配
+EPL,2017/2018,player,wyscout:92864,Orestis Karnezis,wyscout:92864,,待内部匹配
+EPL,2017/2018,player,wyscout:92899,José Holebas,wyscout:92899,,待内部匹配
+EPL,2017/2018,player,wyscout:92922,Kevin Mirallas,wyscout:92922,,待内部匹配
+EPL,2017/2018,player,wyscout:9293,Marc Pugh,wyscout:9293,,待内部匹配
+EPL,2017/2018,player,wyscout:93,Johann  Berg Guðmunds­son,wyscout:93,,待内部匹配
+EPL,2017/2018,player,wyscout:93084,Eldin Jakupovic,wyscout:93084,,待内部匹配
+EPL,2017/2018,player,wyscout:9380,John Stones,wyscout:9380,,待内部匹配
+EPL,2017/2018,player,wyscout:9403,Craig Cathcart,wyscout:9403,,待内部匹配
+EPL,2017/2018,player,wyscout:9414,Matt Phillips,wyscout:9414,,待内部匹配
+EPL,2017/2018,player,wyscout:9419,Tom Ince,wyscout:9419,,待内部匹配
+EPL,2017/2018,player,wyscout:9433,James  Tarkowski,wyscout:9433,,待内部匹配
+EPL,2017/2018,player,wyscout:9532,Saido Berahino,wyscout:9532,,待内部匹配
+EPL,2017/2018,player,wyscout:9623,Robbie Brady,wyscout:9623,,待内部匹配
+EPL,2017/2018,player,wyscout:9637,Joshua King,wyscout:9637,,待内部匹配
+EPL,2017/2018,player,wyscout:9739,Jordon  Ibe,wyscout:9739,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-005,Burnley,fjelstul:T-005|wyscout:1646,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-007,Everton,fjelstul:T-007|wyscout:1623,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-010,Stoke City,fjelstul:T-010|wyscout:1639,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-011,West Bromwich Albion,fjelstul:T-011|wyscout:1627,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-021,Manchester City,fjelstul:T-021|wyscout:1625,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-022,Manchester United,fjelstul:T-022|wyscout:1611,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-029,Arsenal,fjelstul:T-029|wyscout:1609,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-030,Liverpool,fjelstul:T-030|wyscout:1612,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-032,Newcastle United,fjelstul:T-032|wyscout:1613,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-036,Leicester City,fjelstul:T-036|wyscout:1631,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-051,Chelsea,fjelstul:T-051|wyscout:1610,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058|wyscout:1624,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-059,Huddersfield Town,fjelstul:T-059|wyscout:1673,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-063,West Ham United,fjelstul:T-063|wyscout:1633,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-065,Brighton & Hove Albion,fjelstul:T-065|wyscout:1651,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068|wyscout:1628,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-081,Southampton,fjelstul:T-081|wyscout:1619,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-083,Swansea City,fjelstul:T-083|wyscout:10531,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-085,Watford,fjelstul:T-085|wyscout:1644,,待内部匹配
+EPL,2017/2018,team,fjelstul:T-102,Bournemouth,fjelstul:T-102|wyscout:1659,,待内部匹配
+EPL,2018/2019,player,footystats:1011,Sokratis Papastathopoulos,footystats:1011,,待内部匹配
+EPL,2018/2019,player,footystats:1017,André Schürrle,footystats:1017,,待内部匹配
+EPL,2018/2019,player,footystats:10174,Ben Wilmot,footystats:10174,,待内部匹配
+EPL,2018/2019,player,footystats:1020,Pierre-Emerick Aubameyang,footystats:1020,,待内部匹配
+EPL,2018/2019,player,footystats:1021,Jonas Lössl,footystats:1021,,待内部匹配
+EPL,2018/2019,player,footystats:1040,Yoshinori Muto,footystats:1040,,待内部匹配
+EPL,2018/2019,player,footystats:10481,Florin Andone,footystats:10481,,待内部匹配
+EPL,2018/2019,player,footystats:10561,Aymeric Laporte,footystats:10561,,待内部匹配
+EPL,2018/2019,player,footystats:10603,Kiko Femenía,footystats:10603,,待内部匹配
+EPL,2018/2019,player,footystats:10611,Víctor Camarasa,footystats:10611,,待内部匹配
+EPL,2018/2019,player,footystats:10630,Diego Rico,footystats:10630,,待内部匹配
+EPL,2018/2019,player,footystats:10649,Mathew Ryan,footystats:10649,,待内部匹配
+EPL,2018/2019,player,footystats:10651,Martín Montoya,footystats:10651,,待内部匹配
+EPL,2018/2019,player,footystats:10687,Florian Lejeune,footystats:10687,,待内部匹配
+EPL,2018/2019,player,footystats:10783,Marc Navarro Ceciliano,footystats:10783,,待内部匹配
+EPL,2018/2019,player,footystats:10845,Vicente Guaita,footystats:10845,,待内部匹配
+EPL,2018/2019,player,footystats:1100,Pascal Groß,footystats:1100,,待内部匹配
+EPL,2018/2019,player,footystats:1116,Florent Hadergjonaj,footystats:1116,,待内部匹配
+EPL,2018/2019,player,footystats:1170,Sead Kolašinac,footystats:1170,,待内部匹配
+EPL,2018/2019,player,footystats:1172,Max Meyer,footystats:1172,,待内部匹配
+EPL,2018/2019,player,footystats:1193,Andreas Christensen,footystats:1193,,待内部匹配
+EPL,2018/2019,player,footystats:1201,Bernd Leno,footystats:1201,,待内部匹配
+EPL,2018/2019,player,footystats:120177,Bukayo Saka,footystats:120177,,待内部匹配
+EPL,2018/2019,player,footystats:120222,Michael Obafemi,footystats:120222,,待内部匹配
+EPL,2018/2019,player,footystats:120239,Kayne Ramsey,footystats:120239,,待内部匹配
+EPL,2018/2019,player,footystats:120307,Rafael Euclides Soares Camacho,footystats:120307,,待内部匹配
+EPL,2018/2019,player,footystats:120360,James Garner,footystats:120360,,待内部匹配
+EPL,2018/2019,player,footystats:120392,Mason Greenwood,footystats:120392,,待内部匹配
+EPL,2018/2019,player,footystats:120444,Ben Johnson,footystats:120444,,待内部匹配
+EPL,2018/2019,player,footystats:1212,Jannik Vestergaard,footystats:1212,,待内部匹配
+EPL,2018/2019,player,footystats:123352,Tyreke Johnson,footystats:123352,,待内部匹配
+EPL,2018/2019,player,footystats:123353,Callum Slattery,footystats:123353,,待内部匹配
+EPL,2018/2019,player,footystats:123368,Tahith Chong,footystats:123368,,待内部匹配
+EPL,2018/2019,player,footystats:123381,Edward Nketiah,footystats:123381,,待内部匹配
+EPL,2018/2019,player,footystats:123391,Joseph Willock,footystats:123391,,待内部匹配
+EPL,2018/2019,player,footystats:123453,Callum Hudson-Odoi,footystats:123453,,待内部匹配
+EPL,2018/2019,player,footystats:123491,Oliver Skipp,footystats:123491,,待内部匹配
+EPL,2018/2019,player,footystats:123506,Demeaco Duhaney,footystats:123506,,待内部匹配
+EPL,2018/2019,player,footystats:123536,Yan Valery,footystats:123536,,待内部匹配
+EPL,2018/2019,player,footystats:1241,Caglar Söyüncü,footystats:1241,,待内部匹配
+EPL,2018/2019,player,footystats:13023,Alexander Sørloth,footystats:13023,,待内部匹配
+EPL,2018/2019,player,footystats:1331,Naby Keïta,footystats:1331,,待内部匹配
+EPL,2018/2019,player,footystats:1419,Erik Durm,footystats:1419,,待内部匹配
+EPL,2018/2019,player,footystats:142863,Grady Diangana,footystats:142863,,待内部匹配
+EPL,2018/2019,player,footystats:14493,Jürgen Locadia,footystats:14493,,待内部匹配
+EPL,2018/2019,player,footystats:14578,Terence Kongolo,footystats:14578,,待内部匹配
+EPL,2018/2019,player,footystats:14591,Juninho Bacuna,footystats:14591,,待内部匹配
+EPL,2018/2019,player,footystats:145995,Harvey Elliott,footystats:145995,,待内部匹配
+EPL,2018/2019,player,footystats:14608,Alireza Jahanbakhsh,footystats:14608,,待内部匹配
+EPL,2018/2019,player,footystats:15063,Wesley Hoedt,footystats:15063,,待内部匹配
+EPL,2018/2019,player,footystats:1520,Pierre-Emile Højbjerg,footystats:1520,,待内部匹配
+EPL,2018/2019,player,footystats:1523,Heung-Min Son,footystats:1523,,待内部匹配
+EPL,2018/2019,player,footystats:1541,Leroy Sané,footystats:1541,,待内部匹配
+EPL,2018/2019,player,footystats:1548,Elias Kachunga,footystats:1548,,待内部匹配
+EPL,2018/2019,player,footystats:1571,Henrikh Mkhitaryan,footystats:1571,,待内部匹配
+EPL,2018/2019,player,footystats:1572,İlkay Gündoğan,footystats:1572,,待内部匹配
+EPL,2018/2019,player,footystats:1573,Granit Xhaka,footystats:1573,,待内部匹配
+EPL,2018/2019,player,footystats:1578,Kevin De Bruyne,footystats:1578,,待内部匹配
+EPL,2018/2019,player,footystats:1619,Håvard Nordtveit,footystats:1619,,待内部匹配
+EPL,2018/2019,player,footystats:1710,Jon Gorenc Stankovič,footystats:1710,,待内部匹配
+EPL,2018/2019,player,footystats:171045,Dwight McNeil,footystats:171045,,待内部匹配
+EPL,2018/2019,player,footystats:1714,Xherdan Shaqiri,footystats:1714,,待内部匹配
+EPL,2018/2019,player,footystats:17229,Steve Mounié,footystats:17229,,待内部匹配
+EPL,2018/2019,player,footystats:1724,Joselu,footystats:1724,,待内部匹配
+EPL,2018/2019,player,footystats:17387,Adama Diakhaby,footystats:17387,,待内部匹配
+EPL,2018/2019,player,footystats:17398,Issa Diop,footystats:17398,,待内部匹配
+EPL,2018/2019,player,footystats:17408,André-Frank Zambo Anguissa,footystats:17408,,待内部匹配
+EPL,2018/2019,player,footystats:17453,Yves Bissouma,footystats:17453,,待内部匹配
+EPL,2018/2019,player,footystats:17505,Matteo Guendouzi,footystats:17505,,待内部匹配
+EPL,2018/2019,player,footystats:17545,Fousseni Diabaté,footystats:17545,,待内部匹配
+EPL,2018/2019,player,footystats:17577,Isaac Mbenza,footystats:17577,,待内部匹配
+EPL,2018/2019,player,footystats:17756,Aboubakar Kamara,footystats:17756,,待内部匹配
+EPL,2018/2019,player,footystats:1779,Shinji Okazaki,footystats:1779,,待内部匹配
+EPL,2018/2019,player,footystats:1787,Antonio Rüdiger,footystats:1787,,待内部匹配
+EPL,2018/2019,player,footystats:1788,Oriol Romeu,footystats:1788,,待内部匹配
+EPL,2018/2019,player,footystats:1791,Sebastian Prödl,footystats:1791,,待内部匹配
+EPL,2018/2019,player,footystats:18077,Davide Zappacosta,footystats:18077,,待内部匹配
+EPL,2018/2019,player,footystats:18079,Antonio Barreca,footystats:18079,,待内部匹配
+EPL,2018/2019,player,footystats:18124,Adam Masina,footystats:18124,,待内部匹配
+EPL,2018/2019,player,footystats:18332,Felipe Anderson,footystats:18332,,待内部匹配
+EPL,2018/2019,player,footystats:185978,Mark Travers,footystats:185978,,待内部匹配
+EPL,2018/2019,player,footystats:19166,Loïc Damour,footystats:19166,,待内部匹配
+EPL,2018/2019,player,footystats:198466,Matty Daly,footystats:198466,,待内部匹配
+EPL,2018/2019,player,footystats:198956,Aaron Rowe,footystats:198956,,待内部匹配
+EPL,2018/2019,player,footystats:21429,Ibrahima Cissé,footystats:21429,,待内部匹配
+EPL,2018/2019,player,footystats:216091,Sergio Aguero,footystats:216091,,待内部匹配
+EPL,2018/2019,player,footystats:216182,Alberto Moreno,footystats:216182,,待内部匹配
+EPL,2018/2019,player,footystats:21931,Abdelhamid Sabiri,footystats:21931,,待内部匹配
+EPL,2018/2019,player,footystats:227718,Kepa Arrizabalaga,footystats:227718,,待内部匹配
+EPL,2018/2019,player,footystats:227745,Bernardo Fernandes,footystats:227745,,待内部匹配
+EPL,2018/2019,player,footystats:227805,Jack Simpson,footystats:227805,,待内部匹配
+EPL,2018/2019,player,footystats:2287,Mathias Jørgensen,footystats:2287,,待内部匹配
+EPL,2018/2019,player,footystats:24320,Fabián Balbuena,footystats:24320,,待内部匹配
+EPL,2018/2019,player,footystats:24367,Richarlison,footystats:24367,,待内部匹配
+EPL,2018/2019,player,footystats:24399,Yerry Mina,footystats:24399,,待内部匹配
+EPL,2018/2019,player,footystats:2643,Steven Defour,footystats:2643,,待内部匹配
+EPL,2018/2019,player,footystats:2647,Leander Dendoncker,footystats:2647,,待内部匹配
+EPL,2018/2019,player,footystats:2648,Youri Tielemans,footystats:2648,,待内部匹配
+EPL,2018/2019,player,footystats:26549,Ken Sema,footystats:26549,,待内部匹配
+EPL,2018/2019,player,footystats:2704,Bernard Anício Caldeira Duarte,footystats:2704,,待内部匹配
+EPL,2018/2019,player,footystats:2705,Fred,footystats:2705,,待内部匹配
+EPL,2018/2019,player,footystats:2772,Benjamin Mendy,footystats:2772,,待内部匹配
+EPL,2018/2019,player,footystats:2789,Ivan Cavaleiro,footystats:2789,,待内部匹配
+EPL,2018/2019,player,footystats:2799,Luka Milivojević,footystats:2799,,待内部匹配
+EPL,2018/2019,player,footystats:2809,Arthur Masuaku,footystats:2809,,待内部匹配
+EPL,2018/2019,player,footystats:2851,Willy Caballero,footystats:2851,,待内部匹配
+EPL,2018/2019,player,footystats:2855,John Stones,footystats:2855,,待内部匹配
+EPL,2018/2019,player,footystats:2867,Joe Hart,footystats:2867,,待内部匹配
+EPL,2018/2019,player,footystats:2869,Fabian Delph,footystats:2869,,待内部匹配
+EPL,2018/2019,player,footystats:2871,Davinson Sánchez,footystats:2871,,待内部匹配
+EPL,2018/2019,player,footystats:28747,Miguel Almirón,footystats:28747,,待内部匹配
+EPL,2018/2019,player,footystats:29147,Juan Foyth,footystats:29147,,待内部匹配
+EPL,2018/2019,player,footystats:2922,Rúben Neves,footystats:2922,,待内部匹配
+EPL,2018/2019,player,footystats:2926,Emerson Palmieri,footystats:2926,,待内部匹配
+EPL,2018/2019,player,footystats:2950,Angus Gunn,footystats:2950,,待内部匹配
+EPL,2018/2019,player,footystats:2954,Serge Aurier,footystats:2954,,待内部匹配
+EPL,2018/2019,player,footystats:2963,Nacho Monreal,footystats:2963,,待内部匹配
+EPL,2018/2019,player,footystats:2964,Laurent Koscielny,footystats:2964,,待内部匹配
+EPL,2018/2019,player,footystats:2966,Hector Bellerin,footystats:2966,,待内部匹配
+EPL,2018/2019,player,footystats:2967,Mesut Özil,footystats:2967,,待内部匹配
+EPL,2018/2019,player,footystats:2970,Alex Oxlade-Chamberlain,footystats:2970,,待内部匹配
+EPL,2018/2019,player,footystats:2972,Alex Iwobi,footystats:2972,,待内部匹配
+EPL,2018/2019,player,footystats:2977,Lucas Moura,footystats:2977,,待内部匹配
+EPL,2018/2019,player,footystats:2979,Olivier Giroud,footystats:2979,,待内部匹配
+EPL,2018/2019,player,footystats:2982,Lucas Perez,footystats:2982,,待内部匹配
+EPL,2018/2019,player,footystats:2983,Rob Holding,footystats:2983,,待内部匹配
+EPL,2018/2019,player,footystats:2984,Petr Čech,footystats:2984,,待内部匹配
+EPL,2018/2019,player,footystats:3013,Andriy Yarmolenko,footystats:3013,,待内部匹配
+EPL,2018/2019,player,footystats:3020,Jorginho,footystats:3020,,待内部匹配
+EPL,2018/2019,player,footystats:3033,Manolo Gabbiadini,footystats:3033,,待内部匹配
+EPL,2018/2019,player,footystats:3040,Victor Lindelöf,footystats:3040,,待内部匹配
+EPL,2018/2019,player,footystats:3066,Cenk Tosun,footystats:3066,,待内部匹配
+EPL,2018/2019,player,footystats:3068,Fabricio Martín Agosto Ramírez,footystats:3068,,待内部匹配
+EPL,2018/2019,player,footystats:3078,André Gomes,footystats:3078,,待内部匹配
+EPL,2018/2019,player,footystats:3087,Lucas Digne,footystats:3087,,待内部匹配
+EPL,2018/2019,player,footystats:3097,Davy Pröpper,footystats:3097,,待内部匹配
+EPL,2018/2019,player,footystats:3145,Hugo Lloris,footystats:3145,,待内部匹配
+EPL,2018/2019,player,footystats:3146,Jan Vertonghen,footystats:3146,,待内部匹配
+EPL,2018/2019,player,footystats:3147,Kyle Walker,footystats:3147,,待内部匹配
+EPL,2018/2019,player,footystats:3148,Toby Alderweireld,footystats:3148,,待内部匹配
+EPL,2018/2019,player,footystats:3149,Ben Davies,footystats:3149,,待内部匹配
+EPL,2018/2019,player,footystats:3150,Erik Lamela,footystats:3150,,待内部匹配
+EPL,2018/2019,player,footystats:3152,Dele Alli,footystats:3152,,待内部匹配
+EPL,2018/2019,player,footystats:3153,Eric Dier,footystats:3153,,待内部匹配
+EPL,2018/2019,player,footystats:3154,Harry Kane,footystats:3154,,待内部匹配
+EPL,2018/2019,player,footystats:3156,Vincent Janssen,footystats:3156,,待内部匹配
+EPL,2018/2019,player,footystats:3157,Moussa Sissoko,footystats:3157,,待内部匹配
+EPL,2018/2019,player,footystats:3158,Victor Wanyama,footystats:3158,,待内部匹配
+EPL,2018/2019,player,footystats:3159,Michel Vorm,footystats:3159,,待内部匹配
+EPL,2018/2019,player,footystats:3160,Kieran Trippier,footystats:3160,,待内部匹配
+EPL,2018/2019,player,footystats:3174,Rui Patrício,footystats:3174,,待内部匹配
+EPL,2018/2019,player,footystats:3177,Adrien Sebastian Perruchet Silva,footystats:3177,,待内部匹配
+EPL,2018/2019,player,footystats:3184,Alvaro Morata,footystats:3184,,待内部匹配
+EPL,2018/2019,player,footystats:3187,Mateo Kovačić,footystats:3187,,待内部匹配
+EPL,2018/2019,player,footystats:3190,Lazar Marković,footystats:3190,,待内部匹配
+EPL,2018/2019,player,footystats:3212,Kasper Schmeichel,footystats:3212,,待内部匹配
+EPL,2018/2019,player,footystats:3214,Wes Morgan,footystats:3214,,待内部匹配
+EPL,2018/2019,player,footystats:3216,Marc Albrighton,footystats:3216,,待内部匹配
+EPL,2018/2019,player,footystats:3218,Riyad Mahrez,footystats:3218,,待内部匹配
+EPL,2018/2019,player,footystats:3219,Daniel Amartey,footystats:3219,,待内部匹配
+EPL,2018/2019,player,footystats:3221,Jamie Vardy,footystats:3221,,待内部匹配
+EPL,2018/2019,player,footystats:3231,Demarai Gray,footystats:3231,,待内部匹配
+EPL,2018/2019,player,footystats:3232,Ben Chilwell,footystats:3232,,待内部匹配
+EPL,2018/2019,player,footystats:3236,Laurent Depoitre,footystats:3236,,待内部匹配
+EPL,2018/2019,player,footystats:3238,Diogo Jota,footystats:3238,,待内部匹配
+EPL,2018/2019,player,footystats:3239,Willy Boly,footystats:3239,,待内部匹配
+EPL,2018/2019,player,footystats:3253,Rachid Ghezzal,footystats:3253,,待内部匹配
+EPL,2018/2019,player,footystats:3269,Mario Lemina,footystats:3269,,待内部匹配
+EPL,2018/2019,player,footystats:3277,Vicente Iborra De La Fuente,footystats:3277,,待内部匹配
+EPL,2018/2019,player,footystats:3291,Luciano Vietto,footystats:3291,,待内部匹配
+EPL,2018/2019,player,footystats:3297,Georges-Kevin N'Koudou Mbida,footystats:3297,,待内部匹配
+EPL,2018/2019,player,footystats:3298,Harry Winks,footystats:3298,,待内部匹配
+EPL,2018/2019,player,footystats:3307,Jeffrey Schlupp,footystats:3307,,待内部匹配
+EPL,2018/2019,player,footystats:3308,Danny Simpson,footystats:3308,,待内部匹配
+EPL,2018/2019,player,footystats:3309,Samir Nasri,footystats:3309,,待内部匹配
+EPL,2018/2019,player,footystats:3319,Theo Walcott,footystats:3319,,待内部匹配
+EPL,2018/2019,player,footystats:3323,Mohamed Elyounoussi,footystats:3323,,待内部匹配
+EPL,2018/2019,player,footystats:3336,Oleksandr Zinchenko,footystats:3336,,待内部匹配
+EPL,2018/2019,player,footystats:3337,Danny Rose,footystats:3337,,待内部匹配
+EPL,2018/2019,player,footystats:3345,Alexandre Lacazette,footystats:3345,,待内部匹配
+EPL,2018/2019,player,footystats:3351,Raúl Jiménez,footystats:3351,,待内部匹配
+EPL,2018/2019,player,footystats:3356,Carl Jenkinson,footystats:3356,,待内部匹配
+EPL,2018/2019,player,footystats:3357,Aaron Ramsey,footystats:3357,,待内部匹配
+EPL,2018/2019,player,footystats:3358,Ainsley Maitland-Niles,footystats:3358,,待内部匹配
+EPL,2018/2019,player,footystats:3377,Ben Hamer,footystats:3377,,待内部匹配
+EPL,2018/2019,player,footystats:3386,Phil Foden,footystats:3386,,待内部匹配
+EPL,2018/2019,player,footystats:3390,Nampalys Mendy,footystats:3390,,待内部匹配
+EPL,2018/2019,player,footystats:3392,Harvey Barnes,footystats:3392,,待内部匹配
+EPL,2018/2019,player,footystats:3394,Stephan Lichtsteiner,footystats:3394,,待内部匹配
+EPL,2018/2019,player,footystats:3401,Wilfred Ndidi,footystats:3401,,待内部匹配
+EPL,2018/2019,player,footystats:3406,Danny Welbeck,footystats:3406,,待内部匹配
+EPL,2018/2019,player,footystats:3460,Marko Arnautović,footystats:3460,,待内部匹配
+EPL,2018/2019,player,footystats:38761,Jan Bednarek,footystats:38761,,待内部匹配
+EPL,2018/2019,player,footystats:3920,Andrew Robertson,footystats:3920,,待内部匹配
+EPL,2018/2019,player,footystats:39201,Ruben Vinagre,footystats:39201,,待内部匹配
+EPL,2018/2019,player,footystats:3923,Robert Snodgrass,footystats:3923,,待内部匹配
+EPL,2018/2019,player,footystats:3937,Tom Heaton,footystats:3937,,待内部匹配
+EPL,2018/2019,player,footystats:3938,Stephen Ward,footystats:3938,,待内部匹配
+EPL,2018/2019,player,footystats:3939,Matthew Lowton,footystats:3939,,待内部匹配
+EPL,2018/2019,player,footystats:3940,Ben Mee,footystats:3940,,待内部匹配
+EPL,2018/2019,player,footystats:3941,Michael Keane,footystats:3941,,待内部匹配
+EPL,2018/2019,player,footystats:3946,Sam Vokes,footystats:3946,,待内部匹配
+EPL,2018/2019,player,footystats:3947,Andre Gray,footystats:3947,,待内部匹配
+EPL,2018/2019,player,footystats:3948,Łukasz Fabiański,footystats:3948,,待内部匹配
+EPL,2018/2019,player,footystats:3950,Federico Fernández,footystats:3950,,待内部匹配
+EPL,2018/2019,player,footystats:3954,Jack Cork,footystats:3954,,待内部匹配
+EPL,2018/2019,player,footystats:3957,Fernando Llorente Torres,footystats:3957,,待内部匹配
+EPL,2018/2019,player,footystats:3959,Johann Berg Guðmunds­son,footystats:3959,,待内部匹配
+EPL,2018/2019,player,footystats:3964,James Tarkowski,footystats:3964,,待内部匹配
+EPL,2018/2019,player,footystats:3973,Wayne Hennessey,footystats:3973,,待内部匹配
+EPL,2018/2019,player,footystats:3975,Scott Dann,footystats:3975,,待内部匹配
+EPL,2018/2019,player,footystats:3976,Joel Ward,footystats:3976,,待内部匹配
+EPL,2018/2019,player,footystats:3977,Pape N'Diaye Souaré,footystats:3977,,待内部匹配
+EPL,2018/2019,player,footystats:3980,Jason Puncheon,footystats:3980,,待内部匹配
+EPL,2018/2019,player,footystats:3981,Andros Townsend,footystats:3981,,待内部匹配
+EPL,2018/2019,player,footystats:3982,Wilfried Zaha,footystats:3982,,待内部匹配
+EPL,2018/2019,player,footystats:3983,Connor Wickham,footystats:3983,,待内部匹配
+EPL,2018/2019,player,footystats:3984,Ben Foster,footystats:3984,,待内部匹配
+EPL,2018/2019,player,footystats:3987,Jonny Evans,footystats:3987,,待内部匹配
+EPL,2018/2019,player,footystats:39933,Diogo Dalot,footystats:39933,,待内部匹配
+EPL,2018/2019,player,footystats:3997,Martin Kelly,footystats:3997,,待内部匹配
+EPL,2018/2019,player,footystats:4000,Julián Speroni,footystats:4000,,待内部匹配
+EPL,2018/2019,player,footystats:4010,Phil Jagielka,footystats:4010,,待内部匹配
+EPL,2018/2019,player,footystats:4013,Mason Holgate,footystats:4013,,待内部匹配
+EPL,2018/2019,player,footystats:4015,James McCarthy,footystats:4015,,待内部匹配
+EPL,2018/2019,player,footystats:4016,Idrissa Gueye,footystats:4016,,待内部匹配
+EPL,2018/2019,player,footystats:4017,Ross Barkley,footystats:4017,,待内部匹配
+EPL,2018/2019,player,footystats:4019,Gerard Deulofeu,footystats:4019,,待内部匹配
+EPL,2018/2019,player,footystats:4021,Aaron Lennon,footystats:4021,,待内部匹配
+EPL,2018/2019,player,footystats:4026,Tom Davies,footystats:4026,,待内部匹配
+EPL,2018/2019,player,footystats:4031,Ben Gibson,footystats:4031,,待内部匹配
+EPL,2018/2019,player,footystats:4041,Phil Bardsley,footystats:4041,,待内部匹配
+EPL,2018/2019,player,footystats:4055,Peter Crouch,footystats:4055,,待内部匹配
+EPL,2018/2019,player,footystats:4059,Fraser Forster,footystats:4059,,待内部匹配
+EPL,2018/2019,player,footystats:4060,Maya Yoshida,footystats:4060,,待内部匹配
+EPL,2018/2019,player,footystats:4062,Virgil van Dijk,footystats:4062,,待内部匹配
+EPL,2018/2019,player,footystats:4063,Matt Targett,footystats:4063,,待内部匹配
+EPL,2018/2019,player,footystats:4064,Steven Davis,footystats:4064,,待内部匹配
+EPL,2018/2019,player,footystats:4066,Nathan Redmond,footystats:4066,,待内部匹配
+EPL,2018/2019,player,footystats:4067,James Ward-Prowse,footystats:4067,,待内部匹配
+EPL,2018/2019,player,footystats:4070,José Holebas,footystats:4070,,待内部匹配
+EPL,2018/2019,player,footystats:4071,Miguel Ángel Britos Cabrera,footystats:4071,,待内部匹配
+EPL,2018/2019,player,footystats:4072,Craig Cathcart,footystats:4072,,待内部匹配
+EPL,2018/2019,player,footystats:4074,Étienne Capoue,footystats:4074,,待内部匹配
+EPL,2018/2019,player,footystats:4077,Troy Deeney,footystats:4077,,待内部匹配
+EPL,2018/2019,player,footystats:4079,Charlie Austin,footystats:4079,,待内部匹配
+EPL,2018/2019,player,footystats:4083,Alex McCarthy,footystats:4083,,待内部匹配
+EPL,2018/2019,player,footystats:4089,Matěj Vydra,footystats:4089,,待内部匹配
+EPL,2018/2019,player,footystats:4095,Patrick van Aanholt,footystats:4095,,待内部匹配
+EPL,2018/2019,player,footystats:4100,Jermain Defoe,footystats:4100,,待内部匹配
+EPL,2018/2019,player,footystats:4106,Jordan Pickford,footystats:4106,,待内部匹配
+EPL,2018/2019,player,footystats:4107,Artur Boruc,footystats:4107,,待内部匹配
+EPL,2018/2019,player,footystats:4108,Simon Francis,footystats:4108,,待内部匹配
+EPL,2018/2019,player,footystats:4109,Charlie Daniels,footystats:4109,,待内部匹配
+EPL,2018/2019,player,footystats:4110,Adam Smith,footystats:4110,,待内部匹配
+EPL,2018/2019,player,footystats:4111,Steve Cook,footystats:4111,,待内部匹配
+EPL,2018/2019,player,footystats:4112,Andrew Surman,footystats:4112,,待内部匹配
+EPL,2018/2019,player,footystats:4113,Harry Arter,footystats:4113,,待内部匹配
+EPL,2018/2019,player,footystats:4114,Jordon Ibe,footystats:4114,,待内部匹配
+EPL,2018/2019,player,footystats:4115,Lewis Cook,footystats:4115,,待内部匹配
+EPL,2018/2019,player,footystats:4116,Callum Wilson,footystats:4116,,待内部匹配
+EPL,2018/2019,player,footystats:4117,Joshua King,footystats:4117,,待内部匹配
+EPL,2018/2019,player,footystats:4120,Luke Shaw,footystats:4120,,待内部匹配
+EPL,2018/2019,player,footystats:4121,Eric Bailly,footystats:4121,,待内部匹配
+EPL,2018/2019,player,footystats:4124,Juan Mata,footystats:4124,,待内部匹配
+EPL,2018/2019,player,footystats:4125,Ander Herrera,footystats:4125,,待内部匹配
+EPL,2018/2019,player,footystats:4128,Anthony Martial,footystats:4128,,待内部匹配
+EPL,2018/2019,player,footystats:4133,Dan Gosling,footystats:4133,,待内部匹配
+EPL,2018/2019,player,footystats:4135,Nathan Aké,footystats:4135,,待内部匹配
+EPL,2018/2019,player,footystats:4136,Morgan Schneiderlin,footystats:4136,,待内部匹配
+EPL,2018/2019,player,footystats:4139,Faustino Marcos Alberto Rojo,footystats:4139,,待内部匹配
+EPL,2018/2019,player,footystats:4140,Marcus Rashford,footystats:4140,,待内部匹配
+EPL,2018/2019,player,footystats:4142,Calum Chambers,footystats:4142,,待内部匹配
+EPL,2018/2019,player,footystats:4144,Dejan Lovren,footystats:4144,,待内部匹配
+EPL,2018/2019,player,footystats:4147,Georginio Wijnaldum,footystats:4147,,待内部匹配
+EPL,2018/2019,player,footystats:4148,Adam Lallana,footystats:4148,,待内部匹配
+EPL,2018/2019,player,footystats:4149,Jordan Henderson,footystats:4149,,待内部匹配
+EPL,2018/2019,player,footystats:4151,Sadio Mané,footystats:4151,,待内部匹配
+EPL,2018/2019,player,footystats:4156,Trent Alexander-Arnold,footystats:4156,,待内部匹配
+EPL,2018/2019,player,footystats:4160,Gary Cahill,footystats:4160,,待内部匹配
+EPL,2018/2019,player,footystats:4162,Cesar Azpilicueta,footystats:4162,,待内部匹配
+EPL,2018/2019,player,footystats:4164,Nemanja Matić,footystats:4164,,待内部匹配
+EPL,2018/2019,player,footystats:4165,Eden Hazard,footystats:4165,,待内部匹配
+EPL,2018/2019,player,footystats:4167,N'Golo Kanté,footystats:4167,,待内部匹配
+EPL,2018/2019,player,footystats:4172,Mark Noble,footystats:4172,,待内部匹配
+EPL,2018/2019,player,footystats:4173,Cheikhou Kouyaté,footystats:4173,,待内部匹配
+EPL,2018/2019,player,footystats:4174,Michail Antonio,footystats:4174,,待内部匹配
+EPL,2018/2019,player,footystats:4175,Andy Carroll,footystats:4175,,待内部匹配
+EPL,2018/2019,player,footystats:4178,Pedro Rodriguez,footystats:4178,,待内部匹配
+EPL,2018/2019,player,footystats:4179,Victor Moses,footystats:4179,,待内部匹配
+EPL,2018/2019,player,footystats:4181,Asmir Begović,footystats:4181,,待内部匹配
+EPL,2018/2019,player,footystats:4183,Ruben Loftus-Cheek,footystats:4183,,待内部匹配
+EPL,2018/2019,player,footystats:41847,Konstantinos Mavropanos,footystats:41847,,待内部匹配
+EPL,2018/2019,player,footystats:4190,Angelo Ogbonna,footystats:4190,,待内部匹配
+EPL,2018/2019,player,footystats:4192,Paul Pogba,footystats:4192,,待内部匹配
+EPL,2018/2019,player,footystats:4193,Chris Smalling,footystats:4193,,待内部匹配
+EPL,2018/2019,player,footystats:4194,Ashley Young,footystats:4194,,待内部匹配
+EPL,2018/2019,player,footystats:4195,Ramadan Sobhi,footystats:4195,,待内部匹配
+EPL,2018/2019,player,footystats:4196,Ki Sung-yueng,footystats:4196,,待内部匹配
+EPL,2018/2019,player,footystats:4199,James Tomkins,footystats:4199,,待内部匹配
+EPL,2018/2019,player,footystats:4201,Abdoulaye Doucouré,footystats:4201,,待内部匹配
+EPL,2018/2019,player,footystats:4203,Nathaniel Chalobah,footystats:4203,,待内部匹配
+EPL,2018/2019,player,footystats:4215,Ryan Fraser,footystats:4215,,待内部匹配
+EPL,2018/2019,player,footystats:4221,James McArthur,footystats:4221,,待内部匹配
+EPL,2018/2019,player,footystats:4226,Javier Manquillo,footystats:4226,,待内部匹配
+EPL,2018/2019,player,footystats:4227,Ryan Bertrand,footystats:4227,,待内部匹配
+EPL,2018/2019,player,footystats:4229,Christian Kabasele,footystats:4229,,待内部匹配
+EPL,2018/2019,player,footystats:4230,Roberto Pereyra,footystats:4230,,待内部匹配
+EPL,2018/2019,player,footystats:4231,Daryl Janmaat,footystats:4231,,待内部匹配
+EPL,2018/2019,player,footystats:4232,Isaac Success,footystats:4232,,待内部匹配
+EPL,2018/2019,player,footystats:4233,Harry Maguire,footystats:4233,,待内部匹配
+EPL,2018/2019,player,footystats:4238,Manuel Lanzini,footystats:4238,,待内部匹配
+EPL,2018/2019,player,footystats:4239,Jesse Lingard,footystats:4239,,待内部匹配
+EPL,2018/2019,player,footystats:4241,Junior Stanislas,footystats:4241,,待内部匹配
+EPL,2018/2019,player,footystats:4244,Jeff Hendrick,footystats:4244,,待内部匹配
+EPL,2018/2019,player,footystats:4251,Adama Traoré,footystats:4251,,待内部匹配
+EPL,2018/2019,player,footystats:4255,Luke Dreher,footystats:4255,,待内部匹配
+EPL,2018/2019,player,footystats:4262,Marcos Alonso,footystats:4262,,待内部匹配
+EPL,2018/2019,player,footystats:4264,Séamus Coleman,footystats:4264,,待内部匹配
+EPL,2018/2019,player,footystats:4272,Robert Kenedy Nunes do Nascimento,footystats:4272,,待内部匹配
+EPL,2018/2019,player,footystats:4274,Bakary Sako,footystats:4274,,待内部匹配
+EPL,2018/2019,player,footystats:4280,Timothy Fosu-Mensah,footystats:4280,,待内部匹配
+EPL,2018/2019,player,footystats:4281,Lys Mousset,footystats:4281,,待内部匹配
+EPL,2018/2019,player,footystats:4284,Alfie Mawson,footystats:4284,,待内部匹配
+EPL,2018/2019,player,footystats:4290,Matteo Darmian,footystats:4290,,待内部匹配
+EPL,2018/2019,player,footystats:4292,Dominic Solanke,footystats:4292,,待内部匹配
+EPL,2018/2019,player,footystats:4293,Tyrone Mings,footystats:4293,,待内部匹配
+EPL,2018/2019,player,footystats:4296,Aaron Cresswell,footystats:4296,,待内部匹配
+EPL,2018/2019,player,footystats:4298,Adrian Mariappa,footystats:4298,,待内部匹配
+EPL,2018/2019,player,footystats:4301,Kevin Long,footystats:4301,,待内部匹配
+EPL,2018/2019,player,footystats:4304,Jack Stephens,footystats:4304,,待内部匹配
+EPL,2018/2019,player,footystats:4305,Ashley Barnes,footystats:4305,,待内部匹配
+EPL,2018/2019,player,footystats:4308,Dominic Calvert-Lewin,footystats:4308,,待内部匹配
+EPL,2018/2019,player,footystats:4314,Phil Jones,footystats:4314,,待内部匹配
+EPL,2018/2019,player,footystats:4323,Joshua Sims,footystats:4323,,待内部匹配
+EPL,2018/2019,player,footystats:4328,Domingos Quina,footystats:4328,,待内部匹配
+EPL,2018/2019,player,footystats:4330,Kurt Zouma,footystats:4330,,待内部匹配
+EPL,2018/2019,player,footystats:4332,Aaron Wan-Bissaka,footystats:4332,,待内部匹配
+EPL,2018/2019,player,footystats:4335,Jonjoe Kenny,footystats:4335,,待内部匹配
+EPL,2018/2019,player,footystats:4337,Declan Rice,footystats:4337,,待内部匹配
+EPL,2018/2019,player,footystats:4350,Ademola Lookman,footystats:4350,,待内部匹配
+EPL,2018/2019,player,footystats:4351,Joe Gomez,footystats:4351,,待内部匹配
+EPL,2018/2019,player,footystats:4362,Mamadou Sakho,footystats:4362,,待内部匹配
+EPL,2018/2019,player,footystats:4367,Robbie Brady,footystats:4367,,待内部匹配
+EPL,2018/2019,player,footystats:4368,Ashley Westwood,footystats:4368,,待内部匹配
+EPL,2018/2019,player,footystats:4370,Jordan Ayew,footystats:4370,,待内部匹配
+EPL,2018/2019,player,footystats:4389,Scott McTominay,footystats:4389,,待内部匹配
+EPL,2018/2019,player,footystats:4399,Sam Surridge,footystats:4399,,待内部匹配
+EPL,2018/2019,player,footystats:4401,Angel Gomes,footystats:4401,,待内部匹配
+EPL,2018/2019,player,footystats:4408,Matt Ritchie,footystats:4408,,待内部匹配
+EPL,2018/2019,player,footystats:4410,Ciaran Clark,footystats:4410,,待内部匹配
+EPL,2018/2019,player,footystats:4412,Leandro Bacuna,footystats:4412,,待内部匹配
+EPL,2018/2019,player,footystats:4424,John Ruddy,footystats:4424,,待内部匹配
+EPL,2018/2019,player,footystats:4433,Glenn Murray,footystats:4433,,待内部匹配
+EPL,2018/2019,player,footystats:4438,Ryan Bennett,footystats:4438,,待内部匹配
+EPL,2018/2019,player,footystats:4457,Jonjo Shelvey,footystats:4457,,待内部匹配
+EPL,2018/2019,player,footystats:4474,Aleksandar Mitrović,footystats:4474,,待内部匹配
+EPL,2018/2019,player,footystats:4476,Ayoze Perez,footystats:4476,,待内部匹配
+EPL,2018/2019,player,footystats:4479,Paulo Gazzaniga,footystats:4479,,待内部匹配
+EPL,2018/2019,player,footystats:4490,Danny Ings,footystats:4490,,待内部匹配
+EPL,2018/2019,player,footystats:4514,Joe Bennett,footystats:4514,,待内部匹配
+EPL,2018/2019,player,footystats:4519,Alex Pritchard,footystats:4519,,待内部匹配
+EPL,2018/2019,player,footystats:4531,Jamaal Lascelles,footystats:4531,,待内部匹配
+EPL,2018/2019,player,footystats:4532,DeAndre Yedlin,footystats:4532,,待内部匹配
+EPL,2018/2019,player,footystats:4543,Paul Dummett,footystats:4543,,待内部匹配
+EPL,2018/2019,player,footystats:4600,Kyle Walker-Peters,footystats:4600,,待内部匹配
+EPL,2018/2019,player,footystats:460848,Antonio Valencia,footystats:460848,,待内部匹配
+EPL,2018/2019,player,footystats:460854,Cesc Fabregas,footystats:460854,,待内部匹配
+EPL,2018/2019,player,footystats:461105,Moussa Dembele,footystats:461105,,待内部匹配
+EPL,2018/2019,player,footystats:461248,James Milner,footystats:461248,,待内部匹配
+EPL,2018/2019,player,footystats:461296,David Silva,footystats:461296,,待内部匹配
+EPL,2018/2019,player,footystats:461317,Pablo Zabaleta,footystats:461317,,待内部匹配
+EPL,2018/2019,player,footystats:461319,Alexis Sanchez,footystats:461319,,待内部匹配
+EPL,2018/2019,player,footystats:461507,Daniel Sturridge,footystats:461507,,待内部匹配
+EPL,2018/2019,player,footystats:461525,Gonzalo Higuain,footystats:461525,,待内部匹配
+EPL,2018/2019,player,footystats:461579,Willian,footystats:461579,,待内部匹配
+EPL,2018/2019,player,footystats:461643,Marouane Fellaini,footystats:461643,,待内部匹配
+EPL,2018/2019,player,footystats:461665,Carlos Sánchez,footystats:461665,,待内部匹配
+EPL,2018/2019,player,footystats:461917,David Luiz,footystats:461917,,待内部匹配
+EPL,2018/2019,player,footystats:461919,João Moutinho,footystats:461919,,待内部匹配
+EPL,2018/2019,player,footystats:462063,Stefano Okaka,footystats:462063,,待内部匹配
+EPL,2018/2019,player,footystats:462267,Divock Origi,footystats:462267,,待内部匹配
+EPL,2018/2019,player,footystats:4626,Jazz Richards,footystats:4626,,待内部匹配
+EPL,2018/2019,player,footystats:462734,Leon Balogun,footystats:462734,,待内部匹配
+EPL,2018/2019,player,footystats:4630,Anthony Knockaert,footystats:4630,,待内部匹配
+EPL,2018/2019,player,footystats:4631,Chris Wood,footystats:4631,,待内部匹配
+EPL,2018/2019,player,footystats:463244,Christian Benteke,footystats:463244,,待内部匹配
+EPL,2018/2019,player,footystats:463275,Javier Hernandez,footystats:463275,,待内部匹配
+EPL,2018/2019,player,footystats:4634,Christian Atsu Twasam,footystats:4634,,待内部匹配
+EPL,2018/2019,player,footystats:463422,Gylfi Sigurdsson,footystats:463422,,待内部匹配
+EPL,2018/2019,player,footystats:463459,Rondon,footystats:463459,,待内部匹配
+EPL,2018/2019,player,footystats:463545,David de Gea,footystats:463545,,待内部匹配
+EPL,2018/2019,player,footystats:463651,Nathaniel Clyne,footystats:463651,,待内部匹配
+EPL,2018/2019,player,footystats:463652,Nicolas Otamendi,footystats:463652,,待内部匹配
+EPL,2018/2019,player,footystats:463847,Danilo,footystats:463847,,待内部匹配
+EPL,2018/2019,player,footystats:463911,Romelu Lukaku,footystats:463911,,待内部匹配
+EPL,2018/2019,player,footystats:4644,David Junior Hoilett,footystats:4644,,待内部匹配
+EPL,2018/2019,player,footystats:464526,Christian Eriksen,footystats:464526,,待内部匹配
+EPL,2018/2019,player,footystats:464606,Joel Matip,footystats:464606,,待内部匹配
+EPL,2018/2019,player,footystats:464624,Alisson Becker,footystats:464624,,待内部匹配
+EPL,2018/2019,player,footystats:464647,Roberto Firmino,footystats:464647,,待内部匹配
+EPL,2018/2019,player,footystats:464679,Fabian Schär,footystats:464679,,待内部匹配
+EPL,2018/2019,player,footystats:464784,Jose Izquierdo,footystats:464784,,待内部匹配
+EPL,2018/2019,player,footystats:464928,Cedric Soares,footystats:464928,,待内部匹配
+EPL,2018/2019,player,footystats:464975,Pedro Obiang,footystats:464975,,待内部匹配
+EPL,2018/2019,player,footystats:464988,Mohamed Salah,footystats:464988,,待内部匹配
+EPL,2018/2019,player,footystats:465343,Denis Suárez,footystats:465343,,待内部匹配
+EPL,2018/2019,player,footystats:465384,Mohamed Elneny,footystats:465384,,待内部匹配
+EPL,2018/2019,player,footystats:465666,Raheem Sterling,footystats:465666,,待内部匹配
+EPL,2018/2019,player,footystats:465892,Sergio Rico,footystats:465892,,待内部匹配
+EPL,2018/2019,player,footystats:466228,Michy Batshuayi,footystats:466228,,待内部匹配
+EPL,2018/2019,player,footystats:4667,Mohamed Diamé,footystats:4667,,待内部匹配
+EPL,2018/2019,player,footystats:466938,Ederson,footystats:466938,,待内部匹配
+EPL,2018/2019,player,footystats:467254,Jonny Castro,footystats:467254,,待内部匹配
+EPL,2018/2019,player,footystats:467464,Oumar Niasse,footystats:467464,,待内部匹配
+EPL,2018/2019,player,footystats:467624,Fabinho,footystats:467624,,待内部匹配
+EPL,2018/2019,player,footystats:468588,Andreas Pereira,footystats:468588,,待内部匹配
+EPL,2018/2019,player,footystats:468886,Jefferson Lerma,footystats:468886,,待内部匹配
+EPL,2018/2019,player,footystats:469097,Bernardo Silva,footystats:469097,,待内部匹配
+EPL,2018/2019,player,footystats:469776,Kelechi Iheanacho,footystats:469776,,待内部匹配
+EPL,2018/2019,player,footystats:470522,Lucas Torreira,footystats:470522,,待内部匹配
+EPL,2018/2019,player,footystats:470871,Gabriel Jesus,footystats:470871,,待内部匹配
+EPL,2018/2019,player,footystats:4767,Sam Gallagher,footystats:4767,,待内部匹配
+EPL,2018/2019,player,footystats:4811,Aron Einar Gunnarsson,footystats:4811,,待内部匹配
+EPL,2018/2019,player,footystats:4841,Neil Leonard Dula Etheridge,footystats:4841,,待内部匹配
+EPL,2018/2019,player,footystats:4877,Josh Murphy,footystats:4877,,待内部匹配
+EPL,2018/2019,player,footystats:4887,Isaac Hayden,footystats:4887,,待内部匹配
+EPL,2018/2019,player,footystats:4894,Ryan Fredericks,footystats:4894,,待内部匹配
+EPL,2018/2019,player,footystats:4896,Marcus Bettinelli,footystats:4896,,待内部匹配
+EPL,2018/2019,player,footystats:4930,Rhys Healey,footystats:4930,,待内部匹配
+EPL,2018/2019,player,footystats:5175,Alexandre Nascimento Costa Silva,footystats:5175,,待内部匹配
+EPL,2018/2019,player,footystats:5517,Leonardo Bonatini Lohner Maia,footystats:5517,,待内部匹配
+EPL,2018/2019,player,footystats:566675,Fernandinho,footystats:566675,,待内部匹配
+EPL,2018/2019,player,footystats:5996,Ricardo Pereira,footystats:5996,,待内部匹配
+EPL,2018/2019,player,footystats:60246,Chris Mepham,footystats:60246,,待内部匹配
+EPL,2018/2019,player,footystats:6093,Jean Michaël Seri,footystats:6093,,待内部匹配
+EPL,2018/2019,player,footystats:6339,Hélder Wander Sousa Azevedo Costa,footystats:6339,,待内部匹配
+EPL,2018/2019,player,footystats:64822,Max Kilman,footystats:64822,,待内部匹配
+EPL,2018/2019,player,footystats:6727,Ryan Guno Babel,footystats:6727,,待内部匹配
+EPL,2018/2019,player,footystats:70880,Martin Dúbravka,footystats:70880,,待内部匹配
+EPL,2018/2019,player,footystats:7183,David Button,footystats:7183,,待内部匹配
+EPL,2018/2019,player,footystats:7185,Denis Odoi,footystats:7185,,待内部匹配
+EPL,2018/2019,player,footystats:7187,Kevin McDonald,footystats:7187,,待内部匹配
+EPL,2018/2019,player,footystats:7188,Floyd Ayité,footystats:7188,,待内部匹配
+EPL,2018/2019,player,footystats:7189,Tom Cairney,footystats:7189,,待内部匹配
+EPL,2018/2019,player,footystats:7193,Tim Ream,footystats:7193,,待内部匹配
+EPL,2018/2019,player,footystats:7207,Lee Peltier,footystats:7207,,待内部匹配
+EPL,2018/2019,player,footystats:7208,Bruno Écuélé Manga,footystats:7208,,待内部匹配
+EPL,2018/2019,player,footystats:7210,Joe Ralls,footystats:7210,,待内部匹配
+EPL,2018/2019,player,footystats:7218,Kenneth Dahrup Zohorè,footystats:7218,,待内部匹配
+EPL,2018/2019,player,footystats:7219,Sean Morrison,footystats:7219,,待内部匹配
+EPL,2018/2019,player,footystats:7222,Shane Duffy,footystats:7222,,待内部匹配
+EPL,2018/2019,player,footystats:7229,Jacob Murphy,footystats:7229,,待内部匹配
+EPL,2018/2019,player,footystats:7241,Joe Bryan,footystats:7241,,待内部匹配
+EPL,2018/2019,player,footystats:7255,Bobby Reid,footystats:7255,,待内部匹配
+EPL,2018/2019,player,footystats:7265,Cyrus Christie,footystats:7265,,待内部匹配
+EPL,2018/2019,player,footystats:7268,Gaëtan Bong Songo,footystats:7268,,待内部匹配
+EPL,2018/2019,player,footystats:7269,Bruno Saltor Grau,footystats:7269,,待内部匹配
+EPL,2018/2019,player,footystats:7270,Lewis Dunk,footystats:7270,,待内部匹配
+EPL,2018/2019,player,footystats:7271,Beram Kayal,footystats:7271,,待内部匹配
+EPL,2018/2019,player,footystats:7274,Will Hughes,footystats:7274,,待内部匹配
+EPL,2018/2019,player,footystats:7286,Chris Löwe,footystats:7286,,待内部匹配
+EPL,2018/2019,player,footystats:7287,Christopher Schindler,footystats:7287,,待内部匹配
+EPL,2018/2019,player,footystats:7288,Tom Smith,footystats:7288,,待内部匹配
+EPL,2018/2019,player,footystats:7289,Rajiv van La Parra,footystats:7289,,待内部匹配
+EPL,2018/2019,player,footystats:7290,Jonathan Hogg,footystats:7290,,待内部匹配
+EPL,2018/2019,player,footystats:7291,Aaron Mooy,footystats:7291,,待内部匹配
+EPL,2018/2019,player,footystats:7309,Joel Coleman,footystats:7309,,待内部匹配
+EPL,2018/2019,player,footystats:7366,Hamza Choudhury,footystats:7366,,待内部匹配
+EPL,2018/2019,player,footystats:7382,Daniel Williams,footystats:7382,,待内部匹配
+EPL,2018/2019,player,footystats:7388,Greg Cunningham,footystats:7388,,待内部匹配
+EPL,2018/2019,player,footystats:7415,Danny Ward,footystats:7415,,待内部匹配
+EPL,2018/2019,player,footystats:7418,Matt Doherty,footystats:7418,,待内部匹配
+EPL,2018/2019,player,footystats:7432,Conor Coady,footystats:7432,,待内部匹配
+EPL,2018/2019,player,footystats:7444,Souleymane Bamba,footystats:7444,,待内部匹配
+EPL,2018/2019,player,footystats:7445,Charlie Taylor,footystats:7445,,待内部匹配
+EPL,2018/2019,player,footystats:746,Callum Paterson,footystats:746,,待内部匹配
+EPL,2018/2019,player,footystats:7475,Dale Stephens,footystats:7475,,待内部匹配
+EPL,2018/2019,player,footystats:7496,Ryan Sessegnon,footystats:7496,,待内部匹配
+EPL,2018/2019,player,footystats:7516,Kadeem Raymond Mathurin-Harris,footystats:7516,,待内部匹配
+EPL,2018/2019,player,footystats:7537,Neeskens Kebano,footystats:7537,,待内部匹配
+EPL,2018/2019,player,footystats:7570,Romain Saïss,footystats:7570,,待内部匹配
+EPL,2018/2019,player,footystats:7602,Philip Billing,footystats:7602,,待内部匹配
+EPL,2018/2019,player,footystats:7604,Solly March,footystats:7604,,待内部匹配
+EPL,2018/2019,player,footystats:762,Stuart Armstrong,footystats:762,,待内部匹配
+EPL,2018/2019,player,footystats:7640,Morgan Gibbs-White,footystats:7640,,待内部匹配
+EPL,2018/2019,player,footystats:7654,Collin Quaner,footystats:7654,,待内部匹配
+EPL,2018/2019,player,footystats:776,Stefan Marius Johansen,footystats:776,,待内部匹配
+EPL,2018/2019,player,footystats:8047,Gary Madine,footystats:8047,,待内部匹配
+EPL,2018/2019,player,footystats:8062,Karlan Ahearne-Grant,footystats:8062,,待内部匹配
+EPL,2018/2019,player,footystats:839,James Maddison,footystats:839,,待内部匹配
+EPL,2018/2019,player,footystats:8810,Nathaniel Mendez-Laing,footystats:8810,,待内部匹配
+EPL,2018/2019,player,footystats:890,Emerson Hyndman,footystats:890,,待内部匹配
+EPL,2018/2019,player,footystats:897,Sean Longstaff,footystats:897,,待内部匹配
+EPL,2018/2019,player,footystats:9039,David Brooks,footystats:9039,,待内部匹配
+EPL,2018/2019,player,footystats:9115,Luke Amos,footystats:9115,,待内部匹配
+EPL,2018/2019,player,footystats:9926,Will Norris,footystats:9926,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-005,Burnley,fjelstul:T-005|footystats:145,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-007,Everton,fjelstul:T-007|footystats:144,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-012,Wolverhampton Wanderers,fjelstul:T-012|footystats:223,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-021,Manchester City,fjelstul:T-021|footystats:93,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-022,Manchester United,fjelstul:T-022|footystats:149,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-029,Arsenal,fjelstul:T-029|footystats:59,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-030,Liverpool,fjelstul:T-030|footystats:151,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-032,Newcastle United,fjelstul:T-032|footystats:157,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-036,Leicester City,fjelstul:T-036|footystats:108,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-051,Chelsea,fjelstul:T-051|footystats:152,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-055,Fulham,fjelstul:T-055|footystats:162,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-058,Tottenham Hotspur,fjelstul:T-058|footystats:92,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-059,Huddersfield Town,fjelstul:T-059|footystats:217,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-063,West Ham United,fjelstul:T-063|footystats:153,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-065,Brighton & Hove Albion,fjelstul:T-065|footystats:209,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-067,Cardiff City,fjelstul:T-067|footystats:161,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-068,Crystal Palace,fjelstul:T-068|footystats:143,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-081,Southampton,fjelstul:T-081|footystats:146,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-085,Watford,fjelstul:T-085|footystats:155,,待内部匹配
+EPL,2018/2019,team,fjelstul:T-102,Bournemouth,fjelstul:T-102|footystats:148,,待内部匹配
+ESP,2017/2018,team,wyscout:674,Valencia,wyscout:674,,待内部匹配
+ESP,2017/2018,team,wyscout:675,Real Madrid,wyscout:675,,待内部匹配
+ESP,2017/2018,team,wyscout:676,Barcelona,wyscout:676,,待内部匹配
+ESP,2017/2018,team,wyscout:677,Deportivo La Coruña,wyscout:677,,待内部匹配
+ESP,2017/2018,team,wyscout:678,Athletic Club,wyscout:678,,待内部匹配
+ESP,2017/2018,team,wyscout:679,Atlético Madrid,wyscout:679,,待内部匹配
+ESP,2017/2018,team,wyscout:680,Sevilla,wyscout:680,,待内部匹配
+ESP,2017/2018,team,wyscout:682,Villarreal,wyscout:682,,待内部匹配
+ESP,2017/2018,team,wyscout:683,Málaga,wyscout:683,,待内部匹配
+ESP,2017/2018,team,wyscout:684,Real Betis,wyscout:684,,待内部匹配
+ESP,2017/2018,team,wyscout:687,Real Sociedad,wyscout:687,,待内部匹配
+ESP,2017/2018,team,wyscout:691,Espanyol,wyscout:691,,待内部匹配
+ESP,2017/2018,team,wyscout:692,Celta de Vigo,wyscout:692,,待内部匹配
+ESP,2017/2018,team,wyscout:695,Levante,wyscout:695,,待内部匹配
+ESP,2017/2018,team,wyscout:696,Deportivo Alavés,wyscout:696,,待内部匹配
+ESP,2017/2018,team,wyscout:698,Getafe,wyscout:698,,待内部匹配
+ESP,2017/2018,team,wyscout:701,Eibar,wyscout:701,,待内部匹配
+ESP,2017/2018,team,wyscout:712,Leganés,wyscout:712,,待内部匹配
+ESP,2017/2018,team,wyscout:714,Las Palmas,wyscout:714,,待内部匹配
+ESP,2017/2018,team,wyscout:756,Girona,wyscout:756,,待内部匹配
+FRA,2017/2018,team,wyscout:19830,Monaco,wyscout:19830,,待内部匹配
+FRA,2017/2018,team,wyscout:3766,Olympique Lyonnais,wyscout:3766,,待内部匹配
+FRA,2017/2018,team,wyscout:3767,PSG,wyscout:3767,,待内部匹配
+FRA,2017/2018,team,wyscout:3770,Nantes,wyscout:3770,,待内部匹配
+FRA,2017/2018,team,wyscout:3771,Olympique Marseille,wyscout:3771,,待内部匹配
+FRA,2017/2018,team,wyscout:3772,Bordeaux,wyscout:3772,,待内部匹配
+FRA,2017/2018,team,wyscout:3774,Rennes,wyscout:3774,,待内部匹配
+FRA,2017/2018,team,wyscout:3775,Nice,wyscout:3775,,待内部匹配
+FRA,2017/2018,team,wyscout:3776,Lille,wyscout:3776,,待内部匹配
+FRA,2017/2018,team,wyscout:3777,Metz,wyscout:3777,,待内部匹配
+FRA,2017/2018,team,wyscout:3779,Strasbourg,wyscout:3779,,待内部匹配
+FRA,2017/2018,team,wyscout:3780,Toulouse,wyscout:3780,,待内部匹配
+FRA,2017/2018,team,wyscout:3782,Saint-Étienne,wyscout:3782,,待内部匹配
+FRA,2017/2018,team,wyscout:3783,Caen,wyscout:3783,,待内部匹配
+FRA,2017/2018,team,wyscout:3785,Guingamp,wyscout:3785,,待内部匹配
+FRA,2017/2018,team,wyscout:3787,Montpellier,wyscout:3787,,待内部匹配
+FRA,2017/2018,team,wyscout:3789,Amiens SC,wyscout:3789,,待内部匹配
+FRA,2017/2018,team,wyscout:3795,Troyes,wyscout:3795,,待内部匹配
+FRA,2017/2018,team,wyscout:3799,Angers,wyscout:3799,,待内部匹配
+FRA,2017/2018,team,wyscout:3804,Dijon,wyscout:3804,,待内部匹配
+GER,2017/2018,team,wyscout:2443,Werder Bremen,wyscout:2443,,待内部匹配
+GER,2017/2018,team,wyscout:2444,Bayern München,wyscout:2444,,待内部匹配
+GER,2017/2018,team,wyscout:2445,Stuttgart,wyscout:2445,,待内部匹配
+GER,2017/2018,team,wyscout:2446,Bayer Leverkusen,wyscout:2446,,待内部匹配
+GER,2017/2018,team,wyscout:2447,Borussia Dortmund,wyscout:2447,,待内部匹配
+GER,2017/2018,team,wyscout:2449,Schalke 04,wyscout:2449,,待内部匹配
+GER,2017/2018,team,wyscout:2450,Hamburger SV,wyscout:2450,,待内部匹配
+GER,2017/2018,team,wyscout:2451,Wolfsburg,wyscout:2451,,待内部匹配
+GER,2017/2018,team,wyscout:2453,Freiburg,wyscout:2453,,待内部匹配
+GER,2017/2018,team,wyscout:2454,Borussia M'gladbach,wyscout:2454,,待内部匹配
+GER,2017/2018,team,wyscout:2455,Hannover 96,wyscout:2455,,待内部匹配
+GER,2017/2018,team,wyscout:2457,Hertha BSC,wyscout:2457,,待内部匹配
+GER,2017/2018,team,wyscout:2460,Mainz 05,wyscout:2460,,待内部匹配
+GER,2017/2018,team,wyscout:2462,Eintracht Frankfurt,wyscout:2462,,待内部匹配
+GER,2017/2018,team,wyscout:2463,Köln,wyscout:2463,,待内部匹配
+GER,2017/2018,team,wyscout:2481,Augsburg,wyscout:2481,,待内部匹配
+GER,2017/2018,team,wyscout:2482,Hoffenheim,wyscout:2482,,待内部匹配
+GER,2017/2018,team,wyscout:2975,RB Leipzig,wyscout:2975,,待内部匹配
+ITA,2017/2018,team,wyscout:3157,Milan,wyscout:3157,,待内部匹配
+ITA,2017/2018,team,wyscout:3158,Roma,wyscout:3158,,待内部匹配
+ITA,2017/2018,team,wyscout:3159,Juventus,wyscout:3159,,待内部匹配
+ITA,2017/2018,team,wyscout:3161,Internazionale,wyscout:3161,,待内部匹配
+ITA,2017/2018,team,wyscout:3162,Lazio,wyscout:3162,,待内部匹配
+ITA,2017/2018,team,wyscout:3163,Udinese,wyscout:3163,,待内部匹配
+ITA,2017/2018,team,wyscout:3164,Sampdoria,wyscout:3164,,待内部匹配
+ITA,2017/2018,team,wyscout:3165,Chievo,wyscout:3165,,待内部匹配
+ITA,2017/2018,team,wyscout:3166,Bologna,wyscout:3166,,待内部匹配
+ITA,2017/2018,team,wyscout:3172,Atalanta,wyscout:3172,,待内部匹配
+ITA,2017/2018,team,wyscout:3173,Cagliari,wyscout:3173,,待内部匹配
+ITA,2017/2018,team,wyscout:3176,Fiorentina,wyscout:3176,,待内部匹配
+ITA,2017/2018,team,wyscout:3185,Torino,wyscout:3185,,待内部匹配
+ITA,2017/2018,team,wyscout:3187,Napoli,wyscout:3187,,待内部匹配
+ITA,2017/2018,team,wyscout:3193,Genoa,wyscout:3193,,待内部匹配
+ITA,2017/2018,team,wyscout:3194,Hellas Verona,wyscout:3194,,待内部匹配
+ITA,2017/2018,team,wyscout:3197,Crotone,wyscout:3197,,待内部匹配
+ITA,2017/2018,team,wyscout:3204,SPAL,wyscout:3204,,待内部匹配
+ITA,2017/2018,team,wyscout:3219,Benevento,wyscout:3219,,待内部匹配
+ITA,2017/2018,team,wyscout:3315,Sassuolo,wyscout:3315,,待内部匹配

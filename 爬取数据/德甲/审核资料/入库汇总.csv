@@ -1,0 +1,12 @@
+﻿指标代码,应核,取得,已通过,部分核验,口径待确认,存在冲突,未取得,不适用
+standings,1132,1132,1132,0,0,0,0,0
+player_goals,500,500,500,0,0,0,0,0
+player_saves,54,28,27,1,0,0,26,446
+player_assists,500,317,316,1,0,0,183,0
+player_shots_on_target,500,316,314,2,0,0,184,0
+player_key_passes,500,179,131,10,38,0,321,0
+team_goals,1132,1132,1132,0,0,0,0,0
+team_saves,1132,360,252,108,0,0,772,0
+team_possession,1132,360,216,144,0,0,772,0
+team_successful_interceptions,1132,238,180,58,0,0,894,0
+team_successful_clearances,1132,360,216,144,0,0,772,0

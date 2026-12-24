@@ -1,0 +1,637 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A full-match FIFA World Cup video metadata dataset with 40 YouTube matches linked to structured match statistics, lineups, event timelines, formations, venues, and prediction polls."><meta name="author" content="OneThree"><meta name="robots" content="index, follow"><meta name="msvalidate.01" content="D2DACB47E823A27BED79104A6244B3B0"><meta name="google-site-verification" content="kDuimJ6Kx59N7ZBwPgPk0l4SM5_rn7Pwb71CpM4w5SM"><meta name="theme-color" content="#315f56"><link rel="canonical" href="https://choucisan.github.io/collections/fwc_games/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta property="og:site_name" content="OneThree"><meta property="og:type" content="website"><meta property="og:title" content="FIFA World Cup Games | Collections"><meta property="og:description" content="A full-match FIFA World Cup video metadata dataset with 40 YouTube matches linked to structured match statistics, lineups, event timelines, formations, venues, and prediction polls."><meta property="og:url" content="https://choucisan.github.io/collections/fwc_games/"><meta property="og:image" content="https://choucisan.github.io/assets/collections/fwc_games/poster.jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="FIFA World Cup Games | Collections"><meta name="twitter:description" content="A full-match FIFA World Cup video metadata dataset with 40 YouTube matches linked to structured match statistics, lineups, event timelines, formations, venues, and prediction polls."><meta name="twitter:image" content="https://choucisan.github.io/assets/collections/fwc_games/poster.jpeg"><title>FIFA World Cup Games | Collections</title><link rel="stylesheet" href="/_astro/BaseLayout.CAz521Ur.css"></head> <body class> <header class="site-header is-visible" data-scroll-header data-header-mode="glass"> <nav class="nav" aria-label="Main navigation"> <a class="brand" href="/"> <img class="brand-mark" src="/assets/logo/logo-graph.png" alt="" aria-hidden="true"> <img class="brand-logo" src="/assets/logo/title.png" alt="OneThree"> </a> <div class="nav-links"> <a href="/publications/">Publications</a> <a href="/collections/">Collections</a> <a href="/workshops/">Workshops</a> <a href="/blogs/">Blogs</a> <a href="/slides/">Slides</a> <a href="/about/">About</a> </div> <a class="nav-button" href="https://github.com/choucisan" target="_blank" rel="noreferrer"> <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"> <path fill="currentColor" d="M12 2C6.48 2 2 6.59 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.22-3.37-1.22-.45-1.19-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.98c.85 0 1.71.12 2.51.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.16 10.16 0 0 0 22 12.25C22 6.59 17.52 2 12 2Z"></path> </svg> <span>GitHub</span> </a> </nav> </header>  <main class="collection-detail"> <section class="detail-hero"> <div class="container detail-hero-stack"> <a class="detail-back" href="/collections/">← Collections</a> <p class="detail-kicker-pill">Hugging Face</p> <h1>FIFA World Cup Games</h1> <p class="detail-description">A full-match FIFA World Cup video metadata dataset with 40 YouTube matches linked to structured match statistics, lineups, event timelines, formations, venues, and prediction polls.</p> <div class="detail-meta"> <span>June 9, 2026</span> <span>Dataset</span><span>FIFA World Cup</span><span>Football</span><span>Sports</span><span>Long-Video Understanding</span><span>Multimodal</span> <a class="detail-meta-link is-github" href="https://github.com/choucisan/fwc_games" target="_blank" rel="noreferrer">GitHub</a> <a class="detail-meta-link is-huggingface" href="https://huggingface.co/datasets/choucsan/FIFA_World_Cup_Games" target="_blank" rel="noreferrer">Hugging Face</a>   <span class="detail-view-counter" data-page-views hidden>views —</span> </div> <div class="detail-cover detail-cover-wide"> <img src="/assets/collections/fwc_games/poster.jpeg" alt=""> </div> </div> </section> <article class="prose detail-page"> <h1 id="fifa-world-cup-games-a-full-match-football-video-dataset">FIFA World Cup Games: A Full-Match Football Video Dataset</h1>
+<p><strong>FIFA World Cup Games</strong> is an open-source dataset for long-form football video understanding. It provides <strong>40 full-match YouTube references</strong> from classic FIFA World Cup games and links each match to structured football annotations, including match metadata, team statistics, lineups, formations, text event timelines, venue information, referees, attendance, and pre-match prediction polls.</p>
+<p>Instead of redistributing video files, the dataset stores YouTube video IDs and URLs so users can independently retrieve videos when their use case, copyright constraints, YouTube’s Terms of Service, and local research policies allow it. This makes the dataset a structured bridge between full-match football broadcasts, match-level statistics, event narratives, and tournament context.</p>
+<h2 id="why-fifa-world-cup-games-exists">Why FIFA World Cup Games Exists</h2>
+<p>Full-match football broadcasts are long, tactical, and highly contextual. A single World Cup match can include more than 90 minutes of continuous play, substitutions, cards, goals, tactical shape changes, injury time, extra time, penalty shootouts, and shifting momentum.</p>
+<p>FIFA World Cup Games narrows this challenge into a compact but structured dataset where each retained match is linked to match-level evidence. This setting is useful because football broadcasts naturally contain rich multimodal signals:</p>
+<ul>
+<li>long-form video with continuous tactical and temporal context;</li>
+<li>team statistics such as shots, possession, fouls, corners, passes, and cards;</li>
+<li>starting lineups, substitutes, and formations;</li>
+<li>source-derived text event timelines for goals, cards, substitutions, attacks, and match flow;</li>
+<li>venue, attendance, referees, weather, and tournament-stage metadata;</li>
+<li>pre-match prediction polls that can be compared with final match outcomes;</li>
+<li>YouTube metadata that helps locate and retrieve original full-match broadcasts.</li>
+</ul>
+<p>By connecting full-match videos with structured football annotations, FIFA World Cup Games supports research in long-video reasoning, sports analytics, multimodal retrieval, temporal prediction, match question answering, and football agent systems.</p>
+<h2 id="dataset-overview">Dataset Overview</h2>
+<p>FIFA World Cup Games includes a top-level <code>meta.jsonl</code> file and one folder for each structured match. Each match folder contains metadata, statistics, event timelines, lineups, and prediction polls.</p>
+<h3 id="key-statistics">Key Statistics</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Statistic</th><th>Value</th></tr></thead><tbody><tr><td>Indexed YouTube video records</td><td>40</td></tr><tr><td>Structured match folders</td><td>40</td></tr><tr><td>World Cup editions covered</td><td>7 editions, from 1998 France to 2022 Qatar</td></tr><tr><td>Unique national teams</td><td>25</td></tr><tr><td>Total event timeline rows</td><td>3,543</td></tr><tr><td>Event rows per match</td><td>4 to 465, average 88.6</td></tr><tr><td>Stages covered</td><td>Group stage, 8th finals, quarter-finals, semi-finals, final</td></tr><tr><td>Statistics fields observed</td><td>22 team-level metric names</td></tr><tr><td>Video distribution</td><td>Video files are not included; YouTube IDs and URLs are provided</td></tr></tbody></table>
+<h3 id="edition-coverage">Edition Coverage</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Edition</th><th align="right">Indexed videos</th><th align="right">Structured matches</th></tr></thead><tbody><tr><td>2022 Qatar</td><td align="right">8</td><td align="right">8</td></tr><tr><td>2018 Russia</td><td align="right">10</td><td align="right">10</td></tr><tr><td>2014 Brazil</td><td align="right">8</td><td align="right">8</td></tr><tr><td>2010 South Africa</td><td align="right">3</td><td align="right">3</td></tr><tr><td>2006 Germany</td><td align="right">5</td><td align="right">5</td></tr><tr><td>2002 Korea/Japan</td><td align="right">4</td><td align="right">4</td></tr><tr><td>1998 France</td><td align="right">2</td><td align="right">2</td></tr></tbody></table>
+<h3 id="stage-coverage">Stage Coverage</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Stage</th><th align="right">Structured matches</th></tr></thead><tbody><tr><td>Group stage</td><td align="right">20</td></tr><tr><td>8th finals</td><td align="right">8</td></tr><tr><td>Quarter-finals</td><td align="right">5</td></tr><tr><td>Semi-finals</td><td align="right">2</td></tr><tr><td>Final</td><td align="right">5</td></tr></tbody></table>
+<h2 id="metajsonl"><code>meta.jsonl</code></h2>
+<p><code>meta.jsonl</code> is the top-level video and source-link index. Each line describes one retained YouTube match.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>video_id</code></td><td>string</td><td>YouTube video ID</td></tr><tr><td><code>url</code></td><td>string</td><td>YouTube watch URL</td></tr><tr><td><code>title</code></td><td>string</td><td>Original or lightly cleaned YouTube video title</td></tr><tr><td><code>teams</code></td><td>list[string]</td><td>Parsed teams in the match</td></tr><tr><td><code>world_cup</code></td><td>string</td><td>World Cup edition, such as <code>2022 Qatar</code></td></tr><tr><td><code>match_info_url</code></td><td>string</td><td>Linked Soccer365 match page</td></tr></tbody></table>
+<p>A representative metadata entry looks like this:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "video_id"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"HxBqMbI5kqQ"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "url"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"https://www.youtube.com/watch?v=HxBqMbI5kqQ"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "title"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"FULL MATCH: Brazil v Croatia | Quarter-Finals | FIFA WORLD CUP QATAR 2022"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "teams"</span><span style="color:#E1E4E8">: [</span><span style="color:#9ECBFF">"Brazil"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"Croatia"</span><span style="color:#E1E4E8">],</span></span>
+<span class="line"><span style="color:#79B8FF">  "world_cup"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"2022 Qatar"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "match_info_url"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"https://soccer365.net/games/15292867/"</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h2 id="dataset-structure">Dataset Structure</h2>
+<p>Each structured match is organized under <code>games/</code>. Folder names use a stable human-readable convention based on edition year, tournament stage, and teams.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>FIFA_World_Cup_Games/</span></span>
+<span class="line"><span>├── meta.jsonl</span></span>
+<span class="line"><span>├── images/</span></span>
+<span class="line"><span>│   └── poster.jpeg</span></span>
+<span class="line"><span>├── games/</span></span>
+<span class="line"><span>│   ├── 2022-final-Argentina-vs-France/</span></span>
+<span class="line"><span>│   │   ├── metadata.json</span></span>
+<span class="line"><span>│   │   ├── stats.json</span></span>
+<span class="line"><span>│   │   ├── events.json</span></span>
+<span class="line"><span>│   │   ├── lineups.json</span></span>
+<span class="line"><span>│   │   └── prediction.json</span></span>
+<span class="line"><span>│   ├── 2018-group-stage-Germany-vs-Mexico/</span></span>
+<span class="line"><span>│   │   ├── metadata.json</span></span>
+<span class="line"><span>│   │   ├── stats.json</span></span>
+<span class="line"><span>│   │   ├── events.json</span></span>
+<span class="line"><span>│   │   ├── lineups.json</span></span>
+<span class="line"><span>│   │   └── prediction.json</span></span>
+<span class="line"><span>│   └── ...</span></span>
+<span class="line"><span>└── poster_assets/</span></span>
+<span class="line"><span>    └── thumbnails/</span></span></code></pre>
+<p>The folder naming convention is:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>YYYY-stage-TeamA-vs-TeamB</span></span></code></pre>
+<p>For example:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>2022-final-Argentina-vs-France</span></span>
+<span class="line"><span>2014-semi-finals-Brazil-vs-Germany</span></span>
+<span class="line"><span>2018-group-stage-Germany-vs-Mexico</span></span></code></pre>
+<p>The repository does not include downloaded video files. Users can use the <code>video_id</code> or <code>url</code> field to retrieve videos independently when permitted.</p>
+<h2 id="match-metadata">Match Metadata</h2>
+<p>Each <code>metadata.json</code> file links the source YouTube video to normalized match context.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>source_video.id</code></td><td>string</td><td>YouTube video ID</td></tr><tr><td><code>source_video.url</code></td><td>string</td><td>YouTube watch URL</td></tr><tr><td><code>source_video.title</code></td><td>string</td><td>Cleaned match title</td></tr><tr><td><code>source_video.date</code></td><td>string</td><td>Match date in <code>YYYY-MM-DD</code> format when available</td></tr><tr><td><code>match_info.home_team</code></td><td>string</td><td>Home/listed first team from the match source</td></tr><tr><td><code>match_info.away_team</code></td><td>string</td><td>Away/listed second team from the match source</td></tr><tr><td><code>match_info.stage</code></td><td>string</td><td>Tournament stage</td></tr><tr><td><code>match_info.datetime</code></td><td>string</td><td>Source datetime string</td></tr><tr><td><code>match_info.stadium</code></td><td>string</td><td>Stadium name</td></tr><tr><td><code>match_info.location</code></td><td>string</td><td>Stadium city and country</td></tr><tr><td><code>match_info.temperature</code></td><td>string</td><td>Source temperature string when available</td></tr><tr><td><code>match_info.weather</code></td><td>string</td><td>Weather text when available</td></tr><tr><td><code>match_info.viewers</code></td><td>string</td><td>Attendance</td></tr><tr><td><code>match_info.referees</code></td><td>list[string]</td><td>Referee crew when available</td></tr><tr><td><code>soccer365_url</code></td><td>string</td><td>Source match page</td></tr></tbody></table>
+<p>A representative metadata file looks like this:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "source_video"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "id"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"ORzHdV_NVnQ"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "url"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"https://www.youtube.com/watch?v=ORzHdV_NVnQ"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "title"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Argentina vs France -- 2022 FIFA World Cup Final"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "date"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"2022-12-18"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "match_info"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "home_team"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Argentina"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "away_team"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"France"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "stage"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"final"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "datetime"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"18.12.2022 23:59"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "stadium"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Lusail"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "location"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Lusail, Qatar"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "temperature"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"+35C"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "viewers"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"88,966"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "referees"</span><span style="color:#E1E4E8">: []</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "soccer365_url"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"https://soccer365.net/games/15292874/"</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h2 id="match-statistics">Match Statistics</h2>
+<p>Each <code>stats.json</code> file stores team-level match statistics. The exact statistic set varies by match because older source pages expose fewer fields than recent matches.</p>
+<p>Common statistics include:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Statistic</th><th>Description</th></tr></thead><tbody><tr><td><code>Expected Goals (xG)</code></td><td>Expected goals when available, mainly for recent matches</td></tr><tr><td><code>Shots</code></td><td>Total shots</td></tr><tr><td><code>Shots on Target</code></td><td>Shots on target</td></tr><tr><td><code>Saves</code></td><td>Goalkeeper saves</td></tr><tr><td><code>Possession %</code></td><td>Team possession percentage</td></tr><tr><td><code>Corners</code></td><td>Corner kicks</td></tr><tr><td><code>Fouls</code></td><td>Fouls committed</td></tr><tr><td><code>Offsides</code></td><td>Offside calls</td></tr><tr><td><code>Yellow Cards</code></td><td>Yellow cards</td></tr><tr><td><code>Red cards</code></td><td>Red cards</td></tr><tr><td><code>Attacks</code></td><td>Attacking sequences from the source page</td></tr><tr><td><code>Dangerous Attacks</code></td><td>Dangerous attacks from the source page</td></tr><tr><td><code>Passes</code></td><td>Total passes</td></tr><tr><td><code>Pass Accuracy %</code></td><td>Pass accuracy percentage</td></tr><tr><td><code>Free Kicks</code></td><td>Free kicks</td></tr><tr><td><code>Throw-ins</code></td><td>Throw-ins</td></tr><tr><td><code>Crosses</code></td><td>Crosses</td></tr><tr><td><code>Tackles</code></td><td>Tackles</td></tr></tbody></table>
+<p>A representative statistics file looks like this:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "Expected Goals (xG)"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "Argentina"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"3.3"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "France"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"2.2"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "Shots"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "Argentina"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"21"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "France"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"10"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "Shots on Target"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "Argentina"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"9"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "France"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"5"</span></span>
+<span class="line"><span style="color:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h2 id="event-timelines">Event Timelines</h2>
+<p>Each <code>events.json</code> file stores a source-derived text timeline. Rows are ordered chronologically when the source exposes a detailed report. Older games may only include a compact list of major match events.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>minute</code></td><td>string</td><td>Match minute or source marker</td></tr><tr><td><code>type</code></td><td>string</td><td>Source event type code, such as <code>whistle</code>, <code>goal</code>, <code>subst</code>, <code>yc</code>, or <code>rc</code></td></tr><tr><td><code>description</code></td><td>string</td><td>Human-readable event text</td></tr></tbody></table>
+<p>A representative event sequence looks like this:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">[</span></span>
+<span class="line"><span style="color:#E1E4E8">  {</span></span>
+<span class="line"><span style="color:#79B8FF">    "minute"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"-"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "type"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"whistle"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "description"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"The referee starts the match"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#E1E4E8">  {</span></span>
+<span class="line"><span style="color:#79B8FF">    "minute"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "type"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">""</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "description"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Mexico kick-off, and the game is underway."</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#E1E4E8">  {</span></span>
+<span class="line"><span style="color:#79B8FF">    "minute"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"7"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "type"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">""</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "description"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Good effort by Mats Hummels as he directs a shot on target, but the keeper saves it"</span></span>
+<span class="line"><span style="color:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#E1E4E8">]</span></span></code></pre>
+<p>This field should be treated as a text event timeline rather than a frame-accurate official tracking feed.</p>
+<h2 id="lineups-and-prediction-polls">Lineups and Prediction Polls</h2>
+<p>Each <code>lineups.json</code> file stores starting players, substitutes, and formations.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>&#x3C;team>.starting</code></td><td>list[object]</td><td>Starting XI players</td></tr><tr><td><code>&#x3C;team>.substitutes</code></td><td>list[object]</td><td>Substitute bench players</td></tr><tr><td><code>number</code></td><td>string</td><td>Shirt number</td></tr><tr><td><code>name</code></td><td>string</td><td>Player name</td></tr><tr><td><code>formation.&#x3C;team></code></td><td>string</td><td>Formation, such as <code>4-3-3</code></td></tr></tbody></table>
+<p>Each <code>prediction.json</code> file stores the source page’s pre-match user prediction poll, including vote percentages and vote counts for each team win and draw.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "Argentina win"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "percentage"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"36"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "votes"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"569"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "draw"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "percentage"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"34"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "votes"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"525"</span></span>
+<span class="line"><span style="color:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#79B8FF">  "France win"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">    "percentage"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"30"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">    "votes"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"472"</span></span>
+<span class="line"><span style="color:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h2 id="construction-pipeline">Construction Pipeline</h2>
+<p>The dataset is built through a multi-stage crawling and cleaning pipeline that emphasizes source traceability and match-level correctness.</p>
+<h3 id="1-playlist-extraction">1. Playlist Extraction</h3>
+<p>The pipeline starts from the YouTube FIFA World Cup full-match playlist <code>PLCGIzmTE4d0jq6wHT2TvSspZ_HLiIx4_y</code>. Video IDs, URLs, titles, and team/year signals are extracted from the playlist.</p>
+<h3 id="2-match-normalization">2. Match Normalization</h3>
+<p>Team names and World Cup editions are parsed from YouTube titles. Aliases such as <code>Korea Republic</code> are normalized to <code>South Korea</code>, and editions such as <code>2022 Qatar</code>, <code>2018 Russia</code>, and <code>2002 Korea/Japan</code> are mapped into consistent labels.</p>
+<h3 id="3-external-match-linking">3. External Match Linking</h3>
+<p>Each video record is linked to a Soccer365 match page when a confident match page can be identified.</p>
+<h3 id="4-structured-data-crawling">4. Structured Data Crawling</h3>
+<p>For linked matches, structured match metadata, stadium information, attendance, referees, lineups, formations, team statistics, text event timelines, and prediction poll results are crawled.</p>
+<h3 id="5-folder-level-packaging">5. Folder-Level Packaging</h3>
+<p>Structured data is stored in one folder per match using stable, human-readable folder names.</p>
+<h3 id="6-final-validation">6. Final Validation</h3>
+<p>Each structured match is checked for file coverage. Every retained match folder includes <code>metadata.json</code>, <code>stats.json</code>, <code>events.json</code>, <code>lineups.json</code>, and <code>prediction.json</code>.</p>
+<h2 id="quick-start">Quick Start</h2>
+<p>Install the basic dependencies:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> datasets</span><span style="color:#9ECBFF"> huggingface_hub</span><span style="color:#9ECBFF"> pandas</span><span style="color:#9ECBFF"> yt-dlp</span></span></code></pre>
+<p>Load the top-level metadata from Hugging Face:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">from</span><span style="color:#E1E4E8"> datasets </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> load_dataset</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">repo_id </span><span style="color:#F97583">=</span><span style="color:#9ECBFF"> "choucsan/FIFA_World_Cup_Games"</span></span>
+<span class="line"><span style="color:#E1E4E8">dataset </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> load_dataset(repo_id, </span><span style="color:#FFAB70">data_files</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"meta.jsonl"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">records </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> dataset[</span><span style="color:#9ECBFF">"train"</span><span style="color:#E1E4E8">]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(records[</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">])</span></span></code></pre>
+<p>Read one structured match locally:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> json</span></span>
+<span class="line"><span style="color:#F97583">from</span><span style="color:#E1E4E8"> pathlib </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> Path</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">game_dir </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> Path(</span><span style="color:#9ECBFF">"games/2022-final-Argentina-vs-France"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">metadata </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> json.load(</span><span style="color:#79B8FF">open</span><span style="color:#E1E4E8">(game_dir </span><span style="color:#F97583">/</span><span style="color:#9ECBFF"> "metadata.json"</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">encoding</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"utf-8"</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">stats </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> json.load(</span><span style="color:#79B8FF">open</span><span style="color:#E1E4E8">(game_dir </span><span style="color:#F97583">/</span><span style="color:#9ECBFF"> "stats.json"</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">encoding</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"utf-8"</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">events </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> json.load(</span><span style="color:#79B8FF">open</span><span style="color:#E1E4E8">(game_dir </span><span style="color:#F97583">/</span><span style="color:#9ECBFF"> "events.json"</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">encoding</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"utf-8"</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">lineups </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> json.load(</span><span style="color:#79B8FF">open</span><span style="color:#E1E4E8">(game_dir </span><span style="color:#F97583">/</span><span style="color:#9ECBFF"> "lineups.json"</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">encoding</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"utf-8"</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">prediction </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> json.load(</span><span style="color:#79B8FF">open</span><span style="color:#E1E4E8">(game_dir </span><span style="color:#F97583">/</span><span style="color:#9ECBFF"> "prediction.json"</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">encoding</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"utf-8"</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(metadata[</span><span style="color:#9ECBFF">"source_video"</span><span style="color:#E1E4E8">][</span><span style="color:#9ECBFF">"url"</span><span style="color:#E1E4E8">])</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(stats[</span><span style="color:#9ECBFF">"Shots"</span><span style="color:#E1E4E8">])</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(events[:</span><span style="color:#79B8FF">3</span><span style="color:#E1E4E8">])</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(lineups[</span><span style="color:#9ECBFF">"formation"</span><span style="color:#E1E4E8">])</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(prediction)</span></span></code></pre>
+<p>Download a YouTube video independently when permitted:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">yt-dlp</span><span style="color:#79B8FF"> -f</span><span style="color:#9ECBFF"> "bv*+ba/b"</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#79B8FF">  -o</span><span style="color:#9ECBFF"> "games/2022-final-Argentina-vs-France/video/%(id)s.%(ext)s"</span><span style="color:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#9ECBFF">  "https://www.youtube.com/watch?v=ORzHdV_NVnQ"</span></span></code></pre>
+<p>Please ensure that downloading and using videos complies with YouTube’s Terms of Service, copyright rules, and your local research policies.</p>
+<h2 id="applications">Applications</h2>
+<p>FIFA World Cup Games can be used in several research and development settings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Application</th><th>How FIFA World Cup Games Helps</th></tr></thead><tbody><tr><td>Long video understanding</td><td>Supports reasoning over 90+ minute football broadcasts, extra time, and penalty shootouts</td></tr><tr><td>Event localization</td><td>Links textual event timelines to goals, substitutions, cards, saves, attacks, and match phases</td></tr><tr><td>Visual retrieval</td><td>Enables retrieval of goals, corners, fouls, substitutions, and tactical sequences from text queries</td></tr><tr><td>Temporal prediction</td><td>Supports next-event prediction, momentum modeling, score progression, and pre-match expectation analysis</td></tr><tr><td>Multimodal QA</td><td>Combines video evidence, statistics, lineups, formations, event text, venues, and tournament context</td></tr><tr><td>Football agents</td><td>Provides long-match context for agents that can search matches, answer tactical questions, summarize event flows, and generate scouting-style reports</td></tr><tr><td>AI referee research</td><td>Enables experiments on foul/card understanding, incident verification, referee-support workflows, and rule-grounded decision assistance</td></tr><tr><td>Automated highlights</td><td>Supports detection of goals, red cards, late winners, penalty shootouts, comebacks, and iconic World Cup moments</td></tr><tr><td>Sports analytics</td><td>Supports formation analysis, team-level statistical comparison, edition-level trends, and historical match comparison</td></tr></tbody></table>
+<h2 id="links">Links</h2>
+<ul>
+<li><strong>Hugging Face:</strong> <a href="https://huggingface.co/datasets/choucsan/FIFA_World_Cup_Games">huggingface.co/datasets/choucsan/FIFA_World_Cup_Games</a></li>
+<li><strong>YouTube Playlist:</strong> <a href="https://www.youtube.com/playlist?list=PLCGIzmTE4d0jq6wHT2TvSspZ_HLiIx4_y">PLCGIzmTE4d0jq6wHT2TvSspZ_HLiIx4_y</a></li>
+</ul>
+<h2 id="citation-and-contact">Citation and Contact</h2>
+<p>If FIFA World Cup Games helps your work, please consider linking back to the dataset page. For questions, corrections, or collaboration, contact <a href="mailto:choucisan@gmail.com">choucisan@gmail.com</a>.</p> </article> </main>  <footer class="footer"> <div class="footer-illustration" aria-hidden="true"> <img class="footer-illustration-image" src="/assets/footer/footer.png" alt="" loading="lazy"> </div> <div class="container footer-inner"> <span class="footer-brand-line"> <span>@2026 OneThree</span> <span class="footer-site-counter" data-site-views>Site views 457 · Visitors 105</span> </span> <span class="footer-note">
+This website draws visual inspiration from <a href="https://www.callbaba.com/" target="_blank" rel="noreferrer">callbaba.com</a>, is independently built for non-commercial purposes, and is neither affiliated with nor endorsed by it.
+</span> </div> </footer> <script type="module">const d=document.querySelector("[data-scroll-header]"),n=document.querySelector(".hero"),h=(e,t,o)=>Math.min(Math.max(e,t),o),l=()=>{const e=d?.dataset.headerMode==="glass";if(d?.classList.toggle("is-visible",e||window.scrollY>80),!n)return;const t=h(window.scrollY/Math.min(n.clientHeight*.34,420),0,1),o=-t*Math.min(window.innerWidth*.22,360),r=-t*Math.min(window.innerHeight*.18,150),s=t*Math.min(window.innerWidth*.16,260),i=-t*Math.min(window.innerHeight*.06,54);n.style.setProperty("--hero-cloud-drift-x",`${o}px`),n.style.setProperty("--hero-cloud-drift-y",`${r}px`),n.style.setProperty("--hero-geese-drift-x",`${s}px`),n.style.setProperty("--hero-geese-drift-y",`${i}px`)};l();window.addEventListener("scroll",l,{passive:!0});window.addEventListener("resize",l);const m=document.querySelectorAll("[data-reveal-scene]"),y=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&t.target.classList.add("is-visible")})},{threshold:.28});m.forEach(e=>y.observe(e));const a=window.matchMedia("(prefers-reduced-motion: reduce)").matches,p=window.matchMedia("(hover: hover) and (pointer: fine)").matches,c=document.querySelectorAll(".card, .section-head");if(c.length&&!a){document.documentElement.classList.add("reveal-ready");const e=new IntersectionObserver(t=>{t.forEach(o=>{if(!o.isIntersecting)return;const r=o.target,s=r.parentElement?Array.from(r.parentElement.children).filter(i=>!i.hidden):[r];r.style.setProperty("--reveal-delay",`${Math.min(s.indexOf(r),5)*90}ms`),r.classList.add("is-in"),e.unobserve(r),window.setTimeout(()=>r.style.removeProperty("--reveal-delay"),1400)})},{threshold:.12,rootMargin:"0px 0px -40px"});c.forEach(t=>e.observe(t))}p&&!a&&document.querySelectorAll(".card").forEach(e=>{e.addEventListener("pointermove",t=>{const o=e.getBoundingClientRect(),r=(t.clientX-o.left)/o.width-.5,s=(t.clientY-o.top)/o.height-.5;e.style.setProperty("--tilt-x",`${(-s*5).toFixed(2)}deg`),e.style.setProperty("--tilt-y",`${(r*6).toFixed(2)}deg`)}),e.addEventListener("pointerleave",()=>{e.style.removeProperty("--tilt-x"),e.style.removeProperty("--tilt-y")})});</script> <script src="/assets/scripts/supabase-counter.js"></script> </body> </html>

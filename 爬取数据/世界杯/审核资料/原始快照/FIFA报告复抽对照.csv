@@ -1,0 +1,10 @@
+﻿官方衍生表,重新抽取行数,原快照行数,逐行结果,原快照SHA-256,重新抽取SHA-256,抽取命令,复抽工具
+fifa-2014-2018-group-tables.csv,64,64,一致,b860dd42f675271bc26b64d1b4c60ac249369470b1cdb85c82c1796aa88b3aee,b860dd42f675271bc26b64d1b4c60ac249369470b1cdb85c82c1796aa88b3aee,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-2014-tsg-assists.csv,164,164,一致,da3b8f121ec61a277c820ba202d2fa8e667e3097f423be8e70a0912bb40d1bb2,da3b8f121ec61a277c820ba202d2fa8e667e3097f423be8e70a0912bb40d1bb2,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-2014-tsg-placements.csv,32,32,一致,4107b10508bf705e4a23031c037ec31c52e8a79b81ecc99455e8942915def936,4107b10508bf705e4a23031c037ec31c52e8a79b81ecc99455e8942915def936,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-2014-tsg-possession.csv,64,64,一致,b12eb98d5c895ae9444daeb1b086c16ee3305801da0ca1daed7eee3db6ed8097,b12eb98d5c895ae9444daeb1b086c16ee3305801da0ca1daed7eee3db6ed8097,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-2018-tsg-extract.csv,2313,2313,一致,72b258e6963ae153b14774862dc9d56a99f2d80193b0cbe14382a19a36143084,2606b283cc2b052dfd3a033afea0421abbd0d0d991e37bbe1e700bf783b425b0,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-history-assists.csv,452,452,一致,305da817d39fa01e5362012278eb22a34905ac8c672960f48bad6b7cf5f7740b,305da817d39fa01e5362012278eb22a34905ac8c672960f48bad6b7cf5f7740b,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-history-groups.csv,96,96,一致,834be91d38e744eca236a61c55d67f02af3dd5531d6e33c9aeb07dce5ede7749,834be91d38e744eca236a61c55d67f02af3dd5531d6e33c9aeb07dce5ede7749,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-history-placements.csv,96,96,一致,3cd6c82296ba08f15fced3d999693f931f6b40452ba3f2b6b84908a054bd685c,3cd6c82296ba08f15fced3d999693f931f6b40452ba3f2b6b84908a054bd685c,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2
+fifa-history-possession.csv,64,64,一致,221a5b7bf98dfc7f65585ac0788da5bc136aa0f0386d34ce557f29af61ddad6c,221a5b7bf98dfc7f65585ac0788da5bc136aa0f0386d34ce557f29af61ddad6c,python3 -B 世界杯/extract_fifa.py --output-dir <临时目录>,PyMuPDF 2.2

@@ -1,0 +1,65 @@
+﻿届次,指标代码,球队编号,来源球队名,来源字段,来源值,来源,上游,采用值,对照结论
+2014,t_int,T-48,Netherlands,Interceptions,108,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,108,一致
+2014,t_int,T-03,Argentina,Interceptions,106,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,106,一致
+2014,t_int,T-09,Brazil,Interceptions,103,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,103,一致
+2014,t_int,T-01,Algeria,Interceptions,69,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,69,一致
+2014,t_int,T-17,Costa Rica,Interceptions,66,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,66,一致
+2014,t_int,T-06,Belgium,Interceptions,65,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,65,一致
+2014,t_int,T-84,Uruguay,Interceptions,64,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,64,一致
+2014,t_int,T-31,Germany,Interceptions,61,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,61,一致
+2014,t_int,T-83,USA,Interceptions,61,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,61,一致
+2014,t_int,T-32,Ghana,Interceptions,58,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,58,一致
+2014,t_int,T-16,Colombia,Interceptions,56,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,56,一致
+2014,t_int,T-13,Chile,Interceptions,54,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,54,一致
+2014,t_int,T-73,Spain,Interceptions,52,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,52,一致
+2014,t_int,T-50,Nigeria,Interceptions,51,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,51,一致
+2014,t_int,T-75,Switzerland,Interceptions,50,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,50,一致
+2014,t_int,T-11,Cameroon,Interceptions,49,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,49,一致
+2014,t_int,T-41,Italy,Interceptions,48,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,48,一致
+2014,t_int,T-30,France,Interceptions,47,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,47,一致
+2014,t_int,T-04,Australia,Interceptions,46,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,46,一致
+2014,t_int,T-35,Honduras,Interceptions,43,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,43,一致
+2014,t_int,T-46,Mexico,Interceptions,42,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,42,一致
+2014,t_int,T-44,Japan,Interceptions,40,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,40,一致
+2014,t_int,T-08,Bosnia-Herz.,Interceptions,39,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,39,一致
+2014,t_int,T-33,Greece,Interceptions,37,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,37,一致
+2014,t_int,T-62,Russia,Interceptions,37,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,37,一致
+2014,t_int,T-38,Iran,Interceptions,36,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,36,一致
+2014,t_int,T-18,Croatia,Interceptions,35,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,35,一致
+2014,t_int,T-42,Ivory Coast,Interceptions,32,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,32,一致
+2014,t_int,T-58,Portugal,Interceptions,31,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,31,一致
+2014,t_int,T-28,England,Interceptions,28,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,28,一致
+2014,t_int,T-71,South Korea,Interceptions,26,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,26,一致
+2014,t_int,T-25,Ecuador,Interceptions,23,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,23,一致
+2014,t_save,T-83,USA,Saves,27,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,28,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-31,Germany,Saves,24,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,24,一致
+2014,t_save,T-50,Nigeria,Saves,22,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,21,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-17,Costa Rica,Saves,21,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,21,一致
+2014,t_save,T-03,Argentina,Saves,20,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,19,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-01,Algeria,Saves,20,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,22,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-75,Switzerland,Saves,20,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,22,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-48,Netherlands,Saves,17,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,18,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-25,Ecuador,Saves,17,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,18,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-16,Colombia,Saves,17,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,21,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-13,Chile,Saves,16,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,18,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-11,Cameroon,Saves,14,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,15,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-35,Honduras,Saves,12,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,11,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-06,Belgium,Saves,12,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,14,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-41,Italy,Saves,12,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,12,一致
+2014,t_save,T-09,Brazil,Saves,11,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,10,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-32,Ghana,Saves,10,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,11,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-08,Bosnia-Herz.,Saves,10,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,13,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-46,Mexico,Saves,10,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,10,一致
+2014,t_save,T-62,Russia,Saves,10,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,10,一致
+2014,t_save,T-33,Greece,Saves,10,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,11,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-38,Iran,Saves,9,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,11,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-71,South Korea,Saves,9,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,12,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-30,France,Saves,9,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,10,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-84,Uruguay,Saves,9,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,9,一致
+2014,t_save,T-04,Australia,Saves,8,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,11,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-42,Ivory Coast,Saves,8,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,8,一致
+2014,t_save,T-73,Spain,Saves,7,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,7,一致
+2014,t_save,T-58,Portugal,Saves,7,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,7,一致
+2014,t_save,T-44,Japan,Saves,7,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,8,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-18,Croatia,Saves,6,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,5,两家统计口径分列；交付沿用逐场 ESPN 扑救
+2014,t_save,T-28,England,Saves,3,https://data.huffingtonpost.com/2014/world-cup/statistics,Opta,6,两家统计口径分列；交付沿用逐场 ESPN 扑救

@@ -1,0 +1,55 @@
+﻿代码,名称,英文,单位
+g,出场,GP,场
+gs,首发,GS,场
+w,胜场,W,场
+l,负场,L,场
+mp,出场时间,MIN,分钟
+pts,得分,PTS,分
+orb,前场篮板,OREB,次
+drb,后场篮板,DREB,次
+trb,篮板,REB,次
+ast,助攻,AST,次
+stl,抢断,STL,次
+blk,盖帽,BLK,次
+tov,失误,TOV,次
+pf,犯规,PF,次
+fg,投篮命中,FGM,次
+fga,投篮出手,FGA,次
+th,三分命中,3PM,次
+tha,三分出手,3PA,次
+ft,罚球命中,FTM,次
+fta,罚球出手,FTA,次
+tw,两分命中,2PM,次
+twa,两分出手,2PA,次
+lost,失分,PA,分
+high,单场最高得分,HIGH,分
+efg,有效投篮命中率,eFG%,%
+ts,真实命中率,TS%,%
+dd,两双,DD,次
+td,三双,TD,次
+net,净胜分,Point differential,分
+wpct,胜率,Win %,%
+mppg,场均出场时间,MIN per game,分钟
+ptspg,场均得分,PTS per game,分
+orbpg,场均前场篮板,OREB per game,次
+drbpg,场均后场篮板,DREB per game,次
+trbpg,场均篮板,REB per game,次
+astpg,场均助攻,AST per game,次
+stlpg,场均抢断,STL per game,次
+blkpg,场均盖帽,BLK per game,次
+tovpg,场均失误,TOV per game,次
+pfpg,场均犯规,PF per game,次
+fgpg,场均投篮命中,FGM per game,次
+fgapg,场均投篮出手,FGA per game,次
+thpg,场均三分命中,3PM per game,次
+thapg,场均三分出手,3PA per game,次
+ftpg,场均罚球命中,FTM per game,次
+ftapg,场均罚球出手,FTA per game,次
+twpg,场均两分命中,2PM per game,次
+twapg,场均两分出手,2PA per game,次
+lostpg,场均失分,PA per game,分
+netpg,场均净胜分,Point differential per game,分
+fgpct,投篮命中率,FGM%,%
+thpct,三分命中率,3PM%,%
+twpct,两分命中率,2PM%,%
+ftpct,罚球命中率,FTM%,%

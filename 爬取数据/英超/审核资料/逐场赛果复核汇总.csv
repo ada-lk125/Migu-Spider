@@ -1,0 +1,6 @@
+﻿league,scope,fixtures_compared,scores_matching,unresolved,external_source,external_sha256
+EPL,1992/1993–2018/2019,10506,10506,0,https://github.com/seanelvidge/England-football-results/blob/bd284775faf998c016d0d2c3f49b78366b64d8ae/League_Results.csv,4bc38b96ff3e5a5bcd7709dad17514b3ceed050103cf09ee93fd24d9d7f535a8
+ESP,2017/2018,380,380,0,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/es.1.json,6814524c6867e6811f112d8c85e9f01d8ab3b9f26ee01d1c11297a98ff629473
+ITA,2017/2018,380,380,0,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/it.1.json,195b61ec457e597ca149fca429459cb22f803ff400db1c5d63fffa8cff21695e
+GER,2017/2018,306,306,0,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/de.1.json,bfa1276bef6a5574f504f622a3d41833f65eee00de2c7591dfd375a457dbd311
+FRA,2017/2018,380,380,0,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/fr.1.json,a7fc528ef12098acd01c5bc5b16df78a17806771e7850a0b23bd12f722e0898e

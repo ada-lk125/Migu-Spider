@@ -1,0 +1,14 @@
+﻿赛季,实体编号,项目,旧值,复核值,判定依据,来源,证据
+2006/2007,fra-person:pauleta,全联赛进球名次,,1,官网整季最佳射手和独立射手榜最高进球行一致,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,复算/全表复核/官方最佳射手.json
+2005/2006,fra-person:pauleta,全联赛进球名次,,1,官网整季最佳射手和独立射手榜最高进球行一致,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,复算/全表复核/官方最佳射手.json
+1932/1933–2025/2026,法甲,官方最佳射手可查询赛季,35,88,从官网一次解析完整历年名单并分别记录共同获奖者,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,复算/全表复核/官方最佳射手.json
+1966/1967,fra-person:josipskoblar,联赛出场,16,15,完整赛季档案复核，保留原始足够的整季进球证据,https://www.reprezentacija.rs/Skoblar-Josip/,复算/全表复核/1966-josipskoblar.json
+1974/1975,fra-person:josipskoblar,联赛出场,12,10,完整赛季档案复核，保留原始足够的整季进球证据,https://www.reprezentacija.rs/Skoblar-Josip/,复算/全表复核/1974-josipskoblar.json
+2009/2010,fra-person:claudemakelele,联赛出场,32,31,完整赛季档案复核，保留原始足够的整季进球证据,https://www.lequipe.fr/fiche/claude-makelele/122965,复算/全表复核/2009-claudemakelele.json
+1986/1987,fra-person:davidginola,赛季出场或取证记录,榜单 35 场，所引源 34 场,35 场,同赛季联赛档案对齐并保留旧来源,https://www.national-football-teams.com/player/13969/David_Ginola.html,复算/全表复核/1986-davidginola.json
+2025/2026,fra-person:oliviergiroud,赛季出场或取证记录,榜单 30 场，所引源 29 场,30 场,同赛季联赛档案对齐并保留旧来源,https://theanalyst.com/players/6371/olivier-giroud/career,复算/全表复核/2025-oliviergiroud.json
+2006/2007,fra-person:karimbenzema,进球证据,5 球，已有原始对照存档缺项,5 球,对照官网及整季档案补齐缺少的取证记录,https://www.playmakerstats.com/player/karim-benzema/12913?epoca_id=136,复算/全表复核/2006-karimbenzema.json
+2004/2005,fra-person:franckribery,进球证据,2 球，已有原始对照存档缺项,2 球,两场不同的联赛比赛均有进球证据，整季 2 球,https://ligue1.com/fr/articles/l1_article_34-historique-une-saison-une-revelation,复算/全表复核/2004-franckribery.json
+2011/2012,fra-person:alexandrelacazette,进球证据,5 球，已有原始对照存档缺项,5 球,按 29 场、5 球的明确整季档案补齐证据,https://theanalyst.com/players/3492/alexandre-lacazette/career,复算/全表复核/2011-alexandrelacazette.json
+2025/2026,fra:2025:常规联赛:nantes:toulouse,赛果取证,https://www.lfp.fr/article/commission-de-discipline-les-decisions-du-27-mai-2026,0 比 0,LFP 纪律委员会在比赛中断后维持 0 比 0。计入第 34 轮，南特 24 分，图卢兹 45 分、第 9，洛里昂同积 45 分、第 10。,https://ligue1.com/fr/articles/l1_article_5189-discipline-toutes-les-decisions-l1-270526,复算/全表复核/2025-nantes-toulouse.json
+2025/2026,fra:2025:常规联赛:parisfc:toulouse,赛果取证,https://www.football-data.co.uk/mmz4281/2526/F1.csv | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,0 比 3,图卢兹俱乐部确认第 16 轮巴黎 FC 0 比 3 图卢兹；旧逐场矩阵单元为 2 比 3，交付复算采用 0 比 3。,https://www.toulousefc.com/play/blog/2025/12/le-compte-rendu-de-paris-fc-tefece-0-3-16eme-journee-de-ligue-1-mcdonald-s,复算/全表复核/2025-parisfc-toulouse.json

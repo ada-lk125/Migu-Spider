@@ -1,0 +1,111 @@
+﻿届次,球员编号,指标代码,来源值,来源类别,上游,来源,说明,交付值,结论
+2018,P-58924,p_goal,6,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,6,一致
+2018,P-64077,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+2018,P-64077,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+2018,P-70442,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+2018,P-90908,p_goal,4,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,4,一致
+2018,P-72011,p_goal,3,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,3,一致
+2018,P-29491,p_goal,2,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,2,一致
+2018,P-87008,p_goal,2,FIFA 内马尔进球档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/neymar-all-goals-watch,只采用 1930–2018 年的届次数据,2,一致
+2018,P-14758,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+2018,P-14758,p_goal,1,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,1,一致
+2018,P-14758,p_goal,1,FBref 梅西逐球,FBref 逐球档案,https://fbref.com/fb-blog/2025/07/how-many-goals-has-lionel-messi-scored-in-the-world-cups/,只采用 1930–2018 年的届次数据,1,一致
+2018,P-80826,p_save,25,AS 奥乔亚,AS 报道；统计上游未披露,https://as.com/us/2018/07/03/futbol/1530624529_037473.html,只采用 1930–2018 年的届次数据,25,一致
+2018,P-72011,p_assist,2,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,2,一致
+2018,P-90908,p_assist,2,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,2,一致
+2018,P-29491,p_assist,1,FIFA 2018 奖项,FIFA,https://ipt.fifa.com/tournaments/mens/worldcup/2018russia/news/157-awards-piece-2986294,只采用 1930–2018 年的届次数据,1,一致
+2018,P-87008,p_target,13,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,13,一致
+2018,P-90908,p_target,11,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,11,一致
+2018,P-70442,p_target,8,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,8,一致
+2018,P-64077,p_target,7,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,7,一致
+2018,P-58924,p_target,6,FIFA 2018 球员表现,FIFA,https://inside.fifa.com/news/the-best-players-at-russia-2018,FIFA 点名公布凯恩 6 次射正,6,一致
+2018,P-58924,p_target,6,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,6,一致
+2018,P-72011,p_target,6,NDTV 2018 射正,NDTV Sports 刊载；数据供应商及事件定义待确认,https://sports.ndtv.com/2018-fifa-world-cup/stats/shots-on-target-player-statsdetail,按落款届次与球队核对；供应商口径待确认,6,一致
+2014,P-89392,p_goal,6,FIFA 哥伦比亚射手,FIFA,https://www.fifa.com/es/articles/maximos-goleadores-colombia-historia-mundiales,只采用 1930–2018 年的届次数据,6,一致
+2014,P-28154,p_goal,5,FIFA 2014 德国成绩,FIFA,https://www.fifa.com/de/tournaments/mens/worldcup/articles/wm-titel-deutschland-ueberblick-ergebnisse-torschuetzen-kader,只采用 1930–2018 年的届次数据,5,一致
+2014,P-14758,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+2014,P-14758,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+2014,P-14758,p_goal,4,FBref 梅西逐球,FBref 逐球档案,https://fbref.com/fb-blog/2025/07/how-many-goals-has-lionel-messi-scored-in-the-world-cups/,只采用 1930–2018 年的届次数据,4,一致
+2014,P-87008,p_goal,4,FIFA 内马尔进球档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/neymar-all-goals-watch,只采用 1930–2018 年的届次数据,4,一致
+2014,P-27787,p_goal,2,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,2,一致
+2014,P-27787,p_goal,2,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,2,一致
+2014,P-70442,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+2010,P-28154,p_goal,5,FIFA 历届最佳射手,FIFA,https://www.fifa.com/en/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer,只采用 1930–2018 年的届次数据,5,一致
+2010,P-27787,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+2010,P-27787,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+2010,P-70442,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+2006,P-27787,p_goal,5,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,5,一致
+2006,P-27787,p_goal,5,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,5,一致
+2006,P-27787,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/2006full.html#scorers,当届射手表原列名 Miroslav Klose,5,一致
+2006,P-56430,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/2006full.html#scorers,当届射手表原列名 Zinedine Zidane,3,一致
+2006,P-62722,p_goal,3,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,3,一致
+2006,P-62722,p_goal,3,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,3,一致
+2006,P-62722,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/2006full.html#scorers,当届射手表原列名 Ronaldo,3,一致
+2006,P-14758,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+2006,P-14758,p_goal,1,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,1,一致
+2006,P-14758,p_goal,1,FBref 梅西逐球,FBref 逐球档案,https://fbref.com/fb-blog/2025/07/how-many-goals-has-lionel-messi-scored-in-the-world-cups/,只采用 1930–2018 年的届次数据,1,一致
+2006,P-70442,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+2002,P-62722,p_goal,8,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,8,一致
+2002,P-62722,p_goal,8,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,8,一致
+2002,P-27787,p_goal,5,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,5,一致
+2002,P-27787,p_goal,5,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,5,一致
+1998,P-62722,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+1998,P-62722,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+1998,P-62722,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 Ronaldo,4,一致
+1998,P-74261,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 Rivaldo,3,一致
+1998,P-91373,p_goal,3,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,3,一致
+1998,P-91373,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 Klinsmann,3,一致
+1998,P-56430,p_goal,2,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 Zidane,2,一致
+1998,P-78756,p_goal,2,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 R.Baggio,2,一致
+1998,P-81049,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/98full.html#scorers,当届射手表原列名 Beckham,1,一致
+1994,P-61251,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/94full.html#scorers,当届射手表原列名 Romário,5,一致
+1994,P-78756,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/94full.html#scorers,当届射手表原列名 R.Baggio,5,一致
+1994,P-91373,p_goal,5,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,5,一致
+1994,P-91373,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/94full.html#scorers,当届射手表原列名 Klinsmann,5,一致
+1994,P-80404,p_goal,1,FIFA 马拉多纳与梅西,FIFA,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/estadisticas-maradona-messi-mundiales?searchOverlay=1,只采用 1930–2018 年的届次数据,1,一致
+1994,P-80404,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/94full.html#scorers,当届射手表原列名 Maradona,1,一致
+1990,P-91373,p_goal,3,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,3,一致
+1990,P-91373,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/90full.html#scorers,当届射手表原列名 Klinsmann,3,一致
+1990,P-78756,p_goal,2,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/90full.html#scorers,当届射手表原列名 R.Baggio,2,一致
+1986,P-80404,p_goal,5,FIFA 马拉多纳与梅西,FIFA,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/estadisticas-maradona-messi-mundiales?searchOverlay=1,只采用 1930–2018 年的届次数据,5,一致
+1986,P-80404,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/86full.html#scorers,当届射手表原列名 Maradona,5,一致
+1982,P-03652,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/82full.html#scorers,当届射手表原列名 Boniek,4,一致
+1982,P-80404,p_goal,2,FIFA 马拉多纳与梅西,FIFA,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/estadisticas-maradona-messi-mundiales?searchOverlay=1,只采用 1930–2018 年的届次数据,2,一致
+1982,P-80404,p_goal,2,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/82full.html#scorers,当届射手表原列名 Maradona,2,一致
+1974,P-72441,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+1974,P-72441,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+1974,P-72441,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/74full.html#scorers,当届射手表原列名 Müller,4,一致
+1974,P-50564,p_goal,3,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/74full.html#scorers,当届射手表原列名 Cruijff,3,一致
+1970,P-72441,p_goal,10,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,10,一致
+1970,P-72441,p_goal,10,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,10,一致
+1970,P-72441,p_goal,10,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/70full.html#scorers,当届射手表原列名 Müller,10,一致
+1970,P-38906,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+1970,P-38906,p_goal,4,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,4,一致
+1970,P-38906,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/70full.html#scorers,当届射手表原列名 Pelé,4,一致
+1966,P-38906,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+1966,P-38906,p_goal,1,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,1,一致
+1966,P-38906,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/66full.html#scorers,当届射手表原列名 Pelé,1,一致
+1962,P-45310,p_goal,4,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,4,一致
+1962,P-45310,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/62full.html#scorers,当届射手表原列名 Vavá,4,一致
+1962,P-46080,p_goal,4,FIFA 历届最佳射手,FIFA,https://www.fifa.com/en/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer,只采用 1930–2018 年的届次数据,4,一致
+1962,P-46080,p_goal,4,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/62full.html#scorers,当届射手表原列名 Garrincha,4,一致
+1962,P-38906,p_goal,1,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,1,一致
+1962,P-38906,p_goal,1,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,1,一致
+1962,P-38906,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/62full.html#scorers,当届射手表原列名 Pelé,1,一致
+1962,P-82525,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/62full.html#scorers,当届射手表原列名 Zito,1,一致
+1958,P-77939,p_goal,13,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,13,一致
+1958,P-77939,p_goal,13,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,13,一致
+1958,P-77939,p_goal,13,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/58full.html#scorers,当届射手表原列名 Fontaine,13,一致
+1958,P-38906,p_goal,6,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,6,一致
+1958,P-38906,p_goal,6,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,6,一致
+1958,P-38906,p_goal,6,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/58full.html#scorers,当届射手表原列名 Pelé,6,一致
+1958,P-45310,p_goal,5,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,5,一致
+1958,P-45310,p_goal,5,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/58full.html#scorers,当届射手表原列名 Vavá,5,一致
+1958,P-76740,p_goal,1,RSSSF 历届射手,RSSSF 历史资料,https://www.rsssf.org/tables/58full.html#scorers,当届射手表原列名 Didi,1,一致
+1994,P-62722,p_goal,0,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+1994,P-62722,p_goal,0,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+2010,P-14758,p_goal,0,FIFA 历史射手档案,FIFA,https://www.fifa.com/en/tournaments/mens/worldcup/articles/fifa-world-cup-all-time-leading-scorers,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+2010,P-14758,p_goal,0,新华社,新华社编发；逐球上游未披露,https://www.xinhuanet.com/sports/20260623/89486212545c4fa48424bca527f745db/c.html,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+2010,P-14758,p_goal,0,FBref 梅西逐球,FBref 逐球档案,https://fbref.com/fb-blog/2025/07/how-many-goals-has-lionel-messi-scored-in-the-world-cups/,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+1990,P-80404,p_goal,0,FIFA 马拉多纳与梅西,FIFA,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/estadisticas-maradona-messi-mundiales?searchOverlay=1,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员
+2018,P-89392,p_goal,0,FIFA 哥伦比亚射手,FIFA,https://www.fifa.com/es/articles/maximos-goleadores-colombia-historia-mundiales,只采用 1930–2018 年的届次数据,,从全届进球逐球表确认无入账；榜单只收录正值球员

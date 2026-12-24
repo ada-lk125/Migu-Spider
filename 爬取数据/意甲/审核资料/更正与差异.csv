@@ -1,0 +1,41 @@
+﻿赛季,阶段,对象,字段,旧值,采用值,证据,处理,球员中文名
+1930/1931,常规联赛,lazio,goals_for,45,44,https://www.rsssf.org/tablesi/ital31.html | https://api.zafronix.com/seriea-explorer/matches/?year=1930,重算赛果，核对第二入口及积分守恒,
+1930/1931,常规联赛,legnano,goals_against,71,70,https://www.rsssf.org/tablesi/ital31.html | https://api.zafronix.com/seriea-explorer/matches/?year=1930,重算赛果，核对第二入口及积分守恒,
+1933/1934,常规联赛,triestina,goals_for,39,38,https://www.rsssf.org/tablesi/ital34.html | https://api.zafronix.com/seriea-explorer/matches/?year=1933,重算赛果，核对第二入口及积分守恒,
+1945/1946,北区,andreadoria:sampierdarenese,比分,"(0, 0)","(0, 1)",https://it.wikipedia.org/wiki/Divisione_Nazionale_1945-1946,意大利语档案对照逐轮矩阵及北区终表,
+1970/1971,常规联赛,verona:inter,比分,"(2, 1)","(1, 2)",https://www.inter.it/en/club/palmares/serie-a?season=1970-1971,国米官网核对比分方向,
+1985/1986,常规联赛,atalanta,losses,9,8,https://www.rsssf.org/tablesi/ital86.html | https://api.zafronix.com/seriea-explorer/matches/?year=1985,重算赛果，核对第二入口及积分守恒,
+1989/1990,常规联赛,napoli,goals_for,55,57,https://www.dossier.net/calcio/archivio/a8990.htm,重算赛果，核对第二入口及积分守恒,
+1989/1990,常规联赛,atalanta,goals_against,41,43,https://www.dossier.net/calcio/archivio/a8990.htm,重算赛果，核对第二入口及积分守恒,
+1999/2000,常规联赛,roma,draws,10,12,https://www.rsssf.org/tablesi/ital00.html | https://api.zafronix.com/seriea-explorer/matches/?year=1999,重算赛果，核对第二入口及积分守恒,
+2005/2006,常规联赛,messina:empoli,比分,"(1, 2)","(0, 3)",https://www.messinacalcio.org/campionato-2005-06/,中断时1比2，最终判0比3,
+2020/2021,常规联赛,verona:roma,比分,"(0, 0)","(3, 0)",https://www.rsssf.org/tablesi/ital2021.html,场上0比0，罗马违规使用球员判0比3,
+2008/2009,,候选 07,出场或进球,"{'Roma': [23, 13]}","[23, 13]",https://www.statmuse.com/fc/ask?l=seriea&q=Francesco+Totti+Serie+A+matches+and+goals+by+season,逐季出场或进球来源差异，详见个人赛季快照,
+1961/1962,,候选 20,出场或进球,"{'Milan': [26, 10]}","[27, 10]",https://www.rsssf.org/players/riveradata.html,逐季出场或进球来源差异，详见个人赛季快照,
+1962/1963,,候选 20,出场或进球,"{'Milan': [27, 10]}","[27, 9]",https://www.rsssf.org/players/riveradata.html,逐季出场或进球来源差异，详见个人赛季快照,
+2022/2023,,候选 38,出场或进球,"{'Roma': [26, 12]}","[26, 12]",https://www.statmuse.com/fc/ask?l=seriea&q=Paulo+Dybala+Serie+A+matches+and+goals+by+season,逐季出场或进球来源差异，详见个人赛季快照,
+2005/2006,,候选 41,出场或进球,"{'Inter': [8, 0]}","[8, 0]",https://www.statmuse.com/fc/ask?l=seriea&q=Francesco+Toldo+Serie+A+matches+and+goals+by+season,逐季出场或进球来源差异，详见个人赛季快照,
+1930/1931,常规联赛,ita-person:giuseppemeazza,球员进球,25,24,https://www.inter.it/it/archivio_giocatore/G0404,采用官方整季联赛值，旧来源保留，重新核验名次,朱塞佩·梅阿查
+1934/1935,常规联赛,ita-person:giuseppemeazza,球员进球,18,19,https://www.inter.it/it/archivio_giocatore/G0404,采用官方整季联赛值，旧来源保留，重新核验名次,朱塞佩·梅阿查
+1999/2000,,ita-person:christianvieri,出场数,19,20,https://www.inter.it/it/archivio_giocatore/G0658,按球队或专业官方整季出场逐项校核,维埃里
+2020/2021,常规联赛,ita-person:cristianoronaldo,球员助攻,存在冲突,3,https://theanalyst.com/players/13574/cristiano-ronaldo/career,Opta 专业官网对应赛季和同一实体直接数据，出场及进球已对账,克里斯蒂亚诺·罗纳尔多
+2009/2010,常规联赛,ita-person:edinsoncavani,球员助攻,0,1,https://theanalyst.com/players/11632/edinson-cavani/career,Opta 专业官网对应赛季和同一实体直接数据，出场及进球已对账,卡瓦尼
+2010/2011,常规联赛,ita-person:edinsoncavani,球员助攻,存在冲突,6,https://theanalyst.com/players/11632/edinson-cavani/career,Opta 专业官网对应赛季和同一实体直接数据，出场及进球已对账,卡瓦尼
+2012/2013,常规联赛,ita-person:edinsoncavani,球员助攻,存在冲突,3,https://theanalyst.com/players/11632/edinson-cavani/career,Opta 专业官网对应赛季和同一实体直接数据，出场及进球已对账,卡瓦尼
+2020/2021,常规联赛,ita-person:cristianoronaldo,球员射正,存在冲突,69,https://www.kickest.it/en/serie-a/stats/2020-2021,同赛季同指标整季榜与其他专业来源对照，数字一致后采用,克里斯蒂亚诺·罗纳尔多
+2012/2013,常规联赛,ita-person:francescototti,球员助攻,存在冲突,12,https://fbref.com/en/squads/cf74a709/2013-2014/roster/Roma-Roster-Details,同赛季同指标整季榜与其他专业来源对照，数字一致后采用,弗朗切斯科·托蒂
+2013/2014,常规联赛,ita-person:francescototti,球员助攻,存在冲突,10,https://fbref.com/en/players/ed75b6c7/,同赛季同指标整季榜与其他专业来源对照，数字一致后采用,弗朗切斯科·托蒂
+2011/2012,常规联赛,ita-person:andreapirlo,球员助攻,存在冲突,13,https://www.juventus.com/it/news/articoli/le6end-sei-anni-di-record,尤文图斯官方历史回顾明确记载 2011/12 意甲整季 13 次助攻,安德烈·皮尔洛
+2007/2008,常规联赛,ita-person:gianluigibuffon,球员扑救,未取得,103,https://www.statscrew.com/worldfootball/stats/p-buffogia001,StatsCrew 守门表列出 34 场、133 次射正和 103 次扑救，完整出场由 RSSSF 及 BDFutbol 对照,詹路易吉·布冯
+1930/1931,常规联赛,ita-person:giuseppemeazza,球员进球,24,24,https://www.bdfutbol.com/en/t/tita1930-31.html?tab=top,历史射手表对照值为 25，维持已确定的整季采用值,朱塞佩·梅阿查
+1934/1935,常规联赛,ita-person:giuseppemeazza,球员进球,19,19,https://www.historical-lineups.com/wp-content/uploads/2022/11/Top-Scorers-Italy-1923-2022-2.pdf,历史射手表对照值为 18，维持已确定的整季采用值,朱塞佩·梅阿查
+多赛季,,意甲附加赛,场次数,2,38,https://it.wikipedia.org/wiki/Incontri_di_spareggio_del_campionato_italiano_di_calcio,逐场补录保级、争冠、晋级及欧战资格附加赛，并单列点球数据,
+2008/2009,,ita-person:francescototti,射正,35,,https://www.sampdoria.it/news/archivio/2008/10/29/romasamp-nel-nubifragio-partita-rinviata/ | https://www.zerozero.pt/jogador/francesco-totti/jogos?epoca_id=138,11footy快照覆盖23/24次出场。缺2008-10-29比赛前段射正记录，35次仅为现有23场合计,
+2008/2009,,ita-person:francescototti,取数出场,23,24,https://rsssf.org/players/tottidata.html | https://www.sampdoria.it/news/archivio/2008/10/29/romasamp-nel-nubifragio-partita-rinviata/,确认中止比赛前段出场，13球和4助攻由整季来源另行确认,
+2018/2019,,ita-person:cristianoronaldo,助攻名次证据,Opta个人逐年数据,Opta 2018/19完整助攻榜,https://github.com/peteowen1/pannadata/releases/tag/opta-latest,四位球员高于8次助攻，并列第5。数值和排名保持各自的证据来源,
+1982/1983,常规联赛,ita-person:michelplatini,进球,18,16,https://archivio.unita.news/assets/derived/1983/05/19/issue_full.pdf#page=20 | https://www.rsssf.org/tablesi/ital83.html,按裁定后正式记录。RSSSF逐场射手记载复算16球，与同期《团结报》裁定报道及尤文档案的赛季统计对照。,米歇尔·普拉蒂尼
+1982/1983,常规联赛,ita-person:michelplatini,联赛名次,,1,https://www.rsssf.org/tablesi/italtops.html | https://archivio.unita.news/assets/derived/1983/05/19/issue_full.pdf#page=20,最终射手榜明确单独第1，第二名两人各15球。,米歇尔·普拉蒂尼
+1934/1935,常规联赛,ita-person:giuseppemeazza,进球,18,19,https://www.inter.it/it/archivio_giocatore/G0404 | https://www.magliarossonera.it/img193536/listetrasferimento3536.pdf#page=21,核对国米官方的19球与当年年鉴，保留原交付19球。,朱塞佩·梅阿查
+1935/1936,常规联赛,ita-person:silviopiola,进球,20,19,https://mediaverse.sslazio.hiway.media/VMFS1/FILES/public/upload/65968576/EroieBook.pdf#page=18 | https://www.sslaziomuseum.com/stagioni/1935-1936/,拉齐奥官方和博物馆一致，保留原交付19球。,西尔维奥·皮奥拉
+1942/1943,常规联赛,ita-person:giuseppemeazza,进球,8,10,https://www.myjuve.it/giocatori-juventus-stagione-1942-43/giuseppe-meazza-gol-segnati-totale-258-Tot-46.aspx | https://rsssf.org/players/meazzadata.html,尤文专业逐球档案列出10个联赛进球，保留原交付10球。,朱塞佩·梅阿查
+1963/1964,常规联赛,ita-person:giannirivera,进球,8,7,https://museogrigio.it/calciatori_dett.php?id=939 | https://www.zerozero.pt/jogador/gianni-rivera?epoca_id=93,7个联赛进球，另1球属于欧洲冠军杯，保留原交付7球。,詹尼·里维拉

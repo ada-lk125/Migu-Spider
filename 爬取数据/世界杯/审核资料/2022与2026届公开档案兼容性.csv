@@ -1,0 +1,3 @@
+﻿届次,范围,预期比赛数,通过比赛数,球队数,小组数,新增阶段,状态,数据来源
+2022,公开 FIFA 档案副本的结构回归,64,64,32,8,,通过,https://raw.githubusercontent.com/stiles/world-cup/main/data/processed/all/results.csv | https://raw.githubusercontent.com/stiles/world-cup/main/data/processed/all/schedule.csv
+2026,公开 FIFA 档案副本的结构回归,104,104,48,12,Round of 32,通过,https://raw.githubusercontent.com/stiles/world-cup/main/data/processed/all/results.csv | https://raw.githubusercontent.com/stiles/world-cup/main/data/processed/all/schedule.csv

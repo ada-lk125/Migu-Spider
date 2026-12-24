@@ -1,0 +1,73 @@
+﻿届次,指标代码,取得记录数,取得实体数,取数场次,全届场次,覆盖等级,收录范围,统计方法,入口,来源上游
+1930,p_assist,18,17,5,18,部分记录,逐场取得 5/18 场中的可核记录；整届排名留空,逐球助攻与比分、进球者、当届名单核对,https://www.transfermarkt.us/weltmeisterschaft-1930/gesamtspielplan/pokalwettbewerb/FIWC/saison_id/1929,Transfermarkt
+1930,p_save,2,2,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1930/partidos/,Proyecto Libero
+1930,p_target,2,2,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://proyectolibero.org/en/futbol/copa-del-mundo/1930/partidos/,Proyecto Libero
+1930,t_save,2,2,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1930/partidos/,Proyecto Libero
+1934,p_assist,5,4,2,17,部分记录,逐场取得 2/17 场中的可核记录；整届排名留空,逐球助攻与比分、进球者、当届名单核对,https://www.transfermarkt.us/weltmeisterschaft-1934/gesamtspielplan/pokalwettbewerb/FIWC/saison_id/1933,Transfermarkt
+1934,p_save,1,1,1,17,部分记录,逐场取得 1/17 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1934/partidos/,Proyecto Libero
+1934,p_target,1,1,1,17,部分记录,逐场取得 1/17 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://proyectolibero.org/en/futbol/copa-del-mundo/1934/partidos/,Proyecto Libero
+1934,t_save,1,1,1,17,部分记录,逐场取得 1/17 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1934/partidos/,Proyecto Libero
+1938,p_assist,1,1,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,逐球助攻与比分、进球者、当届名单核对,https://www.transfermarkt.us/weltmeisterschaft-1938/gesamtspielplan/pokalwettbewerb/FIWC/saison_id/1937,Transfermarkt
+1938,p_save,1,1,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1938/partidos/,Proyecto Libero
+1938,p_target,1,1,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://proyectolibero.org/en/futbol/copa-del-mundo/1938/partidos/,Proyecto Libero
+1938,t_save,1,1,1,18,部分记录,逐场取得 1/18 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://proyectolibero.org/en/futbol/copa-del-mundo/1938/partidos/,Proyecto Libero
+1950,p_assist,18,7,6,22,部分记录,逐场取得 6/22 场中的可核记录；整届排名留空,逐球助攻与比分、进球者、当届名单核对,https://www.transfermarkt.us/weltmeisterschaft-1950/gesamtspielplan/pokalwettbewerb/FIWC/saison_id/1949,Transfermarkt
+1950,p_key,1,1,1,22,部分记录,逐场取得 1/22 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://en.wikipedia.org/wiki/United_States_v_England_(1950_FIFA_World_Cup)#Match,历史战报及 FIFA 回顾
+1950,p_save,1,1,1,22,部分记录,逐场取得 1/22 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://inside.fifa.com/en/tournaments/mens/worldcup/qatar2022/news/the-miracle-belo-horizonte-1165849,FIFA
+1950,p_target,1,1,1,22,部分记录,逐场取得 1/22 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://inside.fifa.com/en/tournaments/mens/worldcup/qatar2022/news/the-miracle-belo-horizonte-1165849,FIFA
+1950,t_save,1,1,1,22,部分记录,逐场取得 1/22 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://inside.fifa.com/en/tournaments/mens/worldcup/qatar2022/news/the-miracle-belo-horizonte-1165849,FIFA
+1954,p_assist,29,20,11,26,部分记录,逐场取得 11/26 场中的可核记录；整届排名留空,逐球助攻与比分、进球者、当届名单核对,https://www.transfermarkt.us/weltmeisterschaft-1954/gesamtspielplan/pokalwettbewerb/FIWC/saison_id/1953,Transfermarkt
+1954,p_key,3,2,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1954,p_save,2,1,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1954,p_target,2,2,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1954,t_clear,1,1,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,报道明确记载的解围事件，数值为下限,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1954,t_int,1,1,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,明确标注的截传球事件，数值为下限,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1954,t_save,2,1,1,26,部分记录,逐场取得 1/26 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://spielverlagerung.de/2014/06/06/liveanalyse-des-wm-finals-1954/,Spielverlagerung（广播回溯）
+1958,t_poss,1,1,,35,部分记录,已取得原始发布的部分对象；整届排名留空,论文图表读数，按整数百分点保留约值,https://iepapp.unimep.br/biblioteca_digital/pdfs/docs/11062012_094636_joseantoniosilva.pdf#page=104,UNIMEP 学位论文
+1962,t_poss,1,1,,32,部分记录,已取得原始发布的部分对象；整届排名留空,论文图表读数，按整数百分点保留约值,https://iepapp.unimep.br/biblioteca_digital/pdfs/docs/11062012_094636_joseantoniosilva.pdf#page=104,UNIMEP 学位论文
+1966,t_clear,8,8,,32,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Clearances；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1966-World-Cup.pdf#page=5,Opta 历史技术报告
+1966,t_int,5,5,,32,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Interceptions；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1966-World-Cup.pdf#page=6,Opta 历史技术报告
+1966,t_poss,64,16,32,32,整届逐场,对齐全届 32 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1966,t_save,248,15,31,32,部分记录,逐场取得 31/32 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1970,t_poss,64,16,32,32,整届逐场,对齐全届 32 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1974,t_poss,76,16,38,38,整届逐场,对齐全届 38 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1978,t_clear,6,6,,38,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Clearances；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1978-World-Cup.pdf#page=4,Opta 历史技术报告
+1978,t_int,6,6,,38,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Interceptions；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1978-World-Cup.pdf#page=5,Opta 历史技术报告
+1978,t_poss,76,16,38,38,整届逐场,对齐全届 38 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1978,t_save,305,15,38,38,部分记录,逐场取得 38/38 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1982,t_clear,1,1,,52,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Clearances；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1982-World-Cup.pdf#page=4,Opta 历史技术报告
+1982,t_int,13,13,,52,部分记录,Opta 整届个人分项中的部分同队球员；球队确切总数与整届名次待补,逐名确认当届归属后相加；Opta Interceptions；仅为球队下限,https://www.historical-lineups.com/wp-content/uploads/2017/02/Opta-1982-World-Cup.pdf#page=6,Opta 历史技术报告
+1982,t_poss,104,24,52,52,整届逐场,对齐全届 52 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1982,t_save,379,23,51,52,部分记录,逐场取得 51/52 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1986,t_poss,104,24,52,52,整届逐场,对齐全届 52 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1990,t_poss,104,24,52,52,整届逐场,对齐全届 52 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1994,p_assist,17,17,,52,部分记录,已取得原始发布的部分对象；整届排名留空,公开历史助攻榜按当届球员与国家队核对,https://www.planetworldcup.com/CUPS/1994/wc94statistics.html,Planet World Cup
+1994,p_key,1023,279,50,52,部分记录,逐场取得 50/52 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1994,p_save,374,33,50,52,部分记录,逐场取得 50/52 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1994,p_target,340,184,48,52,部分记录,逐场取得 48/52 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1994,t_clear,1,1,1,52,部分记录,逐场取得 1/52 场中的可核记录；整届排名留空,报道明确记载的解围事件，数值为下限,https://www.inkl.com/news/world-cup-memories-how-the-rock-and-roll-football-of-tomas-brolin-and-sweden-set-alight-usa-94,《卫报》转载档案
+1994,t_poss,100,24,50,52,部分记录,逐场取得 50/52 场中的可核记录；整届排名留空,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1994,t_save,374,24,50,52,部分记录,逐场取得 50/52 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1998,p_assist,25,25,,64,部分记录,已取得原始发布的部分对象；整届排名留空,公开历史助攻榜按当届球员与国家队核对,https://www.planetworldcup.com/CUPS/1998/wc98statistics.html,Planet World Cup
+1998,p_key,1314,373,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1998,p_save,466,36,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1998,p_target,434,250,62,64,部分记录,逐场取得 62/64 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1998,t_clear,1,1,1,64,部分记录,逐场取得 1/64 场中的可核记录；整届排名留空,报道明确记载的解围事件，数值为下限,https://www.independent.co.uk/sport/football-world-cup-nigeria-1-paraguay-3-1167669.html,The Independent
+1998,t_poss,128,32,64,64,整届逐场,对齐全届 64 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+1998,t_save,466,32,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2002,p_key,1204,354,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2002,p_save,417,36,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2002,p_target,434,270,63,64,部分记录,逐场取得 63/64 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2002,t_clear,1,1,1,64,部分记录,逐场取得 1/64 场中的可核记录；整届排名留空,报道明确记载的解围事件，数值为下限,https://www.independent.co.uk/sport/football/international/france-saved-by-barthez-after-henry-is-dismissed-179273.html,The Independent
+2002,t_int,1,1,1,64,部分记录,逐场取得 1/64 场中的可核记录；整届排名留空,明确标注的截传球事件，数值为下限,https://www.theguardian.com/football/2002/jun/08/minutebyminute.worldcupfootball2002,The Guardian
+2002,t_poss,128,32,64,64,整届逐场,对齐全届 64 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2002,t_save,417,32,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2006,p_key,2606,398,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,仅计战报明确注明传球人的未进球射门,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2006,p_save,440,40,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救事件计数，排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2006,p_target,419,258,62,64,部分记录,逐场取得 62/64 场中的可核记录；整届排名留空,逐场球员 shots_ot 相加；逐场两队的球员合计与球队射正数字一致,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2006,t_clear,1,1,1,64,部分记录,逐场取得 1/64 场中的可核记录；整届排名留空,报道明确记载的解围事件，数值为下限,https://www.aljazeera.com/amp/news/2006/6/18/koreans-send-french-to-the-brink,Al Jazeera
+2006,t_int,5,5,,64,部分记录,已取得原始发布的部分对象；整届排名留空,公开球队 Interceptions 总数,https://www.leballonrond.fr/edition/alemanha-2006/560,Le Ballon Rond（上游未确认）
+2006,t_poss,128,32,64,64,整届逐场,对齐全届 64 场；覆盖完整,取逐场正式控球率；按每场等权平均至两位小数,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2006,t_save,440,32,64,64,部分记录,逐场取得 64/64 场中的可核记录；整届排名留空,按战报明确命名的门将扑救计数并归队；排除点球大战,https://www.sportinglife.com/football/league-tables/fifa-world-cup/18/seasons,Sporting Life／Opta
+2010,p_key,1,1,1,64,部分记录,逐场取得 1/64 场中的可核记录；整届排名留空,Opta 比赛表的 Key Passes，助攻单列,https://docs.google.com/spreadsheets/d/1DAb4HcUJfx-zk8jL7b6AdoUFsjkzxhh2vTdmtYBhndQ/edit?hl=en,Opta 公开比赛表
+2010,t_int,5,5,,64,部分记录,已取得原始发布的部分对象；整届排名留空,公开球队 Interceptions 总数,https://www.leballonrond.fr/edition/africa-do-sul-2010/1707,Le Ballon Rond（上游未确认）

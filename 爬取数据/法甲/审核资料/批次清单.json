@@ -1,0 +1,39 @@
+{
+  "league": "FRA",
+  "batch": "2026-12-11T11:04:12.115418+08:00",
+  "teacher_outputs": {
+    "法甲验收报告.md": "14af0de534718469e8a997ebbfa66ddf98aa7dee24c275c426457f3d128807e2",
+    "法甲球队积分榜.csv": "cd869f0e8cc5e2dc8653520843550f52f20d79e9df14cdc53fa697bc8dbd3f46",
+    "法甲球队统计榜.csv": "1174e2655dae49454c410e003ad19c1346ad8605e269380865b89dee8d9a33c3",
+    "法甲球员统计榜.csv": "f1f458e62f2e29a6d8ef8bbfce7c0f6daab381fdd38f0ac1521a74a9dc82da24"
+  },
+  "outputs": {
+    "待复核数据.csv": "e39f05f185692363b4cf6ee0273f684bc633616bb990686d3de276eab4363d7c",
+    "赛季清单.csv": "27211e90eddc805bc64e6d9dbc16c488233f8bd894a7fd9e0b406db88b05e2c3",
+    "法甲全表比分复核.csv": "60297af0b3c6d6afc52cb3a03197ff4a3b0e4b3e52516cef6b9b09d9af890249",
+    "法甲全表逐条核验.csv": "d3d72a20874a71929011f1dbf10cbc7926bae98067d3add01ecd288946212461",
+    "法甲进球终审赛季对照.csv": "c75c82e74b1920e7dc5d5ad21da3f64413464b370cce1f22f9196e9b914479a8",
+    "名单外球员.csv": "7c48319c4f3afd58b51f191b2723bfc0141dc822d351480e555df8ae5891296c",
+    "查阅入口.csv": "e64393fcbaba30eaf43dc65ba7eb59cc97eb97bef4f03d3d5265941ae868fdf4",
+    "中文问句实测.csv": "0d4a38b2e381032ba5c5643d88b1fd259c390a69c10d389f63e2fff4a16f6ce6",
+    "2017-2018旧样板对照.csv": "400f39c93421482cf507b1d22f5541f4d8777e2b58cf6977920c9d1e2cf90fc8",
+    "未取得项目清单.csv": "fa374e5fc4cb27535922a568b9a5a080ba36b2e5c0fc24e691d17b09a2dab7f1",
+    "法甲入库来源快照.zip": "edfc7a9893024526fb7aaa3df66f036f7bb64bf1ad9d46e4fb82fc8532160d68",
+    "法甲复算输入.json.gz": "bc67f909d9782599f610d3d689967e3cfddbbdd89e46c84dfb45a7df7e49acd5",
+    "法甲全表复核更正.csv": "ea06da3eb82fb75f6b5bbfad0d12ac8c407ffedf8535bae8f2e150de516034e3",
+    "法甲进球终审名次.csv": "ec056090680d7609ca3833d13cbc698e8947779c0baa88bd2e4130e2cecb9d40",
+    "法甲第二轮补查变更.csv": "2ddcd1bb753d4da1538eb996004e71f0dc899c214e0f38960c545bcbc90ae868",
+    "历史规则与裁定.csv": "c060147c64d37d8886ac9f9d3e52034dd81b909c592a2b9733eddb6cf113f404",
+    "官方最佳射手.csv": "e593407ac2b57bf95b0828889c959cf1889e94e9804b528b528c291d0bdad5b5",
+    "逐场赛果.csv": "74936e79eb935a346c0421314ce99d928c364bd844f481cf44f8a5ef8ef4a409",
+    "升降级附加赛.csv": "48033e571f0513eaefc63ea5b0b5c4178b1f7a8ca955f42a8fe2aad1eeef7d98",
+    "法甲入库榜单范围.csv": "22c1359b14b6d571641332f2a97fb21a0c36ba992c87e99eb05c7e9819f88da5",
+    "法甲第二轮进球对照.csv": "a1ea5e78df8bab5423bf12110bb06f08f13f5da8c14cc4257c3a9c611584a489",
+    "来源与快照.csv": "7d7edac9629204674f49b9dcbb630e22a9005fb6b3de909970ee9d6780351ad5",
+    "法甲重点球员名单.csv": "b42178edfa35d1329af02a4b6293d3981c9a5d8a7b71a93d4c5460b3008ced13",
+    "来源差异.csv": "6d2ea34aa1b8e95cac56208cebe413b9afc27a2a677aeae6424e40e066b903cf",
+    "法甲球员入库复核.csv": "98ac9335e08ff1071464afebcfcedce3c8b2172905b44104ec1038df8998532c",
+    "附加赛待核.csv": "44d32564d092b473cef8d29e3606b92446fe88f317a44b5e9274eb81ccc085d0",
+    "覆盖矩阵.csv": "1ce32d9121d8f90b6606b4b8a586811cba619538a6955e4a558e78a1572bcaf8"
+  }
+}

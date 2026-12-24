@@ -1,0 +1,25 @@
+﻿question,mode,expected_status,actual_status,status,league,season,metric,values,batch
+2018/19 英超冠军是谁，积多少分？,默认,ok,ok,通过,EPL,2018/2019,standings,"[[""Manchester City"", ""98""]]",zh-history-20261204T145401705545
+2018/2019 英超利物浦排第几？,默认,ok,ok,通过,EPL,2018/2019,standings,"[[""Liverpool"", ""97""]]",zh-history-20261204T145401705545
+英超 18–19 赛季射手榜前一名,默认,ok,ok,通过,EPL,2018/2019,player_goals,"[[""Sadio Mané"", ""22""], [""Mohamed Salah"", ""22""], [""Pierre-Emerick Aubameyang"", ""22""]]",zh-history-20261204T145401705545
+英超 18–19 赛季射手榜前一名,内部复核,ok,ok,通过,EPL,2018/2019,player_goals,"[[""Sadio Mané"", ""22""], [""Mohamed Salah"", ""22""], [""Pierre-Emerick Aubameyang"", ""22""]]",zh-history-20261204T145401705545
+英超2018/19赛季哪支球队进球最多？,默认,ok,ok,通过,EPL,2018/2019,team_goals,"[[""Manchester City"", ""95""]]",zh-history-20261204T145401705545
+英超 2018/19 球队进球榜前9名,默认,ok,ok,通过,EPL,2018/2019,team_goals,"[[""West Ham United"", ""9"", ""52""], [""Watford"", ""9"", ""52""]]",zh-history-20261204T145401705545
+英超2018/19赛季哪支球队控球率最高？,内部复核,ok,ok,通过,EPL,2018/2019,team_possession,"[[""Manchester City"", ""68""]]",zh-history-20261204T145401705545
+英超2018/19门将扑救榜第一,默认,ok,ok,通过,EPL,2018/2019,player_saves,"[[""Lukasz Fabianski"", ""148""]]",zh-history-20261204T145401705545
+英超2018/19球队扑救榜第一,默认,ok,ok,通过,EPL,2018/2019,team_saves,"[[""West Ham United"", ""148""]]",zh-history-20261204T145401705545
+英超2018/19球员关键传球榜第一,默认,ok,ok,通过,EPL,2018/2019,player_key_passes,"[[""James Maddison"", ""93""]]",zh-history-20261204T145401705545
+英超2018/19哪支球队成功拦截最多？,默认,unverified,unverified,通过,EPL,2018/2019,team_successful_interceptions,[],zh-history-20261204T145401705545
+英超2018/19哪支球队拦截最多？,内部复核,unverified,unverified,通过,EPL,2018/2019,team_successful_interceptions,[],zh-history-20261204T145401705545
+英超2018/19球队成功解围前五名,默认,unverified,unverified,通过,EPL,2018/2019,team_successful_clearances,[],zh-history-20261204T145401705545
+英超2018/19球队普通解围前五名,内部复核,unverified,unverified,通过,EPL,2018/2019,team_successful_clearances,[],zh-history-20261204T145401705545
+英超2018/19第3轮积分榜,默认,unsupported_scope,unsupported_scope,通过,,,,[],zh-history-20261204T145401705545
+英超2018/19截至2018年12月积分榜,默认,unsupported_scope,unsupported_scope,通过,,,,[],zh-history-20261204T145401705545
+西甲2017/18积分榜第一,默认,ok,ok,通过,ESP,2017/2018,standings,"[[""Barcelona"", ""93""]]",zh-history-20261204T145401705545
+意甲2017/18国际米兰排第几,默认,ok,ok,通过,ITA,2017/2018,standings,"[[""Internazionale"", ""72""]]",zh-history-20261204T145401705545
+德甲2017/18汉诺威积分,默认,ok,ok,通过,GER,2017/2018,standings,"[[""Hannover 96"", ""39""]]",zh-history-20261204T145401705545
+英超2019/20积分榜第一,默认,out_of_coverage,out_of_coverage,通过,EPL,2019/2020,standings,[],zh-history-20261204T145401705545
+英超2018/20积分榜第一,默认,needs_clarification,needs_clarification,通过,,,,[],zh-history-20261204T145401705545
+英超2017/18球员扑救榜第一,内部复核,ok,ok,通过,EPL,2017/2018,player_saves,"[[""Jack Butland"", ""144""]]",zh-history-20261204T145401705545
+2017/18 英超，桑切斯冬窗换队前后的进球合计,内部复核，结构化实体查询,ok,ok,通过,EPL,2017/2018,player_goals,9 球，涉及两队,zh-history-20261204T145401705545
+同名球员的查询与 ID 消歧,隔离测试数据,ambiguous_entity,ambiguous_entity,通过,EPL,2018/2019,player_goals,提示同名，指定 ID 后返回唯一行,zh-history-20261204T145401705545

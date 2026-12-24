@@ -1,0 +1,895 @@
+﻿赛季,范围,球队或球员,指标,采用值,对照原值,来源,说明
+1932/1933,A组,excelsior / lillois,比分,"(2, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,excelsior / marseille,比分,"(2, 1)","[(4, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,excelsior / nice,比分,"(2, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,excelsior / rcfrance,比分,"(1, 1)","[(3, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,excelsior / scnimes,比分,"(4, 4)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,excelsior / sete,比分,"(0, 3)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,lillois / excelsior,比分,"(2, 0)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,lillois / marseille,比分,"(1, 2)","[(6, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,lillois / rcfrance,比分,"(4, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,lillois / scnimes,比分,"(4, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,lillois / sete,比分,"(4, 2)","[(6, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / excelsior,比分,"(2, 2)","[(2, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / lillois,比分,"(7, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / nice,比分,"(1, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / rcfrance,比分,"(1, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / scnimes,比分,"(2, 0)","[(7, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,marseille / sete,比分,"(3, 1)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / excelsior,比分,"(2, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / lillois,比分,"(2, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / marseille,比分,"(1, 0)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / rcfrance,比分,"(0, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / scnimes,比分,"(2, 3)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,nice / sete,比分,"(2, 2)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / excelsior,比分,"(2, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / lillois,比分,"(0, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / marseille,比分,"(3, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / nice,比分,"(2, 2)","[(4, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / scnimes,比分,"(3, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,rcfrance / sete,比分,"(5, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / excelsior,比分,"(2, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / lillois,比分,"(0, 3)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / marseille,比分,"(1, 3)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / nice,比分,"(2, 0)","[(5, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / rcfrance,比分,"(5, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,scnimes / sete,比分,"(1, 3)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,sete / excelsior,比分,"(0, 2)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,sete / marseille,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,sete / nice,比分,"(1, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,sete / rcfrance,比分,"(3, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,A组,sete / scnimes,比分,"(1, 1)","[(8, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / cannes,比分,"(1, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / caparis,比分,"(3, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / fives,比分,"(5, 0)","[(0, 7)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / montpellier,比分,"(0, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / rennes,比分,"(3, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,antibes / sochaux,比分,"(4, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / antibes,比分,"(3, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / caparis,比分,"(2, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / fives,比分,"(5, 5)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / montpellier,比分,"(3, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / rennes,比分,"(3, 0)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,cannes / sochaux,比分,"(1, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / antibes,比分,"(2, 3)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / cannes,比分,"(1, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / fives,比分,"(1, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / montpellier,比分,"(2, 2)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / rennes,比分,"(3, 1)","[(3, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,caparis / sochaux,比分,"(3, 5)","[(4, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / antibes,比分,"(0, 5)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / cannes,比分,"(1, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / caparis,比分,"(0, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / montpellier,比分,"(2, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / rennes,比分,"(4, 4)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,fives / sochaux,比分,"(2, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / antibes,比分,"(2, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / cannes,比分,"(1, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / caparis,比分,"(3, 4)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / fives,比分,"(4, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / rennes,比分,"(1, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,montpellier / sochaux,比分,"(2, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / antibes,比分,"(0, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / cannes,比分,"(5, 4)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / caparis,比分,"(3, 1)","[(8, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / fives,比分,"(0, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / montpellier,比分,"(6, 1)","[(2, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,rennes / sochaux,比分,"(1, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / antibes,比分,"(1, 3)","[(6, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / cannes,比分,"(2, 1)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / caparis,比分,"(1, 3)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / fives,比分,"(6, 4)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / montpellier,比分,"(2, 3)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1932/1933,B组,sochaux / rennes,比分,"(2, 1)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / cannes,比分,"(4, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / excelsior,比分,"(2, 1)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / fives,比分,"(0, 7)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / lillois,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / marseille,比分,"(1, 3)","[(1, 7)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / montpellier,比分,"(3, 3)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / rcfrance,比分,"(1, 0)","[(2, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / rennes,比分,"(1, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / scnimes,比分,"(4, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / sete,比分,"(3, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,antibes / sochaux,比分,"(3, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / antibes,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / excelsior,比分,"(1, 0)","[(5, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / fives,比分,"(0, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / lillois,比分,"(2, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / marseille,比分,"(1, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / montpellier,比分,"(3, 1)","[(7, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / rcfrance,比分,"(6, 2)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / rennes,比分,"(0, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / scnimes,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / sete,比分,"(4, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,cannes / sochaux,比分,"(4, 0)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / antibes,比分,"(2, 3)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / cannes,比分,"(3, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / fives,比分,"(1, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / lillois,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / marseille,比分,"(4, 3)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / montpellier,比分,"(3, 2)","[(6, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / rcfrance,比分,"(3, 6)","[(5, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / rennes,比分,"(4, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / scnimes,比分,"(1, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / sete,比分,"(3, 3)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,excelsior / sochaux,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / antibes,比分,"(0, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / excelsior,比分,"(1, 0)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / lillois,比分,"(3, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / marseille,比分,"(2, 3)","[(6, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / montpellier,比分,"(2, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / rcfrance,比分,"(3, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / rennes,比分,"(5, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / scnimes,比分,"(5, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / sete,比分,"(4, 2)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,fives / sochaux,比分,"(3, 0)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / antibes,比分,"(4, 0)","[(10, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / cannes,比分,"(3, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / excelsior,比分,"(4, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / fives,比分,"(1, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / marseille,比分,"(6, 1)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / montpellier,比分,"(6, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / rennes,比分,"(5, 4)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / sete,比分,"(6, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,lillois / sochaux,比分,"(2, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / antibes,比分,"(3, 2)","[(7, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / cannes,比分,"(4, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / fives,比分,"(2, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / lillois,比分,"(1, 3)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / montpellier,比分,"(3, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / rcfrance,比分,"(4, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / rennes,比分,"(7, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / scnimes,比分,"(7, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / sete,比分,"(3, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,marseille / sochaux,比分,"(4, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / antibes,比分,"(3, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / cannes,比分,"(0, 0)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / excelsior,比分,"(2, 6)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / fives,比分,"(4, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / lillois,比分,"(2, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / marseille,比分,"(3, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / rcfrance,比分,"(1, 0)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / rennes,比分,"(1, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / scnimes,比分,"(2, 4)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / sete,比分,"(4, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,montpellier / sochaux,比分,"(3, 2)","[(0, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / antibes,比分,"(5, 2)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / cannes,比分,"(5, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / excelsior,比分,"(3, 3)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / fives,比分,"(1, 0)","[(7, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / lillois,比分,"(1, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / marseille,比分,"(0, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / montpellier,比分,"(3, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / rennes,比分,"(2, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / scnimes,比分,"(1, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / sete,比分,"(1, 1)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rcfrance / sochaux,比分,"(0, 2)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / antibes,比分,"(2, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / cannes,比分,"(2, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / excelsior,比分,"(5, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / fives,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / lillois,比分,"(1, 5)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / marseille,比分,"(1, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / montpellier,比分,"(2, 6)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / rcfrance,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / scnimes,比分,"(6, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / sete,比分,"(4, 4)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,rennes / sochaux,比分,"(2, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / antibes,比分,"(5, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / cannes,比分,"(4, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / excelsior,比分,"(3, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / fives,比分,"(3, 4)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / lillois,比分,"(3, 3)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / marseille,比分,"(0, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / montpellier,比分,"(2, 0)","[(4, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / rcfrance,比分,"(3, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / rennes,比分,"(5, 3)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / sete,比分,"(0, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,scnimes / sochaux,比分,"(7, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / antibes,比分,"(4, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / cannes,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / excelsior,比分,"(4, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / fives,比分,"(2, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / lillois,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / marseille,比分,"(1, 0)","[(6, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / montpellier,比分,"(1, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / rcfrance,比分,"(2, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / rennes,比分,"(3, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / scnimes,比分,"(8, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sete / sochaux,比分,"(3, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / antibes,比分,"(6, 4)","[(3, 7)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / cannes,比分,"(3, 3)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / excelsior,比分,"(1, 2)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / fives,比分,"(1, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / lillois,比分,"(3, 5)","[(5, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / marseille,比分,"(4, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / montpellier,比分,"(0, 0)","[(9, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / rcfrance,比分,"(3, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / rennes,比分,"(6, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / scnimes,比分,"(6, 3)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1933/1934,常规联赛,sochaux / sete,比分,"(3, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / antibes,比分,"(2, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / cannes,比分,"(5, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / excelsior,比分,"(0, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / fives,比分,"(2, 1)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / lillois,比分,"(3, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / marseille,比分,"(1, 0)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / mulhouse,比分,"(2, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / rcfrance,比分,"(7, 2)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / redstar,比分,"(3, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / rennes,比分,"(3, 2)","[(2, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / sete,比分,"(3, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / sochaux,比分,"(0, 5)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,ales / strasbourg,比分,"(1, 5)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / ales,比分,"(1, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / cannes,比分,"(1, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / excelsior,比分,"(4, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / fives,比分,"(2, 3)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / lillois,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / marseille,比分,"(1, 7)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / mulhouse,比分,"(1, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / rcfrance,比分,"(2, 5)","[(3, 9)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / redstar,比分,"(1, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / rennes,比分,"(0, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / sete,比分,"(1, 0)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / sochaux,比分,"(1, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,antibes / strasbourg,比分,"(1, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / ales,比分,"(6, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / antibes,比分,"(3, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / excelsior,比分,"(5, 2)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / fives,比分,"(2, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / lillois,比分,"(1, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / marseille,比分,"(3, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / mulhouse,比分,"(5, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / redstar,比分,"(6, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / rennes,比分,"(3, 0)","[(6, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / sete,比分,"(2, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / sochaux,比分,"(0, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,cannes / strasbourg,比分,"(0, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / ales,比分,"(2, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / antibes,比分,"(1, 4)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / fives,比分,"(0, 1)","[(4, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / lillois,比分,"(2, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / marseille,比分,"(0, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / mulhouse,比分,"(1, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / rcfrance,比分,"(5, 3)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / redstar,比分,"(2, 0)","[(6, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / rennes,比分,"(0, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / sete,比分,"(0, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / sochaux,比分,"(0, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,excelsior / strasbourg,比分,"(1, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / ales,比分,"(1, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / antibes,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / cannes,比分,"(1, 2)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / excelsior,比分,"(0, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / lillois,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / marseille,比分,"(6, 3)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / mulhouse,比分,"(0, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / rcfrance,比分,"(2, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / redstar,比分,"(6, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / rennes,比分,"(4, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / sete,比分,"(1, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / sochaux,比分,"(0, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,fives / strasbourg,比分,"(1, 3)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / ales,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / antibes,比分,"(10, 0)","[(6, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / cannes,比分,"(0, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / excelsior,比分,"(4, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / fives,比分,"(3, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / marseille,比分,"(5, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / mulhouse,比分,"(0, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / rcfrance,比分,"(0, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / redstar,比分,"(0, 4)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / rennes,比分,"(3, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / sete,比分,"(2, 0)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / sochaux,比分,"(2, 1)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,lillois / strasbourg,比分,"(2, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / ales,比分,"(3, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / antibes,比分,"(7, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / cannes,比分,"(2, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / excelsior,比分,"(2, 4)","[(2, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / fives,比分,"(5, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / lillois,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / mulhouse,比分,"(8, 3)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / rcfrance,比分,"(3, 2)","[(2, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / redstar,比分,"(4, 3)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / rennes,比分,"(4, 1)","[(7, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / sete,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / sochaux,比分,"(1, 3)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,marseille / strasbourg,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / ales,比分,"(2, 0)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / antibes,比分,"(4, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / cannes,比分,"(4, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / excelsior,比分,"(6, 1)","[(0, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / fives,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / lillois,比分,"(1, 0)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / marseille,比分,"(3, 4)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / rcfrance,比分,"(3, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / redstar,比分,"(0, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / sete,比分,"(1, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / sochaux,比分,"(1, 5)","[(3, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,mulhouse / strasbourg,比分,"(4, 1)","[(2, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / ales,比分,"(6, 3)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / antibes,比分,"(5, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / cannes,比分,"(3, 2)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / excelsior,比分,"(3, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / fives,比分,"(7, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / lillois,比分,"(3, 0)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / marseille,比分,"(5, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / mulhouse,比分,"(2, 3)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / redstar,比分,"(2, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / rennes,比分,"(2, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / sete,比分,"(6, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / sochaux,比分,"(1, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rcfrance / strasbourg,比分,"(2, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / ales,比分,"(3, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / antibes,比分,"(2, 2)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / cannes,比分,"(2, 1)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / excelsior,比分,"(1, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / fives,比分,"(5, 2)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / lillois,比分,"(1, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / marseille,比分,"(4, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / mulhouse,比分,"(3, 1)","[(7, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / rcfrance,比分,"(1, 2)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / rennes,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / sete,比分,"(3, 4)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / sochaux,比分,"(2, 7)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,redstar / strasbourg,比分,"(1, 3)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / ales,比分,"(6, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / antibes,比分,"(4, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / cannes,比分,"(3, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / excelsior,比分,"(0, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / fives,比分,"(3, 1)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / lillois,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / mulhouse,比分,"(6, 2)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / rcfrance,比分,"(0, 1)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / redstar,比分,"(3, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / sete,比分,"(4, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / sochaux,比分,"(3, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,rennes / strasbourg,比分,"(0, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / antibes,比分,"(1, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / cannes,比分,"(1, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / excelsior,比分,"(2, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / fives,比分,"(4, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / lillois,比分,"(3, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / marseille,比分,"(6, 3)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / mulhouse,比分,"(2, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / rcfrance,比分,"(2, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / redstar,比分,"(2, 2)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / rennes,比分,"(2, 0)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / sochaux,比分,"(1, 1)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sete / strasbourg,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / ales,比分,"(6, 2)","[(7, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / antibes,比分,"(3, 7)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / cannes,比分,"(4, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / excelsior,比分,"(0, 2)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / fives,比分,"(2, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / lillois,比分,"(5, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / mulhouse,比分,"(8, 0)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / rcfrance,比分,"(3, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / redstar,比分,"(4, 3)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / rennes,比分,"(2, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / sete,比分,"(0, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,sochaux / strasbourg,比分,"(2, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / ales,比分,"(3, 2)","[(6, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / antibes,比分,"(6, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / cannes,比分,"(1, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / excelsior,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / lillois,比分,"(4, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / marseille,比分,"(1, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / mulhouse,比分,"(4, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / rcfrance,比分,"(6, 0)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / redstar,比分,"(5, 2)","[(6, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / rennes,比分,"(2, 1)","[(8, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / sete,比分,"(5, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1934/1935,常规联赛,strasbourg / sochaux,比分,"(0, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / cannes,比分,"(0, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / excelsior,比分,"(1, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / fives,比分,"(3, 1)","[(5, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / lillois,比分,"(3, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / marseille,比分,"(3, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / metz,比分,"(0, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / rcfrance,比分,"(3, 9)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / rennes,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / sete,比分,"(1, 4)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,antibes / strasbourg,比分,"(1, 1)","[(1, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / antibes,比分,"(2, 1)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / excelsior,比分,"(2, 3)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / fives,比分,"(1, 0)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / lillois,比分,"(0, 0)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / marseille,比分,"(3, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / metz,比分,"(2, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / mulhouse,比分,"(2, 2)","[(6, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / rcfrance,比分,"(0, 2)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / redstar,比分,"(2, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / rennes,比分,"(6, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / sete,比分,"(3, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / sochaux,比分,"(1, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,cannes / strasbourg,比分,"(0, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / antibes,比分,"(2, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / cannes,比分,"(2, 0)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / fives,比分,"(4, 3)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / lillois,比分,"(1, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / marseille,比分,"(1, 1)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / metz,比分,"(2, 3)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / mulhouse,比分,"(4, 0)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / rcfrance,比分,"(0, 2)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / redstar,比分,"(6, 4)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / rennes,比分,"(1, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / sete,比分,"(2, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / sochaux,比分,"(2, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,excelsior / strasbourg,比分,"(2, 1)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / cannes,比分,"(5, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / excelsior,比分,"(1, 0)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / lillois,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / marseille,比分,"(1, 2)","[(4, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / metz,比分,"(3, 0)","[(6, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / rcfrance,比分,"(2, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / redstar,比分,"(2, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / rennes,比分,"(1, 3)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / sete,比分,"(3, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / sochaux,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,fives / strasbourg,比分,"(0, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / antibes,比分,"(6, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / cannes,比分,"(1, 1)","[(4, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / excelsior,比分,"(3, 2)","[(5, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / fives,比分,"(1, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / marseille,比分,"(1, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / metz,比分,"(3, 0)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / mulhouse,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / rcfrance,比分,"(4, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / redstar,比分,"(2, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / rennes,比分,"(0, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / sete,比分,"(0, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / sochaux,比分,"(2, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,lillois / strasbourg,比分,"(4, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / antibes,比分,"(4, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / cannes,比分,"(3, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / excelsior,比分,"(2, 5)","[(4, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / fives,比分,"(3, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / lillois,比分,"(1, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / metz,比分,"(3, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / mulhouse,比分,"(6, 2)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / rcfrance,比分,"(2, 5)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / redstar,比分,"(1, 4)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / rennes,比分,"(7, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / sete,比分,"(1, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / sochaux,比分,"(4, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / strasbourg,比分,"(1, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,marseille / valenciennes,比分,"(1, 0)","[(2, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / antibes,比分,"(2, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / cannes,比分,"(2, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / excelsior,比分,"(3, 5)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / fives,比分,"(0, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / lillois,比分,"(1, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / marseille,比分,"(5, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / mulhouse,比分,"(2, 1)","[(8, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / rcfrance,比分,"(1, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / redstar,比分,"(5, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / rennes,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / sete,比分,"(3, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / sochaux,比分,"(3, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,metz / strasbourg,比分,"(5, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / antibes,比分,"(2, 2)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / cannes,比分,"(2, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / excelsior,比分,"(0, 4)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / fives,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / lillois,比分,"(2, 3)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / marseille,比分,"(3, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / metz,比分,"(3, 0)","[(2, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / rcfrance,比分,"(3, 0)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / redstar,比分,"(3, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / rennes,比分,"(2, 2)","[(5, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / sete,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / sochaux,比分,"(3, 6)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,mulhouse / strasbourg,比分,"(2, 4)","[(1, 9)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / antibes,比分,"(3, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / cannes,比分,"(5, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / excelsior,比分,"(3, 2)","[(3, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / fives,比分,"(4, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / lillois,比分,"(2, 3)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / marseille,比分,"(2, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / metz,比分,"(3, 5)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / mulhouse,比分,"(3, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / redstar,比分,"(4, 1)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / rennes,比分,"(4, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / sete,比分,"(2, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / sochaux,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rcfrance / strasbourg,比分,"(4, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / antibes,比分,"(4, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / cannes,比分,"(0, 3)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / fives,比分,"(1, 4)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / lillois,比分,"(0, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / marseille,比分,"(0, 2)","[(0, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / metz,比分,"(6, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / mulhouse,比分,"(7, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / rcfrance,比分,"(1, 4)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / sete,比分,"(1, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,redstar / strasbourg,比分,"(1, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / antibes,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / cannes,比分,"(1, 3)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / excelsior,比分,"(2, 2)","[(5, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / fives,比分,"(2, 3)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / lillois,比分,"(1, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / marseille,比分,"(1, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / metz,比分,"(2, 0)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / mulhouse,比分,"(5, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / rcfrance,比分,"(0, 3)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / redstar,比分,"(3, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / sete,比分,"(1, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,rennes / strasbourg,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / cannes,比分,"(2, 0)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / excelsior,比分,"(1, 3)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / fives,比分,"(1, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / lillois,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / marseille,比分,"(1, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / metz,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / mulhouse,比分,"(3, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / rcfrance,比分,"(1, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / redstar,比分,"(3, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / rennes,比分,"(4, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / sochaux,比分,"(1, 4)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sete / strasbourg,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / antibes,比分,"(5, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / excelsior,比分,"(6, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / fives,比分,"(0, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / marseille,比分,"(4, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / metz,比分,"(6, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / mulhouse,比分,"(0, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / rcfrance,比分,"(2, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / redstar,比分,"(0, 1)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / rennes,比分,"(2, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / sete,比分,"(2, 2)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,sochaux / strasbourg,比分,"(1, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / cannes,比分,"(0, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / excelsior,比分,"(1, 0)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / fives,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / lillois,比分,"(3, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / marseille,比分,"(4, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / metz,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / mulhouse,比分,"(3, 0)","[(7, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / rcfrance,比分,"(0, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / redstar,比分,"(6, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / rennes,比分,"(8, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / sete,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,strasbourg / sochaux,比分,"(2, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1935/1936,常规联赛,valenciennes / marseille,比分,"(2, 2)","[(0, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / cannes,比分,"(4, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / excelsior,比分,"(3, 0)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / fives,比分,"(5, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / lillois,比分,"(2, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / marseille,比分,"(1, 3)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / metz,比分,"(2, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / rcfrance,比分,"(1, 3)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / rcroubaix,比分,"(2, 3)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / redstar,比分,"(2, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / rouen,比分,"(1, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / sete,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / sochaux,比分,"(1, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,antibes / strasbourg,比分,"(1, 6)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / antibes,比分,"(2, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / excelsior,比分,"(1, 4)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / fives,比分,"(0, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / lillois,比分,"(0, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / marseille,比分,"(3, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / metz,比分,"(5, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / rcfrance,比分,"(1, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / rcroubaix,比分,"(0, 0)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / redstar,比分,"(0, 2)","[(5, 5)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / rouen,比分,"(4, 1)","[(6, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / sete,比分,"(2, 2)","[(3, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / sochaux,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,cannes / strasbourg,比分,"(0, 0)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / antibes,比分,"(1, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / cannes,比分,"(5, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / fives,比分,"(4, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / lillois,比分,"(0, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / marseille,比分,"(0, 3)","[(4, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / metz,比分,"(2, 2)","[(2, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / rcfrance,比分,"(4, 2)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / rcroubaix,比分,"(3, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / redstar,比分,"(2, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / rouen,比分,"(0, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / sete,比分,"(3, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / sochaux,比分,"(1, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,excelsior / strasbourg,比分,"(3, 3)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / antibes,比分,"(1, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / cannes,比分,"(1, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / excelsior,比分,"(6, 2)","[(4, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / lillois,比分,"(1, 0)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / marseille,比分,"(4, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / metz,比分,"(6, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / rcfrance,比分,"(1, 3)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / rcroubaix,比分,"(3, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / redstar,比分,"(1, 2)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / rouen,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / sete,比分,"(3, 2)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / sochaux,比分,"(0, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,fives / strasbourg,比分,"(2, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / antibes,比分,"(3, 2)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / cannes,比分,"(4, 3)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / excelsior,比分,"(5, 4)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / fives,比分,"(1, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / marseille,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / metz,比分,"(5, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / rcfrance,比分,"(1, 0)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / rcroubaix,比分,"(2, 3)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / redstar,比分,"(0, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / rouen,比分,"(3, 3)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / sete,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / sochaux,比分,"(2, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,lillois / strasbourg,比分,"(1, 2)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / antibes,比分,"(2, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / cannes,比分,"(2, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / excelsior,比分,"(4, 4)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / fives,比分,"(1, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / lillois,比分,"(2, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / rcfrance,比分,"(4, 1)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / rcroubaix,比分,"(4, 1)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / redstar,比分,"(3, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / rouen,比分,"(3, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / sete,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / sochaux,比分,"(0, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,marseille / strasbourg,比分,"(4, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / antibes,比分,"(1, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / cannes,比分,"(3, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / excelsior,比分,"(2, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / fives,比分,"(1, 3)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / lillois,比分,"(2, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / marseille,比分,"(3, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / rcfrance,比分,"(3, 1)","[(4, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / rcroubaix,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / redstar,比分,"(4, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / rouen,比分,"(4, 4)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / sete,比分,"(4, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,metz / strasbourg,比分,"(0, 0)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / antibes,比分,"(2, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / cannes,比分,"(2, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / excelsior,比分,"(3, 6)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / fives,比分,"(3, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / lillois,比分,"(3, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / marseille,比分,"(1, 1)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / metz,比分,"(2, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / rcroubaix,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / redstar,比分,"(4, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / rouen,比分,"(2, 4)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / sete,比分,"(4, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / sochaux,比分,"(1, 0)","[(0, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcfrance / strasbourg,比分,"(2, 2)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / antibes,比分,"(5, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / cannes,比分,"(2, 1)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / excelsior,比分,"(0, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / fives,比分,"(2, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / lillois,比分,"(0, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / marseille,比分,"(2, 2)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / metz,比分,"(1, 2)","[(2, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / rcfrance,比分,"(2, 0)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / redstar,比分,"(2, 3)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / rouen,比分,"(3, 0)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / sochaux,比分,"(3, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rcroubaix / strasbourg,比分,"(2, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / antibes,比分,"(3, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / cannes,比分,"(3, 3)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / excelsior,比分,"(3, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / fives,比分,"(0, 0)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / lillois,比分,"(2, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / marseille,比分,"(0, 5)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / metz,比分,"(2, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / rcfrance,比分,"(2, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / rcroubaix,比分,"(2, 2)","[(7, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / rouen,比分,"(0, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / sete,比分,"(1, 0)","[(1, 4)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / sochaux,比分,"(2, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,redstar / strasbourg,比分,"(1, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / antibes,比分,"(5, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / cannes,比分,"(2, 2)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / excelsior,比分,"(2, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / fives,比分,"(2, 1)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / lillois,比分,"(0, 2)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / marseille,比分,"(1, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / metz,比分,"(3, 2)","[(2, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / rcfrance,比分,"(0, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / rcroubaix,比分,"(4, 0)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / redstar,比分,"(7, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / sete,比分,"(5, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / sochaux,比分,"(6, 1)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,rouen / strasbourg,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / antibes,比分,"(4, 0)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / cannes,比分,"(0, 0)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / excelsior,比分,"(2, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / fives,比分,"(2, 1)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / lillois,比分,"(3, 0)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / marseille,比分,"(2, 2)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / metz,比分,"(3, 0)","[(4, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / rcfrance,比分,"(3, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / rcroubaix,比分,"(2, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / redstar,比分,"(2, 1)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / rouen,比分,"(2, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / sochaux,比分,"(1, 1)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sete / strasbourg,比分,"(1, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / antibes,比分,"(2, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / excelsior,比分,"(2, 1)","[(1, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / fives,比分,"(1, 0)","[(6, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / lillois,比分,"(1, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / marseille,比分,"(3, 1)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / metz,比分,"(2, 1)","[(3, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / rcfrance,比分,"(2, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / rcroubaix,比分,"(2, 0)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / redstar,比分,"(4, 2)","[(3, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / rouen,比分,"(2, 0)","[(5, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / sete,比分,"(6, 2)","[(0, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,sochaux / strasbourg,比分,"(3, 2)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / antibes,比分,"(2, 1)","[(3, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / cannes,比分,"(1, 3)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / excelsior,比分,"(0, 1)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / fives,比分,"(1, 1)","[(2, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / lillois,比分,"(2, 1)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / marseille,比分,"(1, 0)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / rcfrance,比分,"(0, 0)","[(1, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / rcroubaix,比分,"(5, 1)","[(4, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / redstar,比分,"(3, 0)","[(9, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / rouen,比分,"(4, 0)","[(3, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / sete,比分,"(1, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1936/1937,常规联赛,strasbourg / sochaux,比分,"(3, 2)","[(1, 6)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1937/1938,常规联赛,excelsior / valenciennes,比分,"(5, 0)","[(4, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1937/1938,常规联赛,valenciennes / excelsior,比分,"(1, 0)","[(1, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1945/1946,常规联赛,redstar / cannes,比分,"(1, 1)","[(0, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1950/1951,常规联赛,lille / toulousefc,比分,"(2, 0)","[(1, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1950/1951,常规联赛,toulousefc / lille,比分,"(2, 1)","[(0, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1958/1959,常规联赛,sochaux / rennes,比分,"(4, 3)","[(2, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1968/1969,常规联赛,bastia / sedan,比分,"(1, 5)","[(0, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1968/1969,常规联赛,sedan / bastia,比分,"(0, 0)","[(5, 1)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+1971/1972,常规联赛,nice / lille,比分,"(3, 1)","[(3, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,bordeaux / nice,比分,"(3, 5)","[(0, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,lyon / parissg,比分,"(2, 3)","[(3, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,lyon / valenciennes,比分,"(1, 2)","[(0, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,marseille / metz,比分,"(4, 0)","[(2, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,marseille / rouen,比分,"(4, 1)","[(2, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,metz / marseille,比分,"(0, 2)","[(0, 4)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,nice / bordeaux,比分,"(1, 0)","[(5, 3)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,parissg / lyon,比分,"(2, 3)","[(3, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,parissg / metz,比分,"(2, 0)","[(3, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,parissg / troyes,比分,"(8, 2)","[(7, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,rouen / marseille,比分,"(0, 2)","[(1, 4)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,sochaux / metz,比分,"(4, 0)","[(3, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,sochaux / troyes,比分,"(5, 2)","[(6, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1977/1978,常规联赛,valenciennes / lyon,比分,"(1, 0)","[(2, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1978/1979,常规联赛,laval / parissg,比分,"(2, 3)","[(2, 1)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1978/1979,常规联赛,lyon / monaco,比分,"(0, 0)","[(1, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1978/1979,常规联赛,monaco / lyon,比分,"(0, 1)","[(0, 0)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1978/1979,常规联赛,parissg / laval,比分,"(1, 2)","[(3, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1982/1983,常规联赛,nancy / sochaux,比分,"(1, 3)","[(1, 2)]",https://www.rsssf.org/tablesf/franfullhist.html,详见比分复核与赛果裁定
+1994/1995,常规联赛,saintetienne / bordeaux,比分,"(2, 1)","[(4, 1)]",https://www.football-data.co.uk/mmz4281/9495/F1.csv,详见比分复核与赛果裁定
+2000/2001,常规联赛,metz / rennes,比分,"(0, 2)","[(2, 2)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+2000/2001,常规联赛,metz / rennes,比分,"(0, 2)","[(2, 2)]",https://www.football-data.co.uk/mmz4281/0001/F1.csv,详见比分复核与赛果裁定
+2000/2001,常规联赛,saintetienne / toulouse,比分,"(0, 0)","[(1, 0)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+2000/2001,常规联赛,saintetienne / toulouse,比分,"(0, 0)","[(1, 0)]",https://www.football-data.co.uk/mmz4281/0001/F1.csv,详见比分复核与赛果裁定
+2013/2014,常规联赛,nantes / bastia,比分,"(0, 0)","[(2, 0)]",https://www.football-data.co.uk/mmz4281/1314/F1.csv,详见比分复核与赛果裁定
+2016/2017,常规联赛,bastia / lyon,比分,"(0, 0)","[(0, 3)]",https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/france.csv,详见比分复核与赛果裁定
+2016/2017,常规联赛,bastia / lyon,比分,"(0, 0)","[(0, 3)]",https://www.football-data.co.uk/mmz4281/1617/F1.csv,详见比分复核与赛果裁定
+2016/2017,常规联赛,bastia / lyon,比分,"(0, 0)","[(0, 3)]",https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,详见比分复核与赛果裁定
+1949/1950,常规联赛,bordeaux / stadefrancais,比分,"(2, 1)","(2, 0)",https://wildstat.com/p/2601/ch/FRA_1_1949_1950/stg/all/tour/all/club1/FRA_Stade_Francais_Paris,按比分或当季权威终表核定
+1958/1959,常规联赛,limoges / rennes,比分,"(2, 4)","(2, 3)",https://fr.wikipedia.org/wiki/Saison_1958-1959_du_Stade_rennais_UC,按比分或当季权威终表核定
+1958/1959,常规联赛,sochaux / rennes,比分,"(4, 3)","(2, 1)",https://www.asmbystf.fr/chp/1958/37,按比分或当季权威终表核定
+1963/1964,常规联赛,toulousefc / reims,比分,"(0, 0)","(2, 2)",https://www.footballstats.fr/Toulouse-saison-1964.html,按比分或当季权威终表核定
+1991/1992,常规联赛,parissg,points,47,51,https://histoiredupsg.fr/saison-1991-1992/,按比分或当季权威终表核定
+2000/2001,常规联赛,metz / rennes,比分,"(0, 2)","(2, 2)",https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne / toulouse,比分,"(0, 0)","(1, 0)",https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,rennes,wins,15,14,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,rennes,draws,5,6,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,rennes,goals_against,37,39,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,rennes,goal_difference,9,7,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,metz,draws,9,10,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,metz,losses,14,13,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,metz,goals_for,35,37,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,metz,goal_difference,-9,-7,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,position,17,16,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,points,34,37,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,wins,8,9,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,losses,16,15,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,goals_for,42,43,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,saintetienne,goal_difference,-14,-13,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,position,16,17,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,points,37,34,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,wins,9,8,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,losses,15,16,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,goals_against,49,50,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2000/2001,常规联赛,toulouse,goal_difference,-15,-16,https://www.rsssf.org/tablesf/fran01.html,按比分或当季权威终表核定
+2002/2003,常规联赛,nantes / sochaux,比分,"(0, 1)","(0, 2)",https://www.deux-zero.com/ligue-1/arbitrage-club/option/1/equipe/439/arbitre/374,按比分或当季权威终表核定
+2002/2003,常规联赛,bastia,goal_difference,-8,-11,进球与失球差重新计算。,按比分或当季权威终表核定
+2006/2007,常规联赛,marseille / nancy,比分,"(2, 1)","(1, 0)",https://rsssf.org/tablesf/fran07.html,按比分或当季权威终表核定
+2011/2012,常规联赛,toulouse,draws,11,10,https://www.lequipe.fr/Football/ligue-1/saison-2011-2012/page-classement-equipes,按比分或当季权威终表核定
+2011/2012,常规联赛,caen,goals_for,39,40,https://www.smcaen.fr/2011-2012/actualites/infos-club/sm-caen-les-statistiques-de-la-saison-de-ligue-1,按比分或当季权威终表核定
+2011/2012,常规联赛,caen,goals_against,59,60,https://www.smcaen.fr/2011-2012/actualites/infos-club/sm-caen-les-statistiques-de-la-saison-de-ligue-1,按比分或当季权威终表核定
+2011/2012,常规联赛,caen,goal_difference,-20,-20,https://www.smcaen.fr/2011-2012/actualites/infos-club/sm-caen-les-statistiques-de-la-saison-de-ligue-1,按比分或当季权威终表核定
+2017/2018,常规联赛,rennes,points,58,57,https://www.rsssf.org/tablesf/fran2018.html,按比分或当季权威终表核定
+2018/2019,常规联赛,monaco,goals_for,38,37,https://www.rsssf.org/tablesf/fran2019.html,按比分或当季权威终表核定
+2018/2019,常规联赛,monaco,goals_against,57,56,https://www.rsssf.org/tablesf/fran2019.html,按比分或当季权威终表核定
+2018/2019,常规联赛,monaco,goal_difference,-19,-19,https://www.rsssf.org/tablesf/fran2019.html,按比分或当季权威终表核定
+2023/2024,常规联赛,montpellier / clermont,比分,"(1, 1)","(1, 1)",https://www.lfp.fr/article/commission-de-discipline-les-decisions-du-25-octobre-2023,按比分或当季权威终表核定
+2015/2016,整季球队,parissg,球队控球率,66.5,66.73,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,lyon,球队控球率,61.3,61.74,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,monaco,球队控球率,48.1,48.14,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,nice,球队控球率,57.9,58.09,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,lille,球队控球率,51.1,51.03,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,caen,球队控球率,40.2,40.22,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,rennes,球队控球率,50.4,50.46,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,angers,球队控球率,42.5,42.34,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,bastia,球队控球率,43.4,43.35,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,bordeaux,球队控球率,50.8,50.56,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,montpellier,球队控球率,49.8,49.53,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,marseille,球队控球率,56.6,56.81,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,nantes,球队控球率,49.2,49.01,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,lorient,球队控球率,49.0,48.96,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,guingamp,球队控球率,42.8,42.26,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,toulouse,球队控球率,46.6,46.56,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,reims,球队控球率,47.6,47.52,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,gfcajaccio,球队控球率,47.0,47.27,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,整季球队,troyes,球队控球率,48.2,47.92,https://fbref.com/en/comps/13/2015-2016/2015-2016-Ligue-1-Stats | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,两源口径或聚合精度可能不同，收录 FBref 整季逐队榜并保留逐场来源原值。
+2015/2016,球员俱乐部整季,fra-person:kylianmbappe / monaco,出场、进球,"(11, 1)","{""en"": {""apps"": 11, ""goals"": 1, ""file"": ""p-2-en"", ""source"": ""https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9""}, ""footy"": {""apps"": 10, ""goals"": 1, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 11, ""goals"": 1, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe""}}",https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2016/2017,球员俱乐部整季,fra-person:kylianmbappe / monaco,出场、进球,"(29, 15)","{""en"": {""apps"": 29, ""goals"": 15, ""file"": ""p-2-en"", ""source"": ""https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9""}, ""footy"": {""apps"": 27, ""goals"": 15, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 29, ""goals"": 15, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe""}}",https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2019/2020,球员俱乐部整季,fra-person:edinsoncavani / parissg,出场、进球,"(14, 4)","{""en"": {""apps"": 14, ""goals"": 4, ""file"": ""p-5-en"", ""source"": ""https://en.wikipedia.org/wiki/Edinson_Cavani""}, ""fr"": {""apps"": 14, ""goals"": 4, ""file"": ""p-5-fr"", ""source"": ""https://fr.wikipedia.org/wiki/Edinson_Cavani""}, ""footy"": {""apps"": 13, ""goals"": 4, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 14, ""goals"": 4, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/527f063d/Edinson-Cavani""}}",https://fbref.com/en/players/527f063d/Edinson-Cavani,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2001/2002,球员俱乐部整季,fra-person:didierdrogba / guingamp,出场、进球,"(11, 3)","{""pari"": {""apps"": 11, ""goals"": 3, ""file"": ""p-9-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/didier_drogba.html""}, ""en"": {""apps"": 3, ""goals"": 0, ""file"": ""p-9-en"", ""source"": ""https://en.wikipedia.org/wiki/Didier_Drogba""}}",https://fr.wikipedia.org/wiki/Didier_Drogba,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2006/2007,球员俱乐部整季,fra-person:karimbenzema / lyon,出场、进球,"(21, 5)","{""en"": {""apps"": 21, ""goals"": 5, ""file"": ""p-10-en"", ""source"": ""https://en.wikipedia.org/wiki/Karim_Benzema""}, ""footy"": {""apps"": 21, ""goals"": 4, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}}",https://www.playmakerstats.com/player/karim-benzema/12913?epoca_id=136,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2025/2026,球员俱乐部整季,fra-person:ousmanedembele / parissg,出场、进球,"(22, 10)","{""en"": {""apps"": 22, ""goals"": 10, ""file"": ""p-11-en"", ""source"": ""https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9""}, ""footy"": {""apps"": 22, ""goals"": 10, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 3, ""goals"": 2, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/b19db005/Ousmane-Dembele""}}",https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2018/2019,球员俱乐部整季,fra-person:moussadembele / lyon,出场、进球,"(33, 15)","{""en"": {""apps"": 33, ""goals"": 15, ""file"": ""p-12-en"", ""source"": ""https://en.wikipedia.org/wiki/Moussa_Demb%C3%A9l%C3%A9_%28footballer%2C_born_1996%29""}, ""footy"": {""apps"": 32, ""goals"": 15, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 33, ""goals"": 15, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/e7986081/Moussa-Dembele""}}",https://fbref.com/en/players/e7986081/Moussa-Dembele,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2025/2026,球员俱乐部整季,fra-person:masongreenwood / marseille,出场、进球,"(32, 16)","{""en"": {""apps"": 32, ""goals"": 16, ""file"": ""p-13-en"", ""source"": ""https://en.wikipedia.org/wiki/Mason_Greenwood""}, ""footy"": {""apps"": 32, ""goals"": 16, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 4, ""goals"": 2, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/58eee997/Mason-Greenwood""}}",https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1972/1973,球员俱乐部整季,fra-person:michelplatini / nancy,出场、进球,"(5, 2)","{""pari"": {""apps"": 5, ""goals"": 2, ""file"": ""p-17-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/michel_platini.html""}, ""en"": {""apps"": 4, ""goals"": 2, ""file"": ""p-17-en"", ""source"": ""https://en.wikipedia.org/wiki/Michel_Platini""}}",https://www.pari-et-gagne.com/joueur/michel_platini.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1966/1967,球员俱乐部整季,fra-person:josipskoblar / marseille,出场、进球,"(16, 13)","{""pari"": {""apps"": 15, ""goals"": 13, ""file"": ""p-19-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/josip_skoblar.html""}, ""en"": {""apps"": 16, ""goals"": 13, ""file"": ""p-19-en"", ""source"": ""https://en.wikipedia.org/wiki/Josip_Skoblar""}}",https://www.pari-et-gagne.com/joueur/josip_skoblar.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1969/1970,球员俱乐部整季,fra-person:josipskoblar / marseille,出场、进球,"(18, 13)","{""pari"": {""apps"": 18, ""goals"": 13, ""file"": ""p-19-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/josip_skoblar.html""}, ""en"": {""apps"": 15, ""goals"": 13, ""file"": ""p-19-en"", ""source"": ""https://en.wikipedia.org/wiki/Josip_Skoblar""}}",https://www.pari-et-gagne.com/joueur/josip_skoblar.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1974/1975,球员俱乐部整季,fra-person:josipskoblar / marseille,出场、进球,"(12, 5)","{""pari"": {""apps"": 10, ""goals"": 5, ""file"": ""p-19-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/josip_skoblar.html""}, ""en"": {""apps"": 12, ""goals"": 5, ""file"": ""p-19-en"", ""source"": ""https://en.wikipedia.org/wiki/Josip_Skoblar""}}",https://www.pari-et-gagne.com/joueur/josip_skoblar.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1985/1986,球员俱乐部整季,fra-person:davidginola / toulon,出场、进球,"(14, 0)","{""pari"": {""apps"": 14, ""goals"": 0, ""file"": ""p-24-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/david_ginola.html""}, ""en"": {""apps"": 2, ""goals"": 0, ""file"": ""p-24-en"", ""source"": ""https://en.wikipedia.org/wiki/David_Ginola""}}",https://www.pari-et-gagne.com/joueur/david_ginola.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+1986/1987,球员俱乐部整季,fra-person:davidginola / toulon,出场、进球,"(35, 0)","{""pari"": {""apps"": 34, ""goals"": 0, ""file"": ""p-24-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/david_ginola.html""}, ""en"": {""apps"": 35, ""goals"": 0, ""file"": ""p-24-en"", ""source"": ""https://en.wikipedia.org/wiki/David_Ginola""}}",https://www.pari-et-gagne.com/joueur/david_ginola.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2004/2005,球员俱乐部整季,fra-person:franckribery / metz,出场、进球,"(20, 2)","{""pari"": {""apps"": 20, ""goals"": 1, ""file"": ""p-26-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/franck_ribery.html""}, ""en"": {""apps"": 20, ""goals"": 2, ""file"": ""p-26-en"", ""source"": ""https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry""}}",https://fbref.com/en/players/f61c7c4e/all_comps/Franck-Ribery-Stats---All-Competitions,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2007/2008,球员俱乐部整季,fra-person:edenhazard / lille,出场、进球,"(4, 0)","{""pari"": {""apps"": 4, ""goals"": 0, ""file"": ""p-27-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/eden_hazard.html""}, ""en"": {""apps"": 4, ""goals"": 0, ""file"": ""p-27-en"", ""source"": ""https://en.wikipedia.org/wiki/Eden_Hazard""}, ""footy"": {""apps"": 3, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}}",https://www.pari-et-gagne.com/joueur/eden_hazard.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2012/2013,球员俱乐部整季,fra-person:davidbeckham / parissg,出场、进球,"(10, 0)","{""en"": {""apps"": 10, ""goals"": 0, ""file"": ""p-30-en"", ""source"": ""https://en.wikipedia.org/wiki/David_Beckham""}, ""footy"": {""apps"": 9, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 10, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/53539318/David-Beckham""}}",https://fbref.com/en/players/53539318/David-Beckham,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2025/2026,球员俱乐部整季,fra-person:marquinhos / parissg,出场、进球,"(14, 0)","{""en"": {""apps"": 14, ""goals"": 0, ""file"": ""p-34-en"", ""source"": ""https://en.wikipedia.org/wiki/Marquinhos""}, ""footy"": {""apps"": 14, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 1, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/d5f2f82b/Marquinhos""}}",https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2021/2022,球员俱乐部整季,fra-person:sergioramos / parissg,出场、进球,"(12, 2)","{""en"": {""apps"": 12, ""goals"": 2, ""file"": ""p-36-en"", ""source"": ""https://en.wikipedia.org/wiki/Sergio_Ramos""}, ""footy"": {""apps"": 11, ""goals"": 2, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 12, ""goals"": 2, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/08511d65/Sergio-Ramos""}}",https://fbref.com/en/players/08511d65/Sergio-Ramos,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2010/2011,球员俱乐部整季,fra-person:alexandrelacazette / lyon,出场、进球,"(9, 1)","{""footy"": {""apps"": 8, ""goals"": 1, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 9, ""goals"": 1, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette""}}",https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2011/2012,球员俱乐部整季,fra-person:alexandrelacazette / lyon,出场、进球,"(29, 5)","{""footy"": {""apps"": 29, ""goals"": 4, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 29, ""goals"": 5, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette""}}",https://theanalyst.com/players/3492/alexandre-lacazette/career,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2011/2012,球员俱乐部整季,fra-person:oliviergiroud / montpellier,出场、进球,"(36, 21)","{""en"": {""apps"": 36, ""goals"": 21, ""file"": ""p-38-en"", ""source"": ""https://en.wikipedia.org/wiki/Olivier_Giroud""}, ""footy"": {""apps"": 36, ""goals"": 19, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 36, ""goals"": 21, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/16ceb862/Olivier-Giroud""}}",https://fbref.com/en/players/16ceb862/Olivier-Giroud,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2025/2026,球员俱乐部整季,fra-person:oliviergiroud / lille,出场、进球,"(30, 7)","{""en"": {""apps"": 30, ""goals"": 7, ""file"": ""p-38-en"", ""source"": ""https://en.wikipedia.org/wiki/Olivier_Giroud""}, ""footy"": {""apps"": 29, ""goals"": 7, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 3, ""goals"": 2, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/16ceb862/Olivier-Giroud""}}",https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2000/2001,球员俱乐部整季,fra-person:djibrilcisse / auxerre,出场、进球,"(25, 8)","{""pari"": {""apps"": 25, ""goals"": 8, ""file"": ""p-40-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/djibril_cisse.html""}, ""en"": {""apps"": 8, ""goals"": 4, ""file"": ""p-40-en"", ""source"": ""https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}, ""fr"": {""apps"": 25, ""goals"": 8, ""file"": ""p-40-fr"", ""source"": ""https://fr.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}}",https://www.pari-et-gagne.com/joueur/djibril_cisse.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2001/2002,球员俱乐部整季,fra-person:djibrilcisse / auxerre,出场、进球,"(29, 22)","{""pari"": {""apps"": 29, ""goals"": 22, ""file"": ""p-40-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/djibril_cisse.html""}, ""en"": {""apps"": 22, ""goals"": 0, ""file"": ""p-40-en"", ""source"": ""https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}, ""fr"": {""apps"": 29, ""goals"": 22, ""file"": ""p-40-fr"", ""source"": ""https://fr.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}}",https://www.pari-et-gagne.com/joueur/djibril_cisse.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2014/2015,球员俱乐部整季,fra-person:djibrilcisse / bastia,出场、进球,"(8, 0)","{""pari"": {""apps"": 8, ""goals"": 0, ""file"": ""p-40-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/djibril_cisse.html""}, ""en"": {""apps"": 8, ""goals"": 0, ""file"": ""p-40-en"", ""source"": ""https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}, ""fr"": {""apps"": 8, ""goals"": 0, ""file"": ""p-40-fr"", ""source"": ""https://fr.wikipedia.org/wiki/Djibril_Ciss%C3%A9""}, ""footy"": {""apps"": 7, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 8, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/7e6917be/Djibril-Cisse""}}",https://www.pari-et-gagne.com/joueur/djibril_cisse.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2011/2012,球员俱乐部整季,fra-person:hugolloris / lyon,出场、进球,"(36, 0)","{""en"": {""apps"": 36, ""goals"": 0, ""file"": ""p-43-en"", ""source"": ""https://en.wikipedia.org/wiki/Hugo_Lloris""}, ""footy"": {""apps"": 35, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 36, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/8f62b6ee/Hugo-Lloris""}}",https://fbref.com/en/players/8f62b6ee/Hugo-Lloris,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2011/2012,球员俱乐部整季,fra-person:stevemandanda / marseille,出场、进球,"(38, 0)","{""pari"": {""apps"": 38, ""goals"": 0, ""file"": ""p-44-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/steve_mandanda.html""}, ""en"": {""apps"": 38, ""goals"": 0, ""file"": ""p-44-en"", ""source"": ""https://en.wikipedia.org/wiki/Steve_Mandanda""}, ""footy"": {""apps"": 37, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 38, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda""}}",https://www.pari-et-gagne.com/joueur/steve_mandanda.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2024/2025,球员俱乐部整季,fra-person:stevemandanda / rennes,出场、进球,"(18, 0)","{""pari"": {""apps"": 18, ""goals"": 0, ""file"": ""p-44-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/steve_mandanda.html""}, ""en"": {""apps"": 18, ""goals"": 0, ""file"": ""p-44-en"", ""source"": ""https://en.wikipedia.org/wiki/Steve_Mandanda""}, ""footy"": {""apps"": 17, ""goals"": 0, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 18, ""goals"": 0, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda""}}",https://www.pari-et-gagne.com/joueur/steve_mandanda.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2009/2010,球员俱乐部整季,fra-person:claudemakelele / parissg,出场、进球,"(32, 1)","{""pari"": {""apps"": 31, ""goals"": 1, ""file"": ""p-47-pari"", ""source"": ""https://www.pari-et-gagne.com/joueur/claude_makelele.html""}, ""en"": {""apps"": 31, ""goals"": 1, ""file"": ""p-47-en"", ""source"": ""https://en.wikipedia.org/wiki/Claude_Mak%C3%A9l%C3%A9l%C3%A9""}, ""footy"": {""apps"": 32, ""goals"": 1, ""file"": ""fra.sqlite"", ""source"": ""https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10""}, ""fbref"": {""apps"": 31, ""goals"": 1, ""file"": ""fb-player_standard"", ""source"": ""https://fbref.com/en/players/c27d01de/Claude-Makelele""}}",https://www.pari-et-gagne.com/joueur/claude_makelele.html,官网、已证实的逐场完整复算或可比整季来源。出现部分彩集时按完整资料选择。
+2015/2016,球员整季,fra-person:zlatanibrahimovic,球员射正,81,79,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2015/2016,球员整季,fra-person:edinsoncavani,球员射正,45,43,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2015/2016,球员整季,fra-person:ousmanedembele,球员射正,28,27,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2015/2016,球员整季,fra-person:thiagosilva,球员射正,5,4,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2015/2016,球员整季,fra-person:alexandrelacazette,球员射正,51,49,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:kylianmbappe,球员射正,35,34,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:kylianmbappe,球员助攻,7,8,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:edinsoncavani,球员射正,66,64,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:radamelfalcao,球员射正,39,38,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:radamelfalcao,球员助攻,4,5,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:angeldimaria,球员射正,34,32,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:thiagosilva,球员射正,10,8,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2016/2017,球员整季,fra-person:thiagosilva,球员助攻,1,2,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,第二轮补查的候选值与已核记录有差异。适用性依据见补查快照及来源列表。
+2013/2014,球员整季,fra-person:jamesrodriguez,球员助攻,12,13,https://ligue1.com/fr/articles/l1_article_77-historique-et-records-du-classement-des-passeurs-l1,按官网最终数据更正。证据 复算/第二轮/2013-jamesrodriguez-assist-official.json
+2006/2007,全表复核,fra-person:pauleta,全联赛进球名次,1,,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,官网整季最佳射手和独立射手榜最高进球行一致。证据 复算/全表复核/官方最佳射手.json
+2005/2006,全表复核,fra-person:pauleta,全联赛进球名次,1,,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,官网整季最佳射手和独立射手榜最高进球行一致。证据 复算/全表复核/官方最佳射手.json
+1932/1933–2025/2026,全表复核,法甲,官方最佳射手可查询赛季,88,35,https://ligue1.com/fr/articles/l1_article_80-historique-et-records-du-classement-des-buteurs-l1,从官网一次解析完整历年名单并分别记录共同获奖者。证据 复算/全表复核/官方最佳射手.json
+1966/1967,全表复核,fra-person:josipskoblar,联赛出场,15,16,https://www.reprezentacija.rs/Skoblar-Josip/,完整赛季档案复核，保留原始足够的整季进球证据。证据 复算/全表复核/1966-josipskoblar.json
+1974/1975,全表复核,fra-person:josipskoblar,联赛出场,10,12,https://www.reprezentacija.rs/Skoblar-Josip/,完整赛季档案复核，保留原始足够的整季进球证据。证据 复算/全表复核/1974-josipskoblar.json
+2009/2010,全表复核,fra-person:claudemakelele,联赛出场,31,32,https://www.lequipe.fr/fiche/claude-makelele/122965,完整赛季档案复核，保留原始足够的整季进球证据。证据 复算/全表复核/2009-claudemakelele.json
+1986/1987,全表复核,fra-person:davidginola,赛季出场或取证记录,35 场,榜单 35 场，所引源 34 场,https://www.national-football-teams.com/player/13969/David_Ginola.html,同赛季联赛档案对齐并保留旧来源。证据 复算/全表复核/1986-davidginola.json
+2025/2026,全表复核,fra-person:oliviergiroud,赛季出场或取证记录,30 场,榜单 30 场，所引源 29 场,https://theanalyst.com/players/6371/olivier-giroud/career,同赛季联赛档案对齐并保留旧来源。证据 复算/全表复核/2025-oliviergiroud.json
+2006/2007,全表复核,fra-person:karimbenzema,进球证据,5 球,5 球，已有原始对照存档缺项,https://www.playmakerstats.com/player/karim-benzema/12913?epoca_id=136,对照官网及整季档案补齐缺少的取证记录。证据 复算/全表复核/2006-karimbenzema.json
+2004/2005,全表复核,fra-person:franckribery,进球证据,2 球,2 球，已有原始对照存档缺项,https://ligue1.com/fr/articles/l1_article_34-historique-une-saison-une-revelation,两场不同的联赛比赛均有进球证据，整季 2 球。证据 复算/全表复核/2004-franckribery.json
+2011/2012,全表复核,fra-person:alexandrelacazette,进球证据,5 球,5 球，已有原始对照存档缺项,https://theanalyst.com/players/3492/alexandre-lacazette/career,按 29 场、5 球的明确整季档案补齐证据。证据 复算/全表复核/2011-alexandrelacazette.json
+2025/2026,全表复核,fra:2025:常规联赛:nantes:toulouse,赛果取证,0 比 0,https://www.lfp.fr/article/commission-de-discipline-les-decisions-du-27-mai-2026,https://ligue1.com/fr/articles/l1_article_5189-discipline-toutes-les-decisions-l1-270526,LFP 纪律委员会在比赛中断后维持 0 比 0。计入第 34 轮，南特 24 分，图卢兹 45 分、第 9，洛里昂同积 45 分、第 10。。证据 复算/全表复核/2025-nantes-toulouse.json
+2025/2026,全表复核,fra:2025:常规联赛:parisfc:toulouse,赛果取证,0 比 3,https://www.football-data.co.uk/mmz4281/2526/F1.csv | https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,https://www.toulousefc.com/play/blog/2025/12/le-compte-rendu-de-paris-fc-tefece-0-3-16eme-journee-de-ligue-1-mcdonald-s,图卢兹俱乐部确认第 16 轮巴黎 FC 0 比 3 图卢兹；旧逐场矩阵单元为 2 比 3，交付复算采用 0 比 3。。证据 复算/全表复核/2025-parisfc-toulouse.json
+1992/1993,进球终审,fra-person:georgeweah,球员进球名次,5,,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1992-1993,完整前序射手可核对，证据 复算/进球终审/1992射手榜.json
+1992/1993,进球终审,fra-person:zinedinezidane,球员进球名次,15,,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1992-1993,完整前序射手可核对，证据 复算/进球终审/1992射手榜.json
+2001/2002,进球终审,fra-person:pauleta,球员进球名次,1,,https://www.rsssf.org/tablesf/fran02.html,完整前序射手可核对，证据 复算/进球终审/2001射手榜.json
+2003/2004,进球终审,fra-person:didierdrogba,球员进球名次,3,,https://www.lfp.fr/assets/0304_lfp_9e5e83d1b4.pdf#page=9,完整前序射手可核对，证据 复算/进球终审/2003射手榜.json
+2003/2004,进球终审,fra-person:pauleta,球员进球名次,4,,https://www.lfp.fr/assets/0304_lfp_9e5e83d1b4.pdf#page=9,完整前序射手可核对，证据 复算/进球终审/2003射手榜.json
+2004/2005,进球终审,fra-person:juninhopernambucano,球员进球名次,4,,https://www.lfp.fr/assets/0405_dncg_situation_football_professionnel_all_ce217a021c.pdf#page=21,完整前序射手可核对，证据 复算/进球终审/2004射手榜.json
+2024/2025,进球终审,fra-person:alexandrelacazette,球员进球名次,5,,https://www.tntsports.co.uk/football/ligue-1/2024-2025/topscorer.shtml,完整前序射手可核对，证据 复算/进球终审/2024射手榜.json
+2025/2026,进球终审,fra-person:ousmanedembele,球员进球名次,13,,https://www.tntsports.co.uk/football/ligue-1/2025-2026/topscorer.shtml,完整前序射手可核对，证据 复算/进球终审/2025射手榜.json
+1992/1993,进球终审,瓦朗谢讷 / 马赛,赛季总进球,886,887,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1992-1993#Résultats | https://br.besoccer.com/competicao/historico/ligue_1,按联赛积分终表的行政赛果，原场马赛的一球不计入球队联赛进球。

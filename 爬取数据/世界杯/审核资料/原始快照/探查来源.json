@@ -1,0 +1,11 @@
+{
+  "fjelstul-readme": "https://raw.githubusercontent.com/jfjelstul/worldcup/master/README.md",
+  "stiles-readme": "https://raw.githubusercontent.com/stiles/world-cup/main/README.md",
+  "stiles-tree": "https://api.github.com/repos/stiles/world-cup/git/trees/main?recursive=1",
+  "of-tree": "https://api.github.com/repos/openfootball/worldcup.json/git/trees/master?recursive=1",
+  "sb-competitions.json": "https://raw.githubusercontent.com/statsbomb/open-data/master/data/competitions.json",
+  "fifa18-api-probe.json": "https://api.fifa.com/api/v3/matches?idCompetition=17&idSeason=254645&count=100",
+  "fifa18-technical.pdf": "https://img.fifa.com/image/upload/evdvpfdkueqrdlbbrrus.pdf",
+  "fjelstul-tree": "https://api.github.com/repos/jfjelstul/worldcup/git/trees/master?recursive=1",
+  "fjelstul-matches.csv": "https://raw.githubusercontent.com/jfjelstul/worldcup/master/data-csv/matches.csv"
+}

@@ -1,0 +1,29 @@
+{
+  "league": "GER",
+  "batch": "2026-12-09T16:16:55.581222+08:00",
+  "teacher_outputs": {
+    "德甲球员统计榜.csv": "a0b502dff1e350c41b48ab9086d46dc2a44ebea2c284e2641a2c3c9dd34a95b2",
+    "德甲验收报告.md": "96e833328f9014ade2ffe690b496b7c8aa48002f66ed55270326c072cc2db7e0",
+    "德甲球队统计榜.csv": "d9c8686a613a0ffe78e0176e2d0639d1f3c8f0ab1409918ad413cbdc6cc1f4fe",
+    "德甲球队积分榜.csv": "79ed506602b56835e84e3e694aa27a34c8480ceb4929f40e4511423cb0524e9e"
+  },
+  "outputs": {
+    "赛季清单.csv": "217f9e35a9e8635de27e055a4469d4f16deac370b22a4ea5ce329fe69afa759d",
+    "入库汇总.csv": "54fa01625317cabba0da3ee09b13bc9b7dee24d8acfae6870548d746cb95d70c",
+    "更正与差异.csv": "7d56d892932bfdb2f3bfbd5c56e2d0c33772dd8c04872159dda2df70167cb4aa",
+    "历史裁定与重赛.csv": "29af53a28ebe32e257ff528955a58609917bbaa032d6eee8ba2ffa6a248c361c",
+    "核验统计.json": "5d184213516df0d9d390137ef57036e0dac26997426f18726f7634c79045c9b5",
+    "来源取数记录.csv": "2a5e8fa5206df58377d43a5ac483dcc53f82ef57e09042a111db6c08a350d48f",
+    "名单外球员.csv": "c525e65510cb1cd71d6e2c656744d09b07ba39dabc6a637c0aedd3023ee761c9",
+    "德甲入库榜单范围.csv": "25834eb6a5980db078872961a1a3ddef8409c14abf45063ed0194407cf2da69f",
+    "中文问句实测.csv": "e72c7c9bf2a07f44cd3c557824bd152b511d814a569abc06988c093d9ba8672c",
+    "德甲重点球员名单.csv": "c01310b9859a4bdd0017c6f0061188bac5390c5cd9e6e10e1e7d830aa974b411",
+    "2017-2018旧样板对照.csv": "35cff25aadf94b8684680a34c6a9e7ca67a5181e5f49e63368c4c15a9fa1c41a",
+    "德甲球员入库复核.csv": "2319a7b429668a7a6412544000f84a3f9eb4a354790564b77c75a9ec5856c2b2",
+    "德甲复算输入.json.gz": "86e5addba5b961d5480316925d4e87dcb27c23796a5d9582071da831b67be48d",
+    "球队技术缺口逐队.csv": "f84c39b6b47614004296c6ce48d32a3cf257f747e3337270179e1a6f1606cf7e",
+    "逐场赛果.csv": "04aed02b159395d05b71fc3619d0bf54fbab93a28c65c35cd1c28c19bfeb5a47",
+    "德甲入库来源快照.zip": "e2f13fad6b48fcc2eaec13261fd6e58351ab4d91f81f9ffe56fcb94b509064b4",
+    "覆盖矩阵.csv": "96211f1b92386bf5bd1c75de48c7f532e3f9c331c3c1f66756f49f3287b8c4bc"
+  }
+}

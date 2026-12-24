@@ -1,0 +1,70 @@
+{
+  "常规及分组赛": 29244,
+  "附加赛": 38,
+  "新增附加赛": 36,
+  "暂停入库": 1,
+  "更正": [
+    {
+      "赛季": "多赛季",
+      "对象": "意甲附加赛",
+      "字段": "场次数",
+      "旧值": 2,
+      "采用值": 38,
+      "证据": "https://it.wikipedia.org/wiki/Incontri_di_spareggio_del_campionato_italiano_di_calcio",
+      "处理": "逐场补录保级、争冠、晋级及欧战资格附加赛，并单列点球数据"
+    },
+    {
+      "赛季": "2008/2009",
+      "对象": "ita-person:francescototti",
+      "字段": "射正",
+      "旧值": 35,
+      "采用值": "",
+      "证据": "https://www.sampdoria.it/news/archivio/2008/10/29/romasamp-nel-nubifragio-partita-rinviata/ | https://www.zerozero.pt/jogador/francesco-totti/jogos?epoca_id=138",
+      "处理": "11footy快照覆盖23/24次出场。缺2008-10-29比赛前段射正记录，35次仅为现有23场合计"
+    },
+    {
+      "赛季": "2008/2009",
+      "对象": "ita-person:francescototti",
+      "字段": "取数出场",
+      "旧值": 23,
+      "采用值": 24,
+      "证据": "https://rsssf.org/players/tottidata.html | https://www.sampdoria.it/news/archivio/2008/10/29/romasamp-nel-nubifragio-partita-rinviata/",
+      "处理": "确认中止比赛前段出场，13球和4助攻由整季来源另行确认"
+    },
+    {
+      "赛季": "2018/2019",
+      "对象": "ita-person:cristianoronaldo",
+      "字段": "助攻名次证据",
+      "旧值": "Opta个人逐年数据",
+      "采用值": "Opta 2018/19完整助攻榜",
+      "证据": "https://github.com/peteowen1/pannadata/releases/tag/opta-latest",
+      "处理": "四位球员高于8次助攻，并列第5。数值和排名保持各自的证据来源"
+    }
+  ],
+  "进球数更正": 1,
+  "对照明细条数": 5288,
+  "分表对照": {
+    "意甲球队积分榜": 1722,
+    "意甲球队统计榜": 2582,
+    "意甲球员统计榜": 984
+  },
+  "球员名次逐条复核": 263,
+  "对照未解决差异": 0,
+  "进球专项复核": {
+    "球员整季进球": 589,
+    "球员进球名次": 132,
+    "球队进球": 1722,
+    "球员逐场重算": 150,
+    "赛季最高值对照": 94,
+    "历史季末射手表复核": 143,
+    "生涯总数交叉核对": 21,
+    "追回更正": {
+      "球员": "ita-person:michelplatini",
+      "赛季": "1982/1983",
+      "原值": 18,
+      "采用值": 16,
+      "采用名次": 1,
+      "证据": "全量复核/普拉蒂尼1982-1983正式进球与名次.json"
+    }
+  }
+}

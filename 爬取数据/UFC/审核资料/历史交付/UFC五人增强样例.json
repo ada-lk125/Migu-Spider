@@ -1,0 +1,3925 @@
+{
+  "metadata": {
+    "schema_version": "1.0-sample",
+    "scope": "独立审核样例，五人及一组交手",
+    "inputs": {
+      "athlete_json": {
+        "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json",
+        "sha256": "a58ec668a986042ea481139f70225754cf0945d3b2ba56ad479bf97c1e895797",
+        "generated_at_raw": "2026-12-10 09:33:42"
+      },
+      "mapping_workbook": {
+        "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC选手信息字段对照表.xlsx",
+        "sha256": "1b6dbe5eb2662118ff2760598092656502f67633b621df84d210db697b24f5d3",
+        "source_id": "map",
+        "sha256_at_original_audit": "dc63b73f88c82d5c85ed3cdffdcfce48a933ae122a78297a9b1a5fdb0b4971f2"
+      },
+      "product_requirements": {
+        "source_id": "req"
+      }
+    },
+    "collected_at": "2026-12-10T10:47:08+08:00",
+    "timezone": "Asia/Shanghai",
+    "cutoff": {
+      "identity_snapshot_date": "2026-12-10",
+      "profile_observed_on": "2026-12-10",
+      "professional_record_check_date": "2026-12-10",
+      "ufc_result_inclusion_date": "2026-12-10",
+      "h2h_check_date": "2026-12-10",
+      "meta_rank_edition": "2026-12-05",
+      "media_rank_edition": "2026-12-08",
+      "historical_rank_edition": "2026-11-21"
+    },
+    "rules": {
+      "rankings": {
+        "default_board": "Meta",
+        "policy_source_ids": [
+          "rank_policy",
+          "rank_meta",
+          "rank_media"
+        ],
+        "historical_unknown_board": "留在历史快照",
+        "missing_meta": "默认答案留空，媒体榜有证据时单独标注"
+      },
+      "ufc_record": {
+        "included": "截至统计日已结束且赛事方逐场明确为 UFC 正式对阵。按最终裁定计入。",
+        "rtu": "同一场 RTU 活动中的正式 UFC 对阵可纳入。选拔赛和未定性对阵另列。",
+        "incomplete_coverage": "总数为空。保留已核样本计数和覆盖范围。",
+        "official_source_ids": [
+          "s_weigh_loss",
+          "s_weigh_win",
+          "s_weigh_final"
+        ]
+      },
+      "missing_value": "未知或待核用 null 并附原因。真实数字零保留。",
+      "date_conventions": "比赛日期用赛地当地日期。无公开来源发布日期的条目保留空值，核验时间单独保存并按来源核验批次记到分钟。"
+    },
+    "verification_notes": [
+      "UFC 与 ESPN 页面直连有失败。本轮补证据使用可查到正文段落的公开网页快照及本地只读资料。历史覆盖不足按字段记录。",
+      "排名版次使用 UFC 官方同次可见榜单及有日期的公开存档交叉校对。各来源的实际刊载或观测时间保留在 sources。"
+    ],
+    "audit_method": "第一轮结构和关联检查，第二轮二次自审原始证据。"
+  },
+  "athletes": [
+    {
+      "athlete_id": "espn:2504169",
+      "source_identity": {
+        "espn": {
+          "value": "2504169",
+          "status": "已核实",
+          "source_ids": [
+            "raw_o_0"
+          ]
+        },
+        "migu": {
+          "value": "150000040081",
+          "status": "已核实",
+          "source_ids": [
+            "raw_o_0"
+          ],
+          "reason": "原 JSON 数据来源说明记录了名称交叉校验。本轮核对文件与同人记录。"
+        },
+        "ufc_athlete_slug": {
+          "value": "charles-oliveira",
+          "status": "已核实",
+          "source_ids": [
+            "o"
+          ]
+        }
+      },
+      "name_zh": "查尔斯·奥利维拉",
+      "name_en": "Charles Oliveira",
+      "source_records": [
+        {
+          "group": "主赛",
+          "json_path": "$.主赛[0].选手[0]",
+          "source_ids": [
+            "raw_o_0"
+          ]
+        },
+        {
+          "group": "UFC排名选手",
+          "json_path": "$.UFC排名选手.量级列表[3].选手[3]",
+          "source_ids": [
+            "raw_o_1"
+          ]
+        }
+      ],
+      "raw_snapshot": {
+        "value": {
+          "espn": {
+            "中文名": "查尔斯·奥利维拉",
+            "英文名": "Charles Oliveira",
+            "出生日期": "1989/10/17",
+            "年龄": "37",
+            "国家/地区": "巴西",
+            "身高(cm)": "178",
+            "臂展(cm)": "188",
+            "体重级别": "轻量级",
+            "绰号": "Do Bronxs",
+            "胜": "37",
+            "负": "11",
+            "平": "0",
+            "无结果": "1",
+            "战绩": "37-11-0"
+          },
+          "migu": {
+            "姓名": "查尔斯-奥利维拉",
+            "出生日期": "1989-10-17",
+            "身高": "178cm",
+            "身高单位": "cm",
+            "国籍": "巴西",
+            "绰号": "奥利维拉",
+            "技术特点": "Heart"
+          },
+          "planned_opponent": "迭戈-洛佩斯"
+        },
+        "status": "已核实",
+        "source_ids": [
+          "raw_o_0"
+        ]
+      },
+      "fields": {
+        "选手姓名": {
+          "value": {
+            "name_zh": {
+              "value": "查尔斯·奥利维拉",
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0"
+              ]
+            },
+            "name_en": {
+              "value": "Charles Oliveira",
+              "status": "已核实",
+              "source_ids": [
+                "o"
+              ]
+            },
+            "aliases": [
+              {
+                "value": "查尔斯-奥利维拉",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_o_0",
+                  "raw_o_1"
+                ]
+              },
+              {
+                "value": "C. Oliveira",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_o_0",
+                  "raw_o_1"
+                ]
+              }
+            ]
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_o_0",
+            "o",
+            "raw_o_1"
+          ]
+        },
+        "选手年龄": {
+          "value": {
+            "birth_date": {
+              "value": "1989-10-17",
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o",
+                "o_dob"
+              ]
+            },
+            "query_age": {
+              "value": 37,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o",
+                "o_dob"
+              ],
+              "effective_on": "2026-12-10"
+            },
+            "event_age": {
+              "value": 37,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o",
+                "o_dob",
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "event": "UFC 335",
+              "timezone": "America/Los_Angeles",
+              "basis": "计划赛日"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_o_0",
+            "o",
+            "o_dob",
+            "card"
+          ],
+          "derivation": "参照年减出生年，参照日的月日在生日之前再减一岁。",
+          "as_of": "2026-12-10"
+        },
+        "选手国籍与出生地": {
+          "value": {
+            "birthplace": {
+              "value": {
+                "original": "Guarujá, São Paulo, Brazil",
+                "country": "巴西",
+                "region": "São Paulo",
+                "city": "Guarujá",
+                "precision": "档案地名级"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o",
+                "o_birth"
+              ],
+              "original_profile_value": "Sao Paulo, Brazil",
+              "resolution": "官网档案给到 São Paulo，UFC 里约专题明确城市 Guarujá。"
+            },
+            "reported_nationality": {
+              "value": "巴西",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_o_0"
+              ],
+              "reason": "咪咕国籍原值与 ESPN 国家或地区一致，法律国籍未独立核实。"
+            },
+            "espn_country_or_region": {
+              "value": "巴西",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_o_0"
+              ],
+              "reason": "ESPN 的国家或地区标签，按原来源含义保存。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "o",
+            "o_birth",
+            "raw_o_0"
+          ],
+          "reason": "分别保留出生地、国籍候选和国家或地区标签。"
+        },
+        "选手身高": {
+          "value": {
+            "source_value": 70,
+            "source_unit": "in",
+            "cm": 177.8,
+            "display_cm": 178,
+            "raw_values": {
+              "ESPN_cm": "178",
+              "咪咕": "178cm"
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "o",
+            "raw_o_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手臂展": {
+          "value": {
+            "source_value": 74,
+            "source_unit": "in",
+            "cm": 187.96,
+            "display_cm": 188,
+            "raw_values": {
+              "ESPN_cm": "188",
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "o",
+            "raw_o_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "常打量级": {
+          "value": {
+            "profile_division": {
+              "value": "轻量级",
+              "status": "已核实",
+              "source_ids": [
+                "o"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "ufc_335_division": {
+              "value": "轻量级 BMF 头衔战",
+              "status": "已核实",
+              "source_ids": [
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "qualification": "计划赛卡"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "o",
+            "card"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手所属拳馆": {
+          "value": {
+            "listed_team": {
+              "value": "Chute Boxe",
+              "status": "已核实",
+              "source_ids": [
+                "o"
+              ],
+              "as_of": "2026-12-10"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "o"
+          ],
+          "reason": "来源是 UFC 档案列示的训练团队。该档案没有提供任职起止日期。",
+          "as_of": "2026-12-10"
+        },
+        "职业MMA战绩": {
+          "value": {
+            "wins": {
+              "value": 37,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o"
+              ]
+            },
+            "losses": {
+              "value": 11,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o"
+              ]
+            },
+            "draws": {
+              "value": 0,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o"
+              ]
+            },
+            "no_contests": {
+              "value": 1,
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o_nc"
+              ],
+              "reason": "原始四列的无结果独立保留，列示的正式赛可回查。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "raw_o_0",
+            "o",
+            "o_nc"
+          ],
+          "reason": "职业 W/L/D 与 UFC 档案抬头一致。NC 依据原 JSON 和已找到的官方赛果，职业生涯全场覆盖未复核。",
+          "as_of": "2026-12-10",
+          "raw_display": "37-11-0",
+          "display": "37 胜 11 负 0 平，1 场无结果",
+          "source_snapshot_on": "2026-12-10"
+        },
+        "UFC组织内战绩": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "o_nc",
+            "o",
+            "o_bonus"
+          ],
+          "reason": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。",
+          "as_of": "2026-12-10",
+          "covered_bout_counts": {
+            "value": {
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "no_contests": 1
+            },
+            "status": "已核实",
+            "source_ids": [
+              "o_nc",
+              "o",
+              "o_bonus"
+            ]
+          },
+          "coverage": {
+            "complete": false,
+            "checked_bout_count": 2,
+            "observed_first_bout_date": "2011-06-26",
+            "observed_last_bout_date": "2025-10-11",
+            "basis": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。"
+          },
+          "verified_bouts": [
+            {
+              "value": {
+                "bout_key": "UFC Live: Kongo vs Barry|2011-06-26|Nik Lentz",
+                "event": "UFC Live: Kongo vs Barry",
+                "date_local": "2011-06-26",
+                "opponent": "Nik Lentz",
+                "result_for_athlete": "NC",
+                "classification": "正式 UFC 对阵",
+                "round": 2,
+                "round_time": "1:48",
+                "final_overturned": true
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_nc",
+                "o"
+              ],
+              "effective_on": "2011-06-26"
+            },
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Oliveira vs Gamrot|2025-10-11|Mateusz Gamrot",
+                "event": "UFC Fight Night: Oliveira vs Gamrot",
+                "date_local": "2025-10-11",
+                "opponent": "Mateusz Gamrot",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵",
+                "round": 2,
+                "round_time": "2:48"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o",
+                "o_bonus"
+              ],
+              "effective_on": "2025-10-11"
+            }
+          ],
+          "derivation": "每名选手以赛事、当地比赛日和对手身份标识去重，按官方最终结果对 W/L/D/NC 分组求和，只计正式已结束对阵。"
+        },
+        "选手当前排名": {
+          "value": {
+            "default_board": "Meta",
+            "default_entries": [
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "轻量级",
+                  "rank": 3,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              }
+            ],
+            "current_observations": [
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "轻量级",
+                  "rank": 3,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              },
+              {
+                "value": {
+                  "board": "媒体",
+                  "division": "轻量级",
+                  "rank": 3,
+                  "edition": "2026-12-08",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_media",
+                  "media_date_cross"
+                ]
+              }
+            ],
+            "historical_snapshots": [
+              {
+                "value": {
+                  "board": null,
+                  "division": "轻量级",
+                  "rank": 3,
+                  "edition": "2026-11-21",
+                  "snapshot_type": "historical"
+                },
+                "status": "部分核实",
+                "source_ids": [
+                  "raw_o_1",
+                  "raw_rank"
+                ],
+                "reason": "榜单类型未随旧快照保存。"
+              }
+            ],
+            "other_board_entries": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "rank_meta",
+                "rank_media"
+              ],
+              "reason": "本轮已经验证列出的量级。其余榜别及 P4P 未取得同一版的充分证据。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "rank_meta",
+            "rank_date_cross",
+            "rank_media",
+            "media_date_cross",
+            "raw_o_1",
+            "raw_rank"
+          ],
+          "reason": "首页可见日期与有日期存档交叉校验。没有适用榜单证据的量级单独留空。",
+          "as_of": "2026-12-10"
+        },
+        "选手个人荣誉": {
+          "value": [
+            {
+              "value": {
+                "name": "UFC 轻量级冠军",
+                "issuer": "UFC",
+                "event": "UFC 262",
+                "category": "冠军头衔"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_highlight"
+              ],
+              "effective_on": "2021-05-15"
+            },
+            {
+              "value": {
+                "name": "Performance of the Night",
+                "issuer": "UFC",
+                "event": "UFC Fight Night: Oliveira vs Gamrot",
+                "category": "赛事奖金"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_bonus"
+              ],
+              "effective_on": "2025-10-11"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "o_highlight",
+            "o_bonus"
+          ],
+          "reason": "仅列出本轮有可定位官方证据的荣誉，尚未穷尽历史。",
+          "as_of": "2026-12-10"
+        },
+        "选手技术特点": {
+          "value": {
+            "official_style_label": {
+              "value": "Jiu-Jitsu",
+              "status": "已核实",
+              "source_ids": [
+                "o"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "raw_migu_label": {
+              "value": "Heart",
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0"
+              ]
+            },
+            "verified_strength": {
+              "value": {
+                "observation": "本轮所查多场 UFC 胜利体现出稳定的降服终结表现。",
+                "sample": [
+                  "UFC 269 对 Dustin Poirier",
+                  "UFC 274 对 Justin Gaethje",
+                  "2025-10-11 对 Mateusz Gamrot"
+                ]
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_highlight",
+                "o",
+                "o_bonus"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "verified_weakness": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "o"
+              ],
+              "reason": "没有充分的跨场统计支持稳定弱项。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "o",
+            "raw_o_0",
+            "o_highlight",
+            "o_bonus"
+          ],
+          "reason": "档案风格与样本归纳单列，相对薄弱环节待核。"
+        },
+        "公开伤病信息": {
+          "value": [
+            {
+              "value": {
+                "event": "UFC 294",
+                "report": "眉部受伤后退赛",
+                "reported_on": "2023-10-11",
+                "recovery": {
+                  "value": null,
+                  "status": "待核",
+                  "source_ids": [
+                    "o_injury"
+                  ],
+                  "reason": "该次公开说明没有给出正式恢复结论。"
+                }
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_injury"
+              ],
+              "effective_on": "2023-10-11"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "o_injury"
+          ],
+          "reason": "只列本轮核实的历史公开披露，康复状态单独核实。",
+          "as_of": "2026-12-10"
+        },
+        "选手绰号与由来": {
+          "value": {
+            "nickname": {
+              "value": "Do Bronxs",
+              "status": "已核实",
+              "source_ids": [
+                "raw_o_0",
+                "o",
+                "preview"
+              ]
+            },
+            "aliases": [
+              {
+                "value": "Do Bronx",
+                "status": "已核实",
+                "source_ids": [
+                  "o_highlight"
+                ]
+              }
+            ],
+            "origin": {
+              "value": "UFC 职业回顾称，巴西训练馆的人用当地俗语称呼这名来自社区的年轻人，因而得名。",
+              "status": "已核实",
+              "source_ids": [
+                "o_highlight"
+              ]
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_o_0",
+            "o",
+            "preview",
+            "o_highlight"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手教练": {
+          "value": [
+            {
+              "value": {
+                "name": "Diego Lima",
+                "role": "赛前报道所确认的历史训练指导关系",
+                "since_year_reported": 2018
+              },
+              "status": "已核实",
+              "source_ids": [
+                "o_coach"
+              ]
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "o_coach"
+          ],
+          "reason": "仅证实历史关系。现任主教练和 UFC 335 角落名单待核。",
+          "as_of": "2026-12-10"
+        }
+      }
+    },
+    {
+      "athlete_id": "espn:4705658",
+      "source_identity": {
+        "espn": {
+          "value": "4705658",
+          "status": "已核实",
+          "source_ids": [
+            "raw_a_0"
+          ]
+        },
+        "migu": {
+          "value": "150000192107",
+          "status": "已核实",
+          "source_ids": [
+            "raw_a_0"
+          ],
+          "reason": "原 JSON 数据来源说明记录了名称交叉校验。本轮核对文件与同人记录。"
+        },
+        "ufc_athlete_slug": {
+          "value": "alex-pereira",
+          "status": "已核实",
+          "source_ids": [
+            "a"
+          ]
+        }
+      },
+      "name_zh": "亚历克斯·佩雷拉",
+      "name_en": "Alex Pereira",
+      "source_records": [
+        {
+          "group": "主赛",
+          "json_path": "$.主赛[1].选手[0]",
+          "source_ids": [
+            "raw_a_0"
+          ]
+        },
+        {
+          "group": "UFC排名选手",
+          "json_path": "$.UFC排名选手.量级列表[6].选手[1]",
+          "source_ids": [
+            "raw_a_1"
+          ]
+        },
+        {
+          "group": "UFC排名选手",
+          "json_path": "$.UFC排名选手.量级列表[7].选手[3]",
+          "source_ids": [
+            "raw_a_2"
+          ]
+        }
+      ],
+      "raw_snapshot": {
+        "value": {
+          "espn": {
+            "中文名": "亚历克斯·佩雷拉",
+            "英文名": "Alex Pereira",
+            "出生日期": "1987/7/7",
+            "年龄": "39",
+            "国家/地区": "巴西",
+            "身高(cm)": "193",
+            "臂展(cm)": "201",
+            "体重级别": "重量级",
+            "绰号": "Poatan",
+            "胜": "13",
+            "负": "4",
+            "平": "0",
+            "无结果": "0",
+            "战绩": "13-4-0"
+          },
+          "migu": {
+            "姓名": "亚历克斯-佩雷拉",
+            "出生日期": "1987-07-07",
+            "身高": "194cm",
+            "身高单位": "cm",
+            "国籍": "巴西",
+            "绰号": "佩雷拉",
+            "技术特点": null
+          },
+          "planned_opponent": "谢尔盖-帕夫洛维奇"
+        },
+        "status": "已核实",
+        "source_ids": [
+          "raw_a_0"
+        ]
+      },
+      "fields": {
+        "选手姓名": {
+          "value": {
+            "name_zh": {
+              "value": "亚历克斯·佩雷拉",
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0"
+              ]
+            },
+            "name_en": {
+              "value": "Alex Pereira",
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ]
+            },
+            "aliases": [
+              {
+                "value": "亚历克斯-佩雷拉",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_a_0",
+                  "raw_a_1",
+                  "raw_a_2"
+                ]
+              },
+              {
+                "value": "A. Pereira",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_a_0",
+                  "raw_a_1",
+                  "raw_a_2"
+                ]
+              }
+            ]
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_a_0",
+            "a",
+            "raw_a_1",
+            "raw_a_2"
+          ]
+        },
+        "选手年龄": {
+          "value": {
+            "birth_date": {
+              "value": "1987-07-07",
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a"
+              ]
+            },
+            "query_age": {
+              "value": 39,
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a"
+              ],
+              "effective_on": "2026-12-10"
+            },
+            "event_age": {
+              "value": 39,
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a",
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "event": "UFC 335",
+              "timezone": "America/Los_Angeles",
+              "basis": "计划赛日"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_a_0",
+            "a",
+            "card"
+          ],
+          "derivation": "参照年减出生年，参照日的月日在生日之前再减一岁。",
+          "as_of": "2026-12-10"
+        },
+        "选手国籍与出生地": {
+          "value": {
+            "birthplace": {
+              "value": {
+                "original": "São Bernardo do Campo, SP, Brazil",
+                "country": "巴西",
+                "region": "São Paulo",
+                "city": "São Bernardo do Campo",
+                "precision": "档案地名级"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ]
+            },
+            "reported_nationality": {
+              "value": "巴西",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_a_0"
+              ],
+              "reason": "咪咕国籍原值与 ESPN 国家或地区一致，法律国籍未独立核实。"
+            },
+            "espn_country_or_region": {
+              "value": "巴西",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_a_0"
+              ],
+              "reason": "ESPN 的国家或地区标签，按原来源含义保存。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "a",
+            "raw_a_0"
+          ],
+          "reason": "分别保留出生地、国籍候选和国家或地区标签。"
+        },
+        "选手身高": {
+          "value": {
+            "source_value": 76,
+            "source_unit": "in",
+            "cm": 193.04,
+            "display_cm": 193,
+            "raw_values": {
+              "ESPN_cm": "193",
+              "咪咕": "194cm"
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a",
+            "raw_a_0"
+          ],
+          "as_of": "2026-12-10",
+          "candidates": [
+            {
+              "value": {
+                "value": 76,
+                "unit": "in",
+                "converted_cm": 193.04
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ]
+            },
+            {
+              "value": {
+                "value": 193,
+                "unit": "cm"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0"
+              ]
+            },
+            {
+              "value": {
+                "value": 194,
+                "unit": "cm"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0"
+              ]
+            }
+          ],
+          "resolution": "UFC 原档 76 英寸与 ESPN 193 cm 在显示精度下一致。咪咕 194 cm 保留为不同来源值。"
+        },
+        "选手臂展": {
+          "value": {
+            "source_value": 79,
+            "source_unit": "in",
+            "cm": 200.66,
+            "display_cm": 201,
+            "raw_values": {
+              "ESPN_cm": "201",
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a",
+            "raw_a_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "常打量级": {
+          "value": {
+            "profile_division": {
+              "value": "重量级",
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "ufc_335_division": {
+              "value": "重量级",
+              "status": "已核实",
+              "source_ids": [
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "qualification": "计划赛卡"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a",
+            "card"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手所属拳馆": {
+          "value": {
+            "listed_team": {
+              "value": "Teixeira MMA & Fitness — Bethel, CT",
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "as_of": "2026-12-10"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a"
+          ],
+          "reason": "来源是 UFC 档案列示的训练团队。该档案没有提供任职起止日期。",
+          "as_of": "2026-12-10"
+        },
+        "职业MMA战绩": {
+          "value": {
+            "wins": {
+              "value": 13,
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a"
+              ]
+            },
+            "losses": {
+              "value": 4,
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a"
+              ]
+            },
+            "draws": {
+              "value": 0,
+              "status": "已核实",
+              "source_ids": [
+                "raw_a_0",
+                "a"
+              ]
+            },
+            "no_contests": {
+              "value": 0,
+              "status": "部分核实",
+              "source_ids": [
+                "raw_a_0"
+              ],
+              "reason": "原始四列明确记录 0。未穷尽职业逐场记录，保留为来源值。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "raw_a_0",
+            "a"
+          ],
+          "reason": "职业 W/L/D 与 UFC 档案抬头一致。NC 依据原 JSON 和已找到的官方赛果，职业生涯全场覆盖未复核。",
+          "as_of": "2026-12-10",
+          "raw_display": "13-4-0",
+          "display": "13 胜 4 负 0 平，0 场无结果",
+          "source_snapshot_on": "2026-12-10"
+        },
+        "UFC组织内战绩": {
+          "value": {
+            "wins": 10,
+            "losses": 3,
+            "draws": 0,
+            "no_contests": 0
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a",
+            "a_highlight",
+            "a_title",
+            "a_gane"
+          ],
+          "as_of": "2026-12-10",
+          "covered_bout_counts": {
+            "value": {
+              "wins": 10,
+              "losses": 3,
+              "draws": 0,
+              "no_contests": 0
+            },
+            "status": "已核实",
+            "source_ids": [
+              "a",
+              "a_highlight",
+              "a_title",
+              "a_gane"
+            ]
+          },
+          "coverage": {
+            "complete": true,
+            "checked_bout_count": 13,
+            "observed_first_bout_date": "2021-11-06",
+            "observed_last_bout_date": "2026-06-14",
+            "basis": "UFC 档案逐场叙述覆盖官方首秀至最近正式赛。按名录逐场校验，UFC 335 尚未举行。"
+          },
+          "verified_bouts": [
+            {
+              "value": {
+                "bout_key": "UFC 268|2021-11-06|Andreas Michailidis",
+                "event": "UFC 268",
+                "date_local": "2021-11-06",
+                "opponent": "Andreas Michailidis",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2021-11-06"
+            },
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Santos vs Ankalaev|2022-03-12|Bruno Silva",
+                "event": "UFC Fight Night: Santos vs Ankalaev",
+                "date_local": "2022-03-12",
+                "opponent": "Bruno Silva",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2022-03-12"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 276|2022-07-02|Sean Strickland",
+                "event": "UFC 276",
+                "date_local": "2022-07-02",
+                "opponent": "Sean Strickland",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2022-07-02"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 281|2022-11-12|Israel Adesanya",
+                "event": "UFC 281",
+                "date_local": "2022-11-12",
+                "opponent": "Israel Adesanya",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2022-11-12"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 287|2023-04-08|Israel Adesanya",
+                "event": "UFC 287",
+                "date_local": "2023-04-08",
+                "opponent": "Israel Adesanya",
+                "result_for_athlete": "L",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2023-04-08"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 291|2023-07-29|Jan Błachowicz",
+                "event": "UFC 291",
+                "date_local": "2023-07-29",
+                "opponent": "Jan Błachowicz",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2023-07-29"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 295|2023-11-11|Jiří Procházka",
+                "event": "UFC 295",
+                "date_local": "2023-11-11",
+                "opponent": "Jiří Procházka",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_highlight"
+              ],
+              "effective_on": "2023-11-11"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 300|2024-04-13|Jamahal Hill",
+                "event": "UFC 300",
+                "date_local": "2024-04-13",
+                "opponent": "Jamahal Hill",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "effective_on": "2024-04-13"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 303|2024-06-29|Jiří Procházka",
+                "event": "UFC 303",
+                "date_local": "2024-06-29",
+                "opponent": "Jiří Procházka",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "effective_on": "2024-06-29"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 307|2024-10-05|Khalil Rountree Jr.",
+                "event": "UFC 307",
+                "date_local": "2024-10-05",
+                "opponent": "Khalil Rountree Jr.",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "effective_on": "2024-10-05"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 313|2025-03-08|Magomed Ankalaev",
+                "event": "UFC 313",
+                "date_local": "2025-03-08",
+                "opponent": "Magomed Ankalaev",
+                "result_for_athlete": "L",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "effective_on": "2025-03-08"
+            },
+            {
+              "value": {
+                "bout_key": "UFC 320|2025-10-04|Magomed Ankalaev",
+                "event": "UFC 320",
+                "date_local": "2025-10-04",
+                "opponent": "Magomed Ankalaev",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_title"
+              ],
+              "effective_on": "2025-10-04"
+            },
+            {
+              "value": {
+                "bout_key": "UFC Freedom 250|2026-06-14|Ciryl Gane",
+                "event": "UFC Freedom 250",
+                "date_local": "2026-06-14",
+                "opponent": "Ciryl Gane",
+                "result_for_athlete": "L",
+                "classification": "正式 UFC 对阵"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_gane"
+              ],
+              "effective_on": "2026-06-14"
+            }
+          ],
+          "derivation": "每名选手以赛事、当地比赛日和对手身份标识去重，按官方最终结果对 W/L/D/NC 分组求和，只计正式已结束对阵。",
+          "conflicts": [
+            {
+              "candidates": [
+                {
+                  "value": "赛事卡片区显示 Win",
+                  "status": "已核实",
+                  "source_ids": [
+                    "a"
+                  ]
+                },
+                {
+                  "value": "官方赛果及个人档案文字均为 Pereira 负",
+                  "status": "已核实",
+                  "source_ids": [
+                    "a_gane",
+                    "a"
+                  ]
+                }
+              ],
+              "resolution": "最终赛果记负。"
+            }
+          ]
+        },
+        "选手当前排名": {
+          "value": {
+            "default_board": "Meta",
+            "default_entries": [
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "轻重量级",
+                  "rank": 1,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              },
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "重量级",
+                  "rank": 3,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              }
+            ],
+            "current_observations": [
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "轻重量级",
+                  "rank": 1,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              },
+              {
+                "value": {
+                  "board": "Meta",
+                  "division": "重量级",
+                  "rank": 3,
+                  "edition": "2026-12-05",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_meta",
+                  "rank_date_cross"
+                ]
+              },
+              {
+                "value": {
+                  "board": "媒体",
+                  "division": "轻重量级",
+                  "rank": 4,
+                  "edition": "2026-12-08",
+                  "snapshot_type": "observed_latest"
+                },
+                "status": "已核实",
+                "source_ids": [
+                  "rank_media",
+                  "media_date_cross"
+                ]
+              }
+            ],
+            "historical_snapshots": [
+              {
+                "value": {
+                  "board": null,
+                  "division": "轻重量级",
+                  "rank": 1,
+                  "edition": "2026-11-21",
+                  "snapshot_type": "historical"
+                },
+                "status": "部分核实",
+                "source_ids": [
+                  "raw_a_1",
+                  "raw_rank"
+                ],
+                "reason": "榜单类型未随旧快照保存。"
+              },
+              {
+                "value": {
+                  "board": null,
+                  "division": "重量级",
+                  "rank": 3,
+                  "edition": "2026-11-21",
+                  "snapshot_type": "historical"
+                },
+                "status": "部分核实",
+                "source_ids": [
+                  "raw_a_2",
+                  "raw_rank"
+                ],
+                "reason": "榜单类型未随旧快照保存。"
+              }
+            ],
+            "other_board_entries": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "rank_meta",
+                "rank_media"
+              ],
+              "reason": "本轮已经验证列出的量级。其余榜别及 P4P 未取得同一版的充分证据。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "rank_meta",
+            "rank_date_cross",
+            "rank_media",
+            "media_date_cross",
+            "raw_a_1",
+            "raw_rank",
+            "raw_a_2"
+          ],
+          "reason": "首页可见日期与有日期存档交叉校验。没有适用榜单证据的量级单独留空。",
+          "as_of": "2026-12-10"
+        },
+        "选手个人荣誉": {
+          "value": [
+            {
+              "value": {
+                "name": "UFC 中量级冠军",
+                "issuer": "UFC",
+                "event": "UFC 281",
+                "category": "冠军头衔"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a_highlight",
+                "a"
+              ],
+              "effective_on": "2022-11-12"
+            },
+            {
+              "value": {
+                "name": "UFC 轻重量级冠军",
+                "issuer": "UFC",
+                "event": "UFC 320",
+                "category": "冠军头衔（再次获得）"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a_title"
+              ],
+              "effective_on": "2025-10-04"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "a_highlight",
+            "a",
+            "a_title"
+          ],
+          "reason": "仅列出本轮有可定位官方证据的荣誉，尚未穷尽历史。",
+          "as_of": "2026-12-10"
+        },
+        "选手技术特点": {
+          "value": {
+            "official_style_label": {
+              "value": "Kickboxer",
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "raw_migu_label": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "raw_a_0"
+              ],
+              "reason": "原 JSON 无技术标签。"
+            },
+            "verified_strength": {
+              "value": {
+                "observation": "UFC 已核胜场中多次以 KO/TKO 结束比赛，档案将其列为踢拳手。",
+                "sample": [
+                  "UFC 281 对 Israel Adesanya",
+                  "UFC 303 对 Jiří Procházka",
+                  "UFC 320 对 Magomed Ankalaev"
+                ]
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "a_title",
+                "a_highlight"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "verified_weakness": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "a"
+              ],
+              "reason": "没有充分的跨场统计支持稳定弱项。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "a",
+            "raw_a_0",
+            "a_title",
+            "a_highlight"
+          ],
+          "reason": "档案风格与样本归纳单列，相对薄弱环节待核。"
+        },
+        "公开伤病信息": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "a"
+          ],
+          "reason": "本轮未完成历史伤病及最新恢复信息检索；留空。"
+        },
+        "选手绰号与由来": {
+          "value": {
+            "nickname": {
+              "value": "Poatan",
+              "status": "已核实",
+              "source_ids": [
+                "a",
+                "raw_a_0"
+              ]
+            },
+            "origin": {
+              "value": "据佩雷拉本人在 UFC 档案中介绍，这个称呼源于原住民语言。",
+              "status": "已核实",
+              "source_ids": [
+                "a"
+              ]
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "a",
+            "raw_a_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手教练": {
+          "value": [
+            {
+              "value": {
+                "name": "Glover Teixeira",
+                "role": "UFC 281 角落指导",
+                "event": "UFC 281"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a_coach"
+              ],
+              "effective_on": "2022-11-12"
+            },
+            {
+              "value": {
+                "name": "Plinio Cruz",
+                "role": "2023 年 UFC 采访所确认的教练之一"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "a_coach"
+              ],
+              "effective_on": "2023-04-05"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "a_coach"
+          ],
+          "reason": "仅证实历史关系。现任主教练和 UFC 335 角落名单待核。",
+          "as_of": "2026-12-10"
+        }
+      }
+    },
+    {
+      "athlete_id": "espn:2502364",
+      "source_identity": {
+        "espn": {
+          "value": "2502364",
+          "status": "已核实",
+          "source_ids": [
+            "raw_k_0"
+          ]
+        },
+        "migu": {
+          "value": "150000040453",
+          "status": "已核实",
+          "source_ids": [
+            "raw_k_0"
+          ],
+          "reason": "原 JSON 数据来源说明记录了名称交叉校验。本轮核对文件与同人记录。"
+        },
+        "ufc_athlete_slug": {
+          "value": "king-green",
+          "status": "已核实",
+          "source_ids": [
+            "k"
+          ]
+        }
+      },
+      "name_zh": "金·格林",
+      "name_en": "King Green",
+      "source_records": [
+        {
+          "group": "主赛",
+          "json_path": "$.主赛[3].选手[0]",
+          "source_ids": [
+            "raw_k_0"
+          ]
+        }
+      ],
+      "raw_snapshot": {
+        "value": {
+          "espn": {
+            "中文名": "金·格林",
+            "英文名": "King Green",
+            "出生日期": "1986/9/9",
+            "年龄": "40",
+            "国家/地区": "美国",
+            "身高(cm)": "178",
+            "臂展(cm)": "180",
+            "体重级别": "轻量级",
+            "绰号": null,
+            "胜": "36",
+            "负": "18",
+            "平": "1",
+            "无结果": "1",
+            "战绩": "36-18-1"
+          },
+          "migu": {
+            "姓名": "金-格林",
+            "出生日期": "1986-09-09",
+            "身高": "178cm",
+            "身高单位": "cm",
+            "国籍": "美国",
+            "绰号": "格林",
+            "技术特点": "Slams, well-rounded finisher"
+          },
+          "planned_opponent": "杰瑞德-戈登"
+        },
+        "status": "已核实",
+        "source_ids": [
+          "raw_k_0"
+        ]
+      },
+      "fields": {
+        "选手姓名": {
+          "value": {
+            "name_zh": {
+              "value": "金·格林",
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0"
+              ]
+            },
+            "name_en": {
+              "value": "King Green",
+              "status": "已核实",
+              "source_ids": [
+                "k"
+              ]
+            },
+            "aliases": [
+              {
+                "value": "金-格林",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_k_0"
+                ]
+              },
+              {
+                "value": "K. Green",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_k_0"
+                ]
+              },
+              {
+                "value": "Bobby Green",
+                "status": "已核实",
+                "source_ids": [
+                  "kg_official",
+                  "kg_event",
+                  "preview"
+                ]
+              }
+            ]
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_k_0",
+            "k",
+            "kg_official",
+            "kg_event",
+            "preview"
+          ]
+        },
+        "选手年龄": {
+          "value": {
+            "birth_date": {
+              "value": "1986-09-09",
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k"
+              ]
+            },
+            "query_age": {
+              "value": 40,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k"
+              ],
+              "effective_on": "2026-12-10"
+            },
+            "event_age": {
+              "value": 40,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k",
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "event": "UFC 335",
+              "timezone": "America/Los_Angeles",
+              "basis": "计划赛日"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_k_0",
+            "k",
+            "card"
+          ],
+          "derivation": "参照年减出生年，参照日的月日在生日之前再减一岁。",
+          "as_of": "2026-12-10"
+        },
+        "选手国籍与出生地": {
+          "value": {
+            "birthplace": {
+              "value": {
+                "original": "San Bernardino, CA, United States",
+                "country": "美国",
+                "region": "California",
+                "city": "San Bernardino",
+                "precision": "档案地名级"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "k"
+              ]
+            },
+            "reported_nationality": {
+              "value": "美国",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_k_0"
+              ],
+              "reason": "咪咕国籍原值与 ESPN 国家或地区一致，法律国籍未独立核实。"
+            },
+            "espn_country_or_region": {
+              "value": "美国",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_k_0"
+              ],
+              "reason": "ESPN 的国家或地区标签，按原来源含义保存。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "k",
+            "raw_k_0"
+          ],
+          "reason": "分别保留出生地、国籍候选和国家或地区标签。"
+        },
+        "选手身高": {
+          "value": {
+            "source_value": 70,
+            "source_unit": "in",
+            "cm": 177.8,
+            "display_cm": 178,
+            "raw_values": {
+              "ESPN_cm": "178",
+              "咪咕": "178cm"
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "k",
+            "raw_k_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手臂展": {
+          "value": {
+            "source_value": 71,
+            "source_unit": "in",
+            "cm": 180.34,
+            "display_cm": 180,
+            "raw_values": {
+              "ESPN_cm": "180",
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "k",
+            "raw_k_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "常打量级": {
+          "value": {
+            "profile_division": {
+              "value": "轻量级",
+              "status": "已核实",
+              "source_ids": [
+                "k"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "ufc_335_division": {
+              "value": "协议体重",
+              "status": "已核实",
+              "source_ids": [
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "qualification": "计划赛卡"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "k",
+            "card"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手所属拳馆": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "k",
+            "k_gym_alt"
+          ],
+          "reason": "UFC 档案两个版本对拳馆的记载冲突，且缺生效时间。",
+          "candidates": [
+            {
+              "value": "Icon MMA",
+              "status": "已核实",
+              "source_ids": [
+                "k"
+              ]
+            },
+            {
+              "value": "Pinnacle MMA",
+              "status": "已核实",
+              "source_ids": [
+                "k_gym_alt"
+              ]
+            }
+          ],
+          "resolution": "保留两条候选。选手或团队公开确认后再给当前拳馆。"
+        },
+        "职业MMA战绩": {
+          "value": {
+            "wins": {
+              "value": 36,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k"
+              ]
+            },
+            "losses": {
+              "value": 18,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k"
+              ]
+            },
+            "draws": {
+              "value": 1,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "k"
+              ]
+            },
+            "no_contests": {
+              "value": 1,
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0",
+                "kg_official"
+              ],
+              "reason": "原始四列的无结果独立保留，列示的正式赛可回查。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "raw_k_0",
+            "k",
+            "kg_official"
+          ],
+          "reason": "职业 W/L/D 与 UFC 档案抬头一致。NC 依据原 JSON 和已找到的官方赛果，职业生涯全场覆盖未复核。",
+          "as_of": "2026-12-10",
+          "raw_display": "36-18-1",
+          "display": "36 胜 18 负 1 平，1 场无结果",
+          "source_snapshot_on": "2026-12-10"
+        },
+        "UFC组织内战绩": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "kg_official",
+            "kg_event"
+          ],
+          "reason": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。",
+          "as_of": "2026-12-10",
+          "covered_bout_counts": {
+            "value": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "no_contests": 1
+            },
+            "status": "已核实",
+            "source_ids": [
+              "kg_official",
+              "kg_event"
+            ]
+          },
+          "coverage": {
+            "complete": false,
+            "checked_bout_count": 1,
+            "observed_first_bout_date": "2023-04-22",
+            "observed_last_bout_date": "2023-04-22",
+            "basis": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。"
+          },
+          "verified_bouts": [
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Pavlovich vs Blaydes|2023-04-22|Jared Gordon",
+                "event": "UFC Fight Night: Pavlovich vs Blaydes",
+                "date_local": "2023-04-22",
+                "opponent": "Jared Gordon",
+                "result_for_athlete": "NC",
+                "classification": "正式 UFC 对阵",
+                "shared_bout_id": "ufc-fight-night-2023-04-22|espn:2502364|espn:3894823",
+                "round": 1,
+                "round_time": "4:35"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "kg_official",
+                "kg_event"
+              ],
+              "effective_on": "2023-04-22"
+            }
+          ],
+          "derivation": "每名选手以赛事、当地比赛日和对手身份标识去重，按官方最终结果对 W/L/D/NC 分组求和，只计正式已结束对阵。"
+        },
+        "选手当前排名": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "rank_meta",
+            "rank_media"
+          ],
+          "reason": "本轮网页证据未验证该选手所在榜单的完整范围，不能认定有名次或未上榜。"
+        },
+        "选手个人荣誉": {
+          "value": [
+            {
+              "value": {
+                "name": "Performance of the Night",
+                "issuer": "UFC",
+                "event": "UFC 329",
+                "category": "赛事奖金"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "k_award"
+              ],
+              "effective_on": "2026-07-11"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "k_award"
+          ],
+          "reason": "仅列出本轮有可定位官方证据的荣誉，尚未穷尽历史。",
+          "as_of": "2026-12-10"
+        },
+        "选手技术特点": {
+          "value": {
+            "official_style_label": {
+              "value": "MMA",
+              "status": "已核实",
+              "source_ids": [
+                "k"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "raw_migu_label": {
+              "value": "Slams, well-rounded finisher",
+              "status": "已核实",
+              "source_ids": [
+                "raw_k_0"
+              ]
+            },
+            "verified_strength": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "k"
+              ],
+              "reason": "本轮只确认档案风格，未汇集充分的多场证据。"
+            },
+            "verified_weakness": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "k"
+              ],
+              "reason": "没有充分的跨场统计支持稳定弱项。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "k",
+            "raw_k_0"
+          ],
+          "reason": "档案风格与样本归纳单列，相对薄弱环节待核。"
+        },
+        "公开伤病信息": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "k"
+          ],
+          "reason": "本轮未完成历史伤病及最新恢复信息检索；留空。"
+        },
+        "选手绰号与由来": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "raw_k_0",
+            "k",
+            "preview"
+          ],
+          "reason": "King 已用于现役姓名。需要能说明历史绰号及命名背景的直接证据。"
+        },
+        "选手教练": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "k"
+          ],
+          "reason": "已核资料未明示主教练或指定场次角落成员，保留待核。"
+        }
+      }
+    },
+    {
+      "athlete_id": "espn:3894823",
+      "source_identity": {
+        "espn": {
+          "value": "3894823",
+          "status": "已核实",
+          "source_ids": [
+            "raw_j_0"
+          ]
+        },
+        "migu": {
+          "value": "150000044468",
+          "status": "已核实",
+          "source_ids": [
+            "raw_j_0"
+          ],
+          "reason": "原 JSON 数据来源说明记录了名称交叉校验。本轮核对文件与同人记录。"
+        },
+        "ufc_athlete_slug": {
+          "value": "jared-gordon",
+          "status": "已核实",
+          "source_ids": [
+            "j"
+          ]
+        }
+      },
+      "name_zh": "杰瑞德·戈登",
+      "name_en": "Jared Gordon",
+      "source_records": [
+        {
+          "group": "主赛",
+          "json_path": "$.主赛[3].选手[1]",
+          "source_ids": [
+            "raw_j_0"
+          ]
+        }
+      ],
+      "raw_snapshot": {
+        "value": {
+          "espn": {
+            "中文名": "贾里德·戈登",
+            "英文名": "Jared Gordon",
+            "出生日期": "1988/9/6",
+            "年龄": "38",
+            "国家/地区": "美国",
+            "身高(cm)": "175",
+            "臂展(cm)": "173",
+            "体重级别": "轻量级",
+            "绰号": "Flash",
+            "胜": "21",
+            "负": "10",
+            "平": "0",
+            "无结果": "1",
+            "战绩": "21-10-0"
+          },
+          "migu": {
+            "姓名": "贾里德-戈登",
+            "出生日期": "1988-09-06",
+            "身高": "175cm",
+            "身高单位": "cm",
+            "国籍": "美国",
+            "绰号": "戈登",
+            "技术特点": "Boxing and carido"
+          },
+          "planned_opponent": "金-格林"
+        },
+        "status": "已核实",
+        "source_ids": [
+          "raw_j_0"
+        ]
+      },
+      "fields": {
+        "选手姓名": {
+          "value": {
+            "name_zh": {
+              "value": "杰瑞德·戈登",
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0"
+              ]
+            },
+            "name_en": {
+              "value": "Jared Gordon",
+              "status": "已核实",
+              "source_ids": [
+                "j"
+              ]
+            },
+            "aliases": [
+              {
+                "value": "杰瑞德-戈登",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_j_0"
+                ]
+              },
+              {
+                "value": "贾里德·戈登",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_j_0"
+                ]
+              },
+              {
+                "value": "J. Gordon",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_j_0"
+                ]
+              },
+              {
+                "value": "贾里德-戈登",
+                "status": "已核实",
+                "source_ids": [
+                  "raw_j_0"
+                ]
+              }
+            ]
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_j_0",
+            "j"
+          ]
+        },
+        "选手年龄": {
+          "value": {
+            "birth_date": {
+              "value": "1988-09-06",
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j"
+              ]
+            },
+            "query_age": {
+              "value": 38,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j"
+              ],
+              "effective_on": "2026-12-10"
+            },
+            "event_age": {
+              "value": 38,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j",
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "event": "UFC 335",
+              "timezone": "America/Los_Angeles",
+              "basis": "计划赛日"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_j_0",
+            "j",
+            "card"
+          ],
+          "derivation": "参照年减出生年，参照日的月日在生日之前再减一岁。",
+          "as_of": "2026-12-10"
+        },
+        "选手国籍与出生地": {
+          "value": {
+            "birthplace": {
+              "value": {
+                "original": "New York, NY, United States",
+                "country": "美国",
+                "region": "New York",
+                "city": "New York",
+                "precision": "档案地名级"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "j"
+              ]
+            },
+            "reported_nationality": {
+              "value": "美国",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_j_0"
+              ],
+              "reason": "咪咕国籍原值与 ESPN 国家或地区一致，法律国籍未独立核实。"
+            },
+            "espn_country_or_region": {
+              "value": "美国",
+              "status": "部分核实",
+              "source_ids": [
+                "raw_j_0"
+              ],
+              "reason": "ESPN 的国家或地区标签，按原来源含义保存。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "j",
+            "raw_j_0"
+          ],
+          "reason": "分别保留出生地、国籍候选和国家或地区标签。"
+        },
+        "选手身高": {
+          "value": {
+            "source_value": 69,
+            "source_unit": "in",
+            "cm": 175.26,
+            "display_cm": 175,
+            "raw_values": {
+              "ESPN_cm": "175",
+              "咪咕": "175cm"
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "j",
+            "raw_j_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手臂展": {
+          "value": {
+            "source_value": 68,
+            "source_unit": "in",
+            "cm": 172.72,
+            "display_cm": 173,
+            "raw_values": {
+              "ESPN_cm": "173",
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "j",
+            "raw_j_0"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "常打量级": {
+          "value": {
+            "profile_division": {
+              "value": "轻量级",
+              "status": "已核实",
+              "source_ids": [
+                "j"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "ufc_335_division": {
+              "value": "协议体重",
+              "status": "已核实",
+              "source_ids": [
+                "card"
+              ],
+              "effective_on": "2026-12-12",
+              "qualification": "计划赛卡"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "j",
+            "card"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手所属拳馆": {
+          "value": {
+            "listed_team": {
+              "value": "Kill Cliff FC",
+              "status": "已核实",
+              "source_ids": [
+                "j"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "historical_team": {
+              "value": "Roufus Sport",
+              "status": "已核实",
+              "source_ids": [
+                "j_gym_old"
+              ],
+              "effective_on": "2018-12-13"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "j",
+            "j_gym_old"
+          ],
+          "reason": "来源是 UFC 档案列示的训练团队。该档案没有提供任职起止日期。",
+          "as_of": "2026-12-10"
+        },
+        "职业MMA战绩": {
+          "value": {
+            "wins": {
+              "value": 21,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j_record"
+              ]
+            },
+            "losses": {
+              "value": 10,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j_record"
+              ]
+            },
+            "draws": {
+              "value": 0,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "j_record"
+              ]
+            },
+            "no_contests": {
+              "value": 1,
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0",
+                "kg_official"
+              ],
+              "reason": "原始四列的无结果独立保留，列示的正式赛可回查。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "raw_j_0",
+            "j_record",
+            "kg_official"
+          ],
+          "reason": "职业 W/L/D 与 UFC 档案抬头一致。NC 依据原 JSON 和已找到的官方赛果，职业生涯全场覆盖未复核。",
+          "as_of": "2026-12-10",
+          "raw_display": "21-10-0",
+          "display": "21 胜 10 负 0 平，1 场无结果",
+          "source_snapshot_on": "2026-12-10"
+        },
+        "UFC组织内战绩": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "kg_official",
+            "kg_event",
+            "j_win",
+            "j"
+          ],
+          "reason": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。",
+          "as_of": "2026-12-10",
+          "covered_bout_counts": {
+            "value": {
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "no_contests": 1
+            },
+            "status": "已核实",
+            "source_ids": [
+              "kg_official",
+              "kg_event",
+              "j_win",
+              "j"
+            ]
+          },
+          "coverage": {
+            "complete": false,
+            "checked_bout_count": 2,
+            "observed_first_bout_date": "2023-04-22",
+            "observed_last_bout_date": "2025-05-17",
+            "basis": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。"
+          },
+          "verified_bouts": [
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Pavlovich vs Blaydes|2023-04-22|King Green",
+                "event": "UFC Fight Night: Pavlovich vs Blaydes",
+                "date_local": "2023-04-22",
+                "opponent": "King Green",
+                "result_for_athlete": "NC",
+                "classification": "正式 UFC 对阵",
+                "shared_bout_id": "ufc-fight-night-2023-04-22|espn:2502364|espn:3894823",
+                "round": 1,
+                "round_time": "4:35"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "kg_official",
+                "kg_event"
+              ],
+              "effective_on": "2023-04-22"
+            },
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Burns vs Morales|2025-05-17|Thiago Moisés",
+                "event": "UFC Fight Night: Burns vs Morales",
+                "date_local": "2025-05-17",
+                "opponent": "Thiago Moisés",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵",
+                "round": 1,
+                "round_time": "3:37"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "j_win",
+                "j"
+              ],
+              "effective_on": "2025-05-17"
+            }
+          ],
+          "derivation": "每名选手以赛事、当地比赛日和对手身份标识去重，按官方最终结果对 W/L/D/NC 分组求和，只计正式已结束对阵。"
+        },
+        "选手当前排名": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "rank_meta",
+            "rank_media"
+          ],
+          "reason": "本轮网页证据未验证该选手所在榜单的完整范围，不能认定有名次或未上榜。"
+        },
+        "选手个人荣誉": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "j"
+          ],
+          "reason": "检索了 UFC 档案及戈登对莫伊塞斯的赛事结果，未核到可采用的奖项公告。继续查历年奖金档案。"
+        },
+        "选手技术特点": {
+          "value": {
+            "official_style_label": {
+              "value": "Freestyle",
+              "status": "已核实",
+              "source_ids": [
+                "j"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "raw_migu_label": {
+              "value": "Boxing and carido",
+              "status": "已核实",
+              "source_ids": [
+                "raw_j_0"
+              ]
+            },
+            "verified_strength": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "j"
+              ],
+              "reason": "本轮只确认档案风格，未汇集充分的多场证据。"
+            },
+            "verified_weakness": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "j"
+              ],
+              "reason": "没有充分的跨场统计支持稳定弱项。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "j",
+            "raw_j_0"
+          ],
+          "reason": "档案风格与样本归纳单列，相对薄弱环节待核。"
+        },
+        "公开伤病信息": {
+          "value": [
+            {
+              "value": {
+                "event": "UFC 211",
+                "report": "赛事方确认因健康问题退赛",
+                "recovery": {
+                  "value": null,
+                  "status": "待核",
+                  "source_ids": [
+                    "j_withdraw"
+                  ],
+                  "reason": "本样例未查到官方恢复状态。"
+                }
+              },
+              "status": "已核实",
+              "source_ids": [
+                "j_withdraw"
+              ],
+              "effective_on": "2017-05-13"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "j_withdraw"
+          ],
+          "reason": "只列本轮核实的历史公开披露，康复状态单独核实。",
+          "as_of": "2026-12-10"
+        },
+        "选手绰号与由来": {
+          "value": {
+            "nickname": {
+              "value": "Flash",
+              "status": "已核实",
+              "source_ids": [
+                "j",
+                "raw_j_0"
+              ]
+            },
+            "origin": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "j",
+                "j_gym_old"
+              ],
+              "reason": "现有访谈和档案能证实绰号用法，未明确说明最初由来。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "j",
+            "raw_j_0",
+            "j_gym_old"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手教练": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "j"
+          ],
+          "reason": "已核资料未明示主教练或指定场次角落成员，保留待核。"
+        }
+      }
+    },
+    {
+      "athlete_id": "ufc:ming-shi",
+      "source_identity": {
+        "espn": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "raw_s_0"
+          ],
+          "reason": "咪咕原始 JSON 无 ESPN ID。"
+        },
+        "migu": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "raw_s_0"
+          ],
+          "reason": "原 JSON 无咪咕实体 ID。"
+        },
+        "ufc_athlete_slug": {
+          "value": "ming-shi",
+          "status": "已核实",
+          "source_ids": [
+            "s"
+          ]
+        }
+      },
+      "name_zh": "石铭",
+      "name_en": "Shi Ming",
+      "source_records": [
+        {
+          "group": "中国选手",
+          "json_path": "$.UFC中国选手[6]",
+          "source_ids": [
+            "raw_s_0"
+          ]
+        }
+      ],
+      "raw_snapshot": {
+        "value": {
+          "espn": {},
+          "migu": {},
+          "planned_opponent": null
+        },
+        "status": "已核实",
+        "source_ids": [
+          "raw_s_0"
+        ]
+      },
+      "fields": {
+        "选手姓名": {
+          "value": {
+            "name_zh": {
+              "value": "石铭",
+              "status": "已核实",
+              "source_ids": [
+                "raw_s_0"
+              ]
+            },
+            "name_en": {
+              "value": "Shi Ming",
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ]
+            },
+            "aliases": []
+          },
+          "status": "已核实",
+          "source_ids": [
+            "raw_s_0",
+            "s"
+          ]
+        },
+        "选手年龄": {
+          "value": {
+            "birth_date": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "官网提供档案年龄，未见完整生日。"
+            },
+            "profile_age": {
+              "value": 31,
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "query_age": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "无完整生日。"
+            },
+            "event_age": {
+              "value": null,
+              "status": "不适用",
+              "source_ids": [
+                "card"
+              ],
+              "reason": "石铭不属于已核验的 UFC 335 赛卡样例。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "s",
+            "card"
+          ],
+          "reason": "官网年龄只是档案观察值。"
+        },
+        "选手国籍与出生地": {
+          "value": {
+            "birthplace": {
+              "value": {
+                "original": "Heilongjiang, China",
+                "country": "中国",
+                "region": "黑龙江",
+                "city": null,
+                "precision": "省级"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ],
+              "city_detail": {
+                "value": null,
+                "status": "待核",
+                "source_ids": [
+                  "s"
+                ],
+                "reason": "官网只到黑龙江。"
+              }
+            },
+            "reported_nationality": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "原数据缺失，官网出生地不足以确定国籍。"
+            },
+            "espn_country_or_region": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "缺独立的代表地区来源。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "s",
+            "raw_s_0"
+          ],
+          "reason": "分别保留出生地、国籍候选和国家或地区标签。"
+        },
+        "选手身高": {
+          "value": {
+            "source_value": 62,
+            "source_unit": "in",
+            "cm": 157.48,
+            "display_cm": 157,
+            "raw_values": {
+              "ESPN_cm": null,
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "s",
+            "s_measure"
+          ],
+          "as_of": "2026-12-10",
+          "reason": "与另一个标注英寸单位的公开档案交叉核验。保留 UFC 原数值。"
+        },
+        "选手臂展": {
+          "value": {
+            "source_value": 60,
+            "source_unit": "in",
+            "cm": 152.4,
+            "display_cm": 152,
+            "raw_values": {
+              "ESPN_cm": null,
+              "咪咕": null
+            },
+            "rounding": "英寸乘 2.54。显示整数厘米按四舍五入。"
+          },
+          "status": "已核实",
+          "source_ids": [
+            "s",
+            "s_measure"
+          ],
+          "as_of": "2026-12-10",
+          "reason": "与另一个标注英寸单位的公开档案交叉核验。保留 UFC 原数值。"
+        },
+        "常打量级": {
+          "value": {
+            "profile_division": {
+              "value": "女子草量级",
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "ufc_335_division": {
+              "value": null,
+              "status": "不适用",
+              "source_ids": [
+                "card"
+              ],
+              "reason": "本样例石铭无 UFC 335 对阵。"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "s",
+            "card"
+          ],
+          "as_of": "2026-12-10"
+        },
+        "选手所属拳馆": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "s"
+          ],
+          "reason": "UFC 档案提到上海 UFC Performance Institute，未明确当前日常拳馆。"
+        },
+        "职业MMA战绩": {
+          "value": {
+            "wins": {
+              "value": 18,
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ]
+            },
+            "losses": {
+              "value": 6,
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ]
+            },
+            "draws": {
+              "value": 0,
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ]
+            },
+            "no_contests": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "官方档案只显示 W-L-D。未取得完整职业逐场核验。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "s"
+          ],
+          "reason": "观察到的官方档案职业战绩。无结果次数待核。",
+          "as_of": "2026-12-10"
+        },
+        "UFC组织内战绩": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "s_weigh_loss",
+            "s_loss",
+            "s_weigh_win",
+            "s_win"
+          ],
+          "reason": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。",
+          "as_of": "2026-12-10",
+          "covered_bout_counts": {
+            "value": {
+              "wins": 1,
+              "losses": 1,
+              "draws": 0,
+              "no_contests": 0
+            },
+            "status": "已核实",
+            "source_ids": [
+              "s_weigh_loss",
+              "s_loss",
+              "s_weigh_win",
+              "s_win"
+            ]
+          },
+          "coverage": {
+            "complete": false,
+            "checked_bout_count": 2,
+            "observed_first_bout_date": "2025-08-22",
+            "observed_last_bout_date": "2026-05-29",
+            "basis": "只纳入本轮能逐条验证的正式赛。当前采集范围不足以发布组织内总数。"
+          },
+          "verified_bouts": [
+            {
+              "value": {
+                "bout_key": "Road To UFC Season 4 Semifinals|2025-08-22|Bruna Brasil",
+                "event": "Road To UFC Season 4 Semifinals",
+                "date_local": "2025-08-22",
+                "opponent": "Bruna Brasil",
+                "result_for_athlete": "L",
+                "classification": "正式 UFC 对阵",
+                "round": 3,
+                "method": "一致判定"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s_weigh_loss",
+                "s_loss"
+              ],
+              "effective_on": "2025-08-22"
+            },
+            {
+              "value": {
+                "bout_key": "Road To UFC Season 5 Opening Rounds Day 2|2026-05-29|Puja Tomar",
+                "event": "Road To UFC Season 5 Opening Rounds Day 2",
+                "date_local": "2026-05-29",
+                "opponent": "Puja Tomar",
+                "result_for_athlete": "W",
+                "classification": "正式 UFC 对阵",
+                "round": 1,
+                "round_time": "3:12",
+                "method": "降服"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s_weigh_win",
+                "s_win"
+              ],
+              "effective_on": "2026-05-29"
+            }
+          ],
+          "derivation": "每名选手以赛事、当地比赛日和对手身份标识去重，按官方最终结果对 W/L/D/NC 分组求和，只计正式已结束对阵。",
+          "excluded_bouts": [
+            {
+              "value": {
+                "bout_key": "UFC Fight Night: Yan vs Figueiredo|2024-11-23|Feng Xiaocan",
+                "event": "UFC Fight Night: Yan vs Figueiredo",
+                "date_local": "2024-11-23",
+                "opponent": "Feng Xiaocan",
+                "result_for_athlete": "W",
+                "classification": "精英之路锦标赛决赛，不计组织内战绩"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s_weigh_final",
+                "s_final"
+              ],
+              "effective_on": "2024-11-23"
+            }
+          ],
+          "conflicts": [
+            {
+              "candidates": [
+                {
+                  "value": "档案对 Bruna Brasil 的比赛卡片显示 Win",
+                  "status": "已核实",
+                  "source_ids": [
+                    "s"
+                  ]
+                },
+                {
+                  "value": "Bruna Brasil 一致判定获胜",
+                  "status": "已核实",
+                  "source_ids": [
+                    "s_loss"
+                  ]
+                }
+              ],
+              "resolution": "官方赛果正文及计分卡优先。称重单明确是 UFC 正式对阵，因此计石铭 1 负。"
+            }
+          ]
+        },
+        "选手当前排名": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "rank_meta",
+            "rank_media"
+          ],
+          "reason": "本轮网页证据未验证该选手所在榜单的完整范围，不能认定有名次或未上榜。"
+        },
+        "选手个人荣誉": {
+          "value": [
+            {
+              "value": {
+                "name": "精英之路第三季女子草量级冠军",
+                "issuer": "UFC",
+                "event": "UFC Fight Night: Yan vs Figueiredo",
+                "category": "选拔锦标赛荣誉"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s_final",
+                "s_weigh_final"
+              ],
+              "effective_on": "2024-11-23"
+            },
+            {
+              "value": {
+                "name": "Performance of the Night",
+                "issuer": "UFC",
+                "event": "UFC Fight Night: Yan vs Figueiredo",
+                "category": "赛事奖金"
+              },
+              "status": "已核实",
+              "source_ids": [
+                "s_bonus"
+              ],
+              "effective_on": "2024-11-23"
+            }
+          ],
+          "status": "部分核实",
+          "source_ids": [
+            "s_final",
+            "s_weigh_final",
+            "s_bonus"
+          ],
+          "reason": "仅列出本轮有可定位官方证据的荣誉，尚未穷尽历史。",
+          "as_of": "2026-12-10"
+        },
+        "选手技术特点": {
+          "value": {
+            "official_style_label": {
+              "value": "Wrestler",
+              "status": "已核实",
+              "source_ids": [
+                "s"
+              ],
+              "as_of": "2026-12-10"
+            },
+            "raw_migu_label": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "raw_s_0"
+              ],
+              "reason": "原 JSON 无技术标签。"
+            },
+            "verified_strength": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "本轮只确认档案风格，未汇集充分的多场证据。"
+            },
+            "verified_weakness": {
+              "value": null,
+              "status": "待核",
+              "source_ids": [
+                "s"
+              ],
+              "reason": "没有充分的跨场统计支持稳定弱项。"
+            }
+          },
+          "status": "部分核实",
+          "source_ids": [
+            "s",
+            "raw_s_0"
+          ],
+          "reason": "档案风格与样本归纳单列，相对薄弱环节待核。"
+        },
+        "公开伤病信息": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "s"
+          ],
+          "reason": "本轮未完成历史伤病及最新恢复信息检索；留空。"
+        },
+        "选手绰号与由来": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "s"
+          ],
+          "reason": "UFC 档案提及职业为医师，不能据此生成绰号或命名背景。"
+        },
+        "选手教练": {
+          "value": null,
+          "status": "待核",
+          "source_ids": [
+            "s"
+          ],
+          "reason": "已核资料未明示主教练或指定场次角落成员，保留待核。"
+        }
+      }
+    }
+  ],
+  "head_to_head": [
+    {
+      "pair_key": "espn:2502364|espn:3894823",
+      "athlete_ids": [
+        "espn:2502364",
+        "espn:3894823"
+      ],
+      "historical_bouts": [
+        {
+          "value": {
+            "bout_id": "ufc-fight-night-2023-04-22|espn:2502364|espn:3894823",
+            "promotion": "UFC",
+            "event": "UFC Fight Night: Pavlovich vs Blaydes",
+            "local_date": "2023-04-22",
+            "timezone": "America/Los_Angeles",
+            "final_result": "NC",
+            "winner_id": null,
+            "round": 1,
+            "round_time": "4:35",
+            "time_basis": "回合内已用时",
+            "official_reason": "意外碰头",
+            "results_by_athlete": {
+              "espn:2502364": "NC",
+              "espn:3894823": "NC"
+            }
+          },
+          "status": "已核实",
+          "source_ids": [
+            "kg_official",
+            "kg_event",
+            "preview"
+          ],
+          "effective_on": "2023-04-22"
+        }
+      ],
+      "planned_bouts": [
+        {
+          "value": {
+            "bout_id": "ufc-335|espn:2502364|espn:3894823",
+            "event": "UFC 335",
+            "local_date": "2026-12-12",
+            "timezone": "America/Los_Angeles",
+            "division": "协议体重",
+            "event_status": "计划",
+            "final_result": null
+          },
+          "status": "已核实",
+          "source_ids": [
+            "card",
+            "preview"
+          ],
+          "effective_on": "2026-12-12"
+        }
+      ],
+      "history_coverage": {
+        "status": "部分核实",
+        "scope": "UFC 官方历史赛事、计分卡和本场赛前前瞻，核实一条历史事实。未复核所有组织的职业记录。",
+        "source_ids": [
+          "kg_official",
+          "kg_event",
+          "preview"
+        ],
+        "cutoff": "2026-12-10"
+      },
+      "lifetime_meeting_count": {
+        "value": null,
+        "status": "待核",
+        "source_ids": [
+          "preview"
+        ],
+        "reason": "没有完整覆盖所有职业赛事。"
+      },
+      "last_meeting_before_cutoff": {
+        "value": {
+          "bout_id": "ufc-fight-night-2023-04-22|espn:2502364|espn:3894823",
+          "scope": "UFC 官方前瞻将 UFC 335 描述为 2023 年首战后的再战。已核范围为 UFC 官方资料。"
+        },
+        "status": "部分核实",
+        "source_ids": [
+          "preview",
+          "kg_official"
+        ],
+        "as_of": "2026-12-10"
+      }
+    }
+  ],
+  "sources": {
+    "req": {
+      "name": "飞书《UFC观赛智能体 字段数据要求》",
+      "kind": "requirement",
+      "locator": "选手信息章节",
+      "evidence": "15 项个人维度及 1 项双方交手维度。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "已登录 Safari 正文及本聊天首次完整核对",
+      "url": "https://my.feishu.cn/wiki/TKbJwNCB5ifagwkU5nNcD6q6nvf#ScU7dvJFlo0GdDxdgwMc5fMTnhc"
+    },
+    "map": {
+      "name": "第一步字段对照工作簿",
+      "kind": "prior_audit",
+      "locator": "字段对照!B10:F25；样例证据!B9:N28",
+      "evidence": "字段路径、样例、审核规则和例外。以本轮重新取得的原始证据修订样例结论。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读打开工作簿",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC选手信息字段对照表.xlsx"
+    },
+    "raw_rank": {
+      "name": "原 JSON 榜单文件说明",
+      "kind": "local_snapshot",
+      "locator": "$.数据来源.UFC排名",
+      "evidence": "2026-11-21 版历史快照。源说明未给出榜单类型。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": "2026-11-21",
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读 JSON 路径解析",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "card": {
+      "name": "UFC 335 官方赛事页",
+      "kind": "official",
+      "locator": "Main Card / Las Vegas / King Green vs Jared Gordon",
+      "evidence": "拉斯维加斯当地 2026-12-12 已排赛。奥利维拉对洛佩斯，佩雷拉对帕夫洛维奇，格林对戈登为协议体重对阵。",
+      "published_on": null,
+      "event_date": "2026-12-12",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/event/ufc-335"
+    },
+    "preview": {
+      "name": "UFC 335 官方逐场前瞻",
+      "kind": "official",
+      "locator": "King Green vs Jared Gordon；BMF 主赛；佩雷拉联合主赛",
+      "evidence": "关联格林新旧姓名，说明格林与戈登 2023 年第一战为无结果及 UFC 335 再战。也说明佩雷拉转战重量级。",
+      "published_on": "2026-12-07",
+      "event_date": "2026-12-12",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes"
+    },
+    "rank_policy": {
+      "name": "UFC 与 Meta 的榜单公告",
+      "kind": "official",
+      "locator": "榜单方法和更新规则",
+      "evidence": "Meta 榜是官方数据模型榜，独立于媒体投票榜。",
+      "published_on": "2026-06-22",
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/ufc-and-meta-unveil-meta-ufc-rankings"
+    },
+    "rank_meta": {
+      "name": "UFC 官网 Meta 榜",
+      "kind": "official",
+      "locator": "All Meta Rankings / Lightweight、Light Heavyweight、Heavyweight；页面底部双榜更新日期",
+      "evidence": "轻量级奥利维拉第 3，轻重量级佩雷拉第 1，重量级佩雷拉第 3。页面显示 12 月 5 日与 8 日两个更新时间。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": "2026-12-05",
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/rankings?id=%3Fredirect"
+    },
+    "rank_media": {
+      "name": "UFC 官网媒体榜",
+      "kind": "official",
+      "locator": "All Rankings / Lightweight、Light Heavyweight；页面底部双榜更新日期",
+      "evidence": "轻量级奥利维拉第 3，轻重量级佩雷拉第 4。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": "2026-12-08",
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/rankings?id=%3Fredirect"
+    },
+    "rank_date_cross": {
+      "name": "双榜日期交叉核对",
+      "kind": "secondary_archive",
+      "locator": "2026-12-05 历史 Meta 榜",
+      "evidence": "将官网并列显示的 12 月 5 日日期对应到 Meta 榜。榜位以 UFC 原页为准。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": "2026-12-05",
+      "verified_at": "2026-12-10T10:42+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://rcmma.com/rankings/history/2026-12-05/"
+    },
+    "media_date_cross": {
+      "name": "赛后双榜更新报道",
+      "kind": "secondary_report",
+      "locator": "关于 UFC.com 媒体榜更新时间",
+      "evidence": "明确 UFC 官网媒体榜更新时间为 2026-12-08。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": "2026-12-08",
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://pop-mma.com/news/ufc-rankings-after-saudi-arabia-kopylov-no-10-adesanya-drops/"
+    },
+    "o": {
+      "name": "UFC 奥利维拉档案",
+      "kind": "official",
+      "locator": "选手抬头、Info、Q&A 的比赛史",
+      "evidence": "Charles Oliveira，37-11-0 W-L-D，档案轻量级、São Paulo、Chute Boxe、70 与 74（Height、Reach），年龄栏 37。Q&A 列 2011 年 Lentz 无结果及 2025 年 Gamrot 胜。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/charles-oliveira?language_content_entity=en-zxx"
+    },
+    "a": {
+      "name": "UFC 佩雷拉档案",
+      "kind": "official",
+      "locator": "选手抬头、Info、UFC 268 至 Freedom 250 逐场叙述、绰号自述",
+      "evidence": "Alex Pereira，13-4-0 W-L-D。重量级。出生地 São Bernardo do Campo，Teixeira MMA & Fitness。身高 76，臂展 79。年龄栏 39。Q&A 包含 13 场 UFC 结果。表示 Poatan 为原住民名称。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:42+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/alex-pereira"
+    },
+    "k": {
+      "name": "UFC 格林档案（英文主页面）",
+      "kind": "official",
+      "locator": "选手抬头、Info、Q&A 的对戈登赛果",
+      "evidence": "King Green，36-18-1 W-L-D。轻量级，San Bernardino，Icon MMA，身高 70，臂展 71，年龄栏 40。2023-04-22 的交手为 NC。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/king-green"
+    },
+    "k_gym_alt": {
+      "name": "UFC 格林档案（另一语言参数版本）",
+      "kind": "official",
+      "locator": "Info / Trains at",
+      "evidence": "此版本显示 Pinnacle MMA，和英文主页面不同，字段没有生效日期。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/king-green?language_content_entity=ko"
+    },
+    "j": {
+      "name": "UFC 戈登档案",
+      "kind": "official",
+      "locator": "选手抬头、Info",
+      "evidence": "Jared Gordon，Flash，轻量级，New York, NY，Kill Cliff FC，身高 69，臂展 68，年龄栏 38，档案风格 Freestyle。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:42+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/jared-gordon?language_content_entity=en&page=6"
+    },
+    "j_record": {
+      "name": "UFC 戈登战绩档案",
+      "kind": "official",
+      "locator": "选手抬头 / W-L-D",
+      "evidence": "档案职业胜负平为 21-10-0。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/jared-gordon?page=1"
+    },
+    "s": {
+      "name": "UFC 石铭档案",
+      "kind": "official",
+      "locator": "Info、fighter facts、Q&A",
+      "evidence": "Shi Ming，女子草量级，18-6-0 W-L-D。出生地 Heilongjiang, China，档案年龄 31，Height 62，Reach 60，风格 Wrestler。Q&A 描述 Bruna Brasil 胜石铭，部分赛卡标签显示 Win。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/athlete/ming-shi"
+    },
+    "o_dob": {
+      "name": "佛罗里达州体育委员会赛果文档",
+      "kind": "official",
+      "locator": "第 1 页 UFC Orlando / Charles Oliveira",
+      "evidence": "该行完整出生日期 1989-10-17。",
+      "published_on": null,
+      "event_date": "2015-12-19",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www2.myfloridalicense.com/pro/sbc/documents/12-19-2015_ufc_results.pdf#page=1"
+    },
+    "o_nc": {
+      "name": "UFC 奥利维拉对伦茨改判公告",
+      "kind": "official",
+      "locator": "Charles Oliveira vs Nik Lentz / 改判段",
+      "evidence": "宾州体育委员会将提交胜改为无结果。",
+      "published_on": null,
+      "event_date": "2011-06-26",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://jp.ufc.com/news/oliveira-lentz-result-changed-no-contest"
+    },
+    "o_birth": {
+      "name": "UFC 里约赛事选手背景",
+      "kind": "official",
+      "locator": "Charles Oliveira / Birthplace",
+      "evidence": "官方专题明确出生地为 Guarujá, São Paulo, Brazil。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:45+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/homefield-advantage-oliveira-brazilians-ufc-rio"
+    },
+    "s_measure": {
+      "name": "OctagonStats 石铭档案",
+      "kind": "secondary_profile",
+      "locator": "Height / Reach",
+      "evidence": "把官网同样的两个数值明确列为 5 英尺 2 英寸和 60 英寸，仅用于核对量纲。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:45+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://octagonstats.com/fighter/shi-ming/"
+    },
+    "o_highlight": {
+      "name": "UFC 奥利维拉职业回顾",
+      "kind": "official",
+      "locator": "Career Highlights／Title Wins／Nickname",
+      "evidence": "介绍 UFC 轻量级头衔、不同比赛的降服胜和绰号起源。该文使用 Do Bronx 拼写。",
+      "published_on": "2023-10-10",
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/charles-oliveiras-career-highlights-title-wins-best-submissions"
+    },
+    "o_bonus": {
+      "name": "UFC 2025 奖金公告汇编",
+      "kind": "official",
+      "locator": "UFC Fight Night: Oliveira vs Fiziev / Performance Of The Night: Charles Oliveira",
+      "evidence": "对马特乌什·加姆罗特一场获得当晚最佳表现奖金。原合集部分配图说明量级不用于本样例。",
+      "published_on": null,
+      "event_date": "2025-10-11",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/bonus-coverage-2025-performance-fight-of-the-night"
+    },
+    "o_injury": {
+      "name": "UFC 294 退赛发布会摘要",
+      "kind": "official",
+      "locator": "Dana White 确认 Oliveira 退赛段",
+      "evidence": "公开披露奥利维拉眉部受伤，退出 UFC 294。公告没有给出正式恢复日期。",
+      "published_on": "2023-10-11",
+      "event_date": "2023-10-21",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/dana-white-gives-update-ufc-294-recaps-season-7-dwcs"
+    },
+    "o_coach": {
+      "name": "UFC 奥利维拉 UFC 262 赛前报道",
+      "kind": "official",
+      "locator": "2018 年转入 Chute Boxe Diego Lima 受训段",
+      "evidence": "该报道把 2018 年后的训练与 Diego Lima 联系起来，可证历史关系。",
+      "published_on": null,
+      "event_date": "2021-05-15",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://jp.ufc.com/news/charles-oliveiras-time-has-arrived-main-event-do-bronx-ufc-262"
+    },
+    "a_gane": {
+      "name": "UFC Freedom 250 官方赛果",
+      "kind": "official",
+      "locator": "Ciryl Gane vs Alex Pereira",
+      "evidence": "Gane 第二回合 1:27 TKO 战胜佩雷拉。正文与佩雷拉档案 Q&A 相符。",
+      "published_on": null,
+      "event_date": "2026-06-14",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/ufc-freedom-250-results-highlights-interviews"
+    },
+    "a_title": {
+      "name": "UFC 320 官方赛果与计分卡",
+      "kind": "official",
+      "locator": "Alex Pereira vs Magomed Ankalaev",
+      "evidence": "佩雷拉夺回轻重量级头衔。",
+      "published_on": null,
+      "event_date": "2025-10-04",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/ufc-320-ankalaev-vs-pereira-2-official-scorecards-las-vegas"
+    },
+    "a_highlight": {
+      "name": "UFC 佩雷拉职业回顾",
+      "kind": "official",
+      "locator": "早期战绩到 UFC 295 的比赛回顾",
+      "evidence": "列出 UFC 首秀、连续获胜及两量级冠军路径，可与档案 Q&A 逐场对读。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/alex-pereira-career-highlights-journey-belt-middleweight-light-heavyweight-ufc"
+    },
+    "a_coach": {
+      "name": "UFC 287 赛前佩雷拉专访",
+      "kind": "official",
+      "locator": "UFC 281 角落团队回忆",
+      "evidence": "报道明确 Glover Teixeira 当时在 UFC 281 对阵中提供场边指导，并明确 Plinio Cruz 是其教练之一。",
+      "published_on": "2023-04-05",
+      "event_date": "2022-11-12",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/alex-pereira-lightning-strikes-twice-main-event-ufc-287"
+    },
+    "kg_official": {
+      "name": "格林对戈登 UFC 官方计分卡",
+      "kind": "official",
+      "locator": "Bobby Green vs Jared Gordon / Official Result",
+      "evidence": "2023-04-22，第一回合 4:35，无结果，意外碰头。",
+      "published_on": null,
+      "event_date": "2023-04-22",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/official-judges-scorecards-ufc-fight-night-pavlovich-vs-blaydes"
+    },
+    "kg_event": {
+      "name": "格林对戈登历史 UFC 赛事页",
+      "kind": "official",
+      "locator": "Main Card / King Green vs Jared Gordon",
+      "evidence": "赛事页使用现在的 King Green 名称，双方均标示 No Contest。",
+      "published_on": null,
+      "event_date": "2023-04-22",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/event/ufc-fight-night-april-22-2023"
+    },
+    "k_award": {
+      "name": "UFC 329 奖金公告",
+      "kind": "official",
+      "locator": "Performance Of The Night: King Green",
+      "evidence": "授予格林该场赛事的最佳表现奖金。",
+      "published_on": null,
+      "event_date": "2026-07-11",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/index.php/news/bonus-coverage-ufc-329-mcgregor-vs-holloway-2"
+    },
+    "j_gym_old": {
+      "name": "UFC 戈登本人访谈",
+      "kind": "official",
+      "locator": "谈及 Paul Felder 与 Roufus Sport 的问答",
+      "evidence": "他在采访时表示加入 Roufus Sport，报道中使用 The Flash。该历史关系与后来档案不同。",
+      "published_on": "2018-12-13",
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/jared-gordon-i-deserve-be-here"
+    },
+    "j_withdraw": {
+      "name": "UFC 211 戈登退赛说明",
+      "kind": "official",
+      "locator": "Gordon 退赛说明",
+      "evidence": "公告确认健康问题导致戈登退出当场。这里没有进一步采用具体诊断或恢复结论。",
+      "published_on": null,
+      "event_date": "2017-05-13",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/gordon-out-ufc-211-featherweight-fight"
+    },
+    "j_win": {
+      "name": "UFC 戈登对莫伊塞斯官方赛果",
+      "kind": "official",
+      "locator": "Jared Gordon vs Thiago Moisés",
+      "evidence": "戈登第一回合获胜，作为逐场核验样例。",
+      "published_on": "2025-05-17",
+      "event_date": "2025-05-17",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/prelim-results-highlights-winner-interviews-ufc-fight-night-burns-vs-morales-apex-las-vegas"
+    },
+    "s_weigh_win": {
+      "name": "精英之路第五季官方称重",
+      "kind": "official",
+      "locator": "Day 2 / Main Event",
+      "evidence": "石铭对 Puja Tomar 明确标为 UFC 女子草量级正式对阵。",
+      "published_on": "2026-05-28",
+      "event_date": "2026-05-29",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/official-weigh-in-results-road-to-ufc-season-5-opening-rounds"
+    },
+    "s_win": {
+      "name": "精英之路第五季官方赛果",
+      "kind": "official",
+      "locator": "Shi Ming vs Puja Tomar",
+      "evidence": "石铭第一回合 3:12 降服胜。",
+      "published_on": "2026-05-29",
+      "event_date": "2026-05-29",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/road-to-ufc-season-5-results-scorecards-opening-rounds-day-2"
+    },
+    "s_weigh_loss": {
+      "name": "精英之路第四季官方称重",
+      "kind": "official",
+      "locator": "Official Weights / Episode 6",
+      "evidence": "石铭对 Bruna Brasil 明确标为 UFC 草量级正式对阵。",
+      "published_on": "2025-08-21",
+      "event_date": "2025-08-22",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/official-weigh-in-results-road-to-ufc-season-4-semifinals-shi-vs-brasil"
+    },
+    "s_loss": {
+      "name": "精英之路第四季官方赛果及计分卡",
+      "kind": "official",
+      "locator": "Episode 6 / Shi Ming vs Bruna Brasil",
+      "evidence": "Bruna Brasil 三回合一致判定获胜。",
+      "published_on": "2025-08-22",
+      "event_date": "2025-08-22",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/road-to-ufc-live-results-season-4-semifinals-shi-vs-brasil-recaps-official-scorecards-interviews-shanghai"
+    },
+    "s_weigh_final": {
+      "name": "UFC 澳门官方称重",
+      "kind": "official",
+      "locator": "Women’s Strawweight RTU Tournament Final",
+      "evidence": "石铭对冯萧灿标为精英之路女子草量级锦标赛决赛。",
+      "published_on": "2024-11-22",
+      "event_date": "2024-11-23",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/official-weigh-results-ufc-macau-fight-night-yan-figueiredo"
+    },
+    "s_final": {
+      "name": "UFC 澳门官方计分卡",
+      "kind": "official",
+      "locator": "Road To UFC Strawweight Final / Shi Ming vs Feng Xiaocan",
+      "evidence": "石铭赢得 2024 年锦标赛决赛。",
+      "published_on": null,
+      "event_date": "2024-11-23",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:41+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/official-judges-scorecards-ufc-macau-yan-vs-figueiredo"
+    },
+    "s_bonus": {
+      "name": "UFC 2024 年奖金公告汇编",
+      "kind": "official",
+      "locator": "UFC Macau / Performance Of The Night: Shi Ming",
+      "evidence": "UFC 澳门当晚石铭获得最佳表现奖金。",
+      "published_on": null,
+      "event_date": "2024-11-23",
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:42+08:00",
+      "verification_method": "web_public_capture",
+      "url": "https://www.ufc.com/news/bonus-coverage-2024-performance-fight-of-the-night?language_content_entity=en"
+    },
+    "stats_access": {
+      "name": "UFCStats 可用性检查",
+      "kind": "unavailable",
+      "locator": "选手索引页",
+      "evidence": "此前页面返回浏览器校验，本轮直接访问超时。未使用该索引判断历史完整性。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40:39+08:00",
+      "verification_method": "只读访问失败",
+      "url": "https://www.ufcstats.com/statistics/fighters?char=a"
+    },
+    "raw_o_0": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.主赛[0].选手[0]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_o_1": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.UFC排名选手.量级列表[3].选手[3]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_a_0": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.主赛[1].选手[0]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_a_1": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.UFC排名选手.量级列表[6].选手[1]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_a_2": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.UFC排名选手.量级列表[7].选手[3]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_k_0": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.主赛[3].选手[0]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_j_0": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.主赛[3].选手[1]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    },
+    "raw_s_0": {
+      "name": "UFC运动员信息.json",
+      "kind": "local_snapshot",
+      "locator": "$.UFC中国选手[6]",
+      "evidence": "已按 ESPN ID 或石铭的名单位置定位原条目。保留姓名及当前分组。",
+      "published_on": null,
+      "event_date": null,
+      "data_as_of": null,
+      "verified_at": "2026-12-10T10:40+08:00",
+      "verification_method": "只读遍历四个分组",
+      "file": "/Users/lk125/Desktop/爬取数据/UFC/审核资料/UFC运动员信息.json"
+    }
+  }
+}

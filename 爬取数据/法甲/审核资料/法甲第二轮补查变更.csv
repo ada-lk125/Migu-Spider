@@ -1,0 +1,107 @@
+﻿赛季,球员或球队编号,原文名,指标,操作,原值,采用值,来源,核验证据
+2014/2015,fra-person:radamelfalcao,Radamel Falcao,球员关键传球,新增已核整季值,,0,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_14-15.csv,复算/第二轮/2014-radamelfalcao-player_key_passes.json
+2014/2015,fra-person:djibrilcisse,Djibril Cissé,球员射正,新增已核整季值,,0,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_14-15.csv,复算/第二轮/2014-djibrilcisse-player_shots_on_target.json
+2014/2015,fra-person:djibrilcisse,Djibril Cissé,球员关键传球,新增已核整季值,,1,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_14-15.csv,复算/第二轮/2014-djibrilcisse-player_key_passes.json
+2015/2016,fra-person:marquinhos,Marquinhos,球员关键传球,新增已核整季值,,3,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,复算/第二轮/2015-marquinhos-player_key_passes.json
+2015/2016,fra-person:stevemandanda,Steve Mandanda,球员射正,新增已核整季值,,0,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,复算/第二轮/2015-stevemandanda-player_shots_on_target.json
+2015/2016,fra-person:stevemandanda,Steve Mandanda,球员关键传球,新增已核整季值,,0,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_15-16.csv,复算/第二轮/2015-stevemandanda-player_key_passes.json
+2016/2017,fra-person:marquinhos,Marquinhos,球员关键传球,新增已核整季值,,8,https://raw.githubusercontent.com/douglasbc/scraping-understat-dataset/main/datasets/ligue_1/shots_ligue_1_16-17.csv,复算/第二轮/2016-marquinhos-player_key_passes.json
+1972/1973,fra-person:delioonnis,Delio Onnis,球员进球,新增已核联赛名次,,6,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1972-1973,复算/第二轮/1972-delioonnis-rank.json
+1973/1974,fra-person:josipskoblar,Josip Skoblar,球员进球,新增已核联赛名次,,6,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1973-1974,复算/第二轮/1973-josipskoblar-rank.json
+1977/1978,fra-person:michelplatini,Michel Platini,球员进球,新增已核联赛名次,,8,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1977-1978,复算/第二轮/1977-michelplatini-rank.json
+1979/1980,fra-person:michelplatini,Michel Platini,球员进球,新增已核联赛名次,,5,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1979-1980,复算/第二轮/1979-michelplatini-rank.json
+1986/1987,fra-person:jeanpierrepapin,Jean-Pierre Papin,球员进球,新增已核联赛名次,,7,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1986-1987,复算/第二轮/1986-jeanpierrepapin-rank.json
+1986/1987,fra-person:ericcantona,Éric Cantona,球员进球,新增已核联赛名次,,7,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1986-1987,复算/第二轮/1986-ericcantona-rank.json
+1989/1990,fra-person:laurentblanc,Laurent Blanc,球员进球,新增已核联赛名次,,12,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1989-1990,复算/第二轮/1989-laurentblanc-rank.json
+1993/1994,fra-person:georgeweah,George Weah,球员进球,新增已核联赛名次,,14,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1993-1994,复算/第二轮/1993-georgeweah-rank.json
+1993/1994,fra-person:davidginola,David Ginola,球员进球,新增已核联赛名次,,7,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1993-1994,复算/第二轮/1993-davidginola-rank.json
+1996/1997,fra-person:jeanpierrepapin,Jean-Pierre Papin,球员进球,新增已核联赛名次,,7,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1996-1997,复算/第二轮/1996-jeanpierrepapin-rank.json
+1996/1997,fra-person:robertpires,Robert Pirès,球员进球,新增已核联赛名次,,15,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1996-1997,复算/第二轮/1996-robertpires-rank.json
+1997/1998,fra-person:robertpires,Robert Pirès,球员进球,新增已核联赛名次,,9,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1997-1998,复算/第二轮/1997-robertpires-rank.json
+1997/1998,fra-person:laurentblanc,Laurent Blanc,球员进球,新增已核联赛名次,,9,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1997-1998,复算/第二轮/1997-laurentblanc-rank.json
+1998/1999,fra-person:davidtrezeguet,David Trezeguet,球员进球,新增已核联赛名次,,7,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1998-1999,复算/第二轮/1998-davidtrezeguet-rank.json
+2000/2001,fra-person:pauleta,Pauleta,球员进球,新增已核联赛名次,,2,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_2000-2001,复算/第二轮/2000-pauleta-rank.json
+2002/2003,fra-person:juninhopernambucano,Juninho Pernambucano,球员进球,新增已核联赛名次,,6,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_2002-2003,复算/第二轮/2002-juninhopernambucano-rank.json
+2002/2003,fra-person:pauleta,Pauleta,球员进球,新增已核联赛名次,,2,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_2002-2003,复算/第二轮/2002-pauleta-rank.json
+2002/2003,fra-person:djibrilcisse,Djibril Cissé,球员进球,新增已核联赛名次,,4,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_2002-2003,复算/第二轮/2002-djibrilcisse-rank.json
+2004/2005,fra-person:pauleta,Pauleta,球员进球,新增已核联赛名次,,3,https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_2004-2005,复算/第二轮/2004-pauleta-rank.json
+2013/2014,fra-person:jamesrodriguez,James Rodríguez,球员助攻,按官网最终数据更正,13,12,https://ligue1.com/fr/articles/l1_article_77-historique-et-records-du-classement-des-passeurs-l1,复算/第二轮/2013-jamesrodriguez-assist-official.json
+2006/2007,fra-person:juninhopernambucano,Juninho Pernambucano,球员进球,新增已核联赛名次,,12,https://www.espn.com/soccer/stats/_/league/fra.1/season/2006,复算/第二轮/2006-juninhopernambucano-rank.json
+2006/2007,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,7,https://www.espn.com/soccer/stats/_/league/fra.1/season/2006,复算/第二轮/2006-juninhopernambucano-player_assists.json
+2008/2009,fra-person:juninhopernambucano,Juninho Pernambucano,球员进球,新增已核联赛名次,,26,https://www.espn.com/soccer/stats/_/league/fra.1/season/2008,复算/第二轮/2008-juninhopernambucano-rank.json
+2008/2009,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,5,https://www.espn.com/soccer/stats/_/league/fra.1/season/2008,复算/第二轮/2008-juninhopernambucano-player_assists.json
+2010/2011,fra-person:oliviergiroud,Olivier Giroud,球员进球,新增已核联赛名次,,12,https://www.espn.com/soccer/stats/_/league/fra.1/season/2010,复算/第二轮/2010-oliviergiroud-rank.json
+2017/2018,fra-person:kylianmbappe,Kylian Mbappé,球员进球,新增已核联赛名次,,13,https://www.espn.com/soccer/stats/_/league/fra.1/season/2017,复算/第二轮/2017-kylianmbappe-rank.json
+2002/2003,fra-person:ronaldinho,Ronaldinho,球员射正,新增已核整季值,,34,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2002,复算/第二轮/2002-ronaldinho-player_shots_on_target.json
+2002/2003,fra-person:ronaldinho,Ronaldinho,球员助攻,新增已核整季值,,7,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2002,复算/第二轮/2002-ronaldinho-player_assists.json
+2002/2003,fra-person:didierdrogba,Didier Drogba,球员射正,新增已核整季值,,48,https://www.statscrew.com/worldfootball/stats/t-EAGGU528/y-2002,复算/第二轮/2002-didierdrogba-player_shots_on_target.json
+2002/2003,fra-person:didierdrogba,Didier Drogba,球员助攻,新增已核整季值,,3,https://www.statscrew.com/worldfootball/stats/t-EAGGU528/y-2002,复算/第二轮/2002-didierdrogba-player_assists.json
+2002/2003,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,44,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2002,复算/第二轮/2002-juninhopernambucano-player_shots_on_target.json
+2002/2003,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,6,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2002,复算/第二轮/2002-juninhopernambucano-player_assists.json
+2002/2003,fra-person:pauleta,Pauleta,球员射正,新增已核整季值,,68,https://www.statscrew.com/worldfootball/stats/t-GIRBO064/y-2002,复算/第二轮/2002-pauleta-player_shots_on_target.json
+2002/2003,fra-person:pauleta,Pauleta,球员助攻,新增已核整季值,,7,https://www.statscrew.com/worldfootball/stats/t-GIRBO064/y-2002,复算/第二轮/2002-pauleta-player_assists.json
+2002/2003,fra-person:djibrilcisse,Djibril Cissé,球员射正,新增已核整季值,,49,https://www.statscrew.com/worldfootball/stats/t-AJAAU378/y-2002,复算/第二轮/2002-djibrilcisse-player_shots_on_target.json
+2002/2003,fra-person:djibrilcisse,Djibril Cissé,球员助攻,新增已核整季值,,2,https://www.statscrew.com/worldfootball/stats/t-AJAAU378/y-2002,复算/第二轮/2002-djibrilcisse-player_assists.json
+2003/2004,fra-person:didierdrogba,Didier Drogba,球员射正,新增已核整季值,,64,https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2003,复算/第二轮/2003-didierdrogba-player_shots_on_target.json
+2003/2004,fra-person:didierdrogba,Didier Drogba,球员助攻,新增已核整季值,,7,https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2003,复算/第二轮/2003-didierdrogba-player_assists.json
+2003/2004,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,46,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2003,复算/第二轮/2003-juninhopernambucano-player_shots_on_target.json
+2003/2004,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,9,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2003,复算/第二轮/2003-juninhopernambucano-player_assists.json
+2003/2004,fra-person:djibrilcisse,Djibril Cissé,球员射正,新增已核整季值,,62,https://www.statscrew.com/worldfootball/stats/t-AJAAU378/y-2003,复算/第二轮/2003-djibrilcisse-player_shots_on_target.json
+2003/2004,fra-person:djibrilcisse,Djibril Cissé,球员助攻,新增已核整季值,,3,https://www.statscrew.com/worldfootball/stats/t-AJAAU378/y-2003,复算/第二轮/2003-djibrilcisse-player_assists.json
+2004/2005,fra-person:karimbenzema,Karim Benzema,球员射正,新增已核整季值,,2,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2004,复算/第二轮/2004-karimbenzema-player_shots_on_target.json
+2004/2005,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,43,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2004,复算/第二轮/2004-juninhopernambucano-player_shots_on_target.json
+2004/2005,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,9,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2004,复算/第二轮/2004-juninhopernambucano-player_assists.json
+2004/2005,fra-person:franckribery,Franck Ribéry,球员射正,新增已核整季值,,13,https://www.statscrew.com/worldfootball/stats/t-FCMME119/y-2004,复算/第二轮/2004-franckribery-player_shots_on_target.json
+2004/2005,fra-person:franckribery,Franck Ribéry,球员助攻,新增已核整季值,,7,https://www.statscrew.com/worldfootball/stats/t-FCMME119/y-2004,复算/第二轮/2004-franckribery-player_assists.json
+2005/2006,fra-person:karimbenzema,Karim Benzema,球员射正,新增已核整季值,,6,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2005,复算/第二轮/2005-karimbenzema-player_shots_on_target.json
+2005/2006,fra-person:karimbenzema,Karim Benzema,球员助攻,新增已核整季值,,2,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2005,复算/第二轮/2005-karimbenzema-player_assists.json
+2005/2006,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,44,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2005,复算/第二轮/2005-juninhopernambucano-player_shots_on_target.json
+2005/2006,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,11,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2005,复算/第二轮/2005-juninhopernambucano-player_assists.json
+2005/2006,fra-person:franckribery,Franck Ribéry,球员射正,新增已核整季值,,26,https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2005,复算/第二轮/2005-franckribery-player_shots_on_target.json
+2005/2006,fra-person:franckribery,Franck Ribéry,球员助攻,新增已核整季值,,5,https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2005,复算/第二轮/2005-franckribery-player_assists.json
+2005/2006,fra-person:pauleta,Pauleta,球员射正,新增已核整季值,,65,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2005,复算/第二轮/2005-pauleta-player_shots_on_target.json
+2005/2006,fra-person:pauleta,Pauleta,球员助攻,新增已核整季值,,3,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2005,复算/第二轮/2005-pauleta-player_assists.json
+2006/2007,fra-person:karimbenzema,Karim Benzema,球员射正,新增已核整季值,,14,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2006,复算/第二轮/2006-karimbenzema-player_shots_on_target.json
+2006/2007,fra-person:karimbenzema,Karim Benzema,球员助攻,新增已核整季值,,2,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2006,复算/第二轮/2006-karimbenzema-player_assists.json
+2006/2007,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,46,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2006,复算/第二轮/2006-juninhopernambucano-player_shots_on_target.json
+2006/2007,fra-person:pauleta,Pauleta,球员射正,新增已核整季值,,51,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2006,复算/第二轮/2006-pauleta-player_shots_on_target.json
+2006/2007,fra-person:pauleta,Pauleta,球员助攻,新增已核整季值,,3,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2006,复算/第二轮/2006-pauleta-player_assists.json
+2006/2007,fra-person:hugolloris,Hugo Lloris,球员扑救,新增已核整季值,,139,https://www.statscrew.com/worldfootball/stats/t-OGCNI952/y-2006,复算/第二轮/2006-hugolloris-player_saves.json
+2007/2008,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,35,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2007,复算/第二轮/2007-juninhopernambucano-player_shots_on_target.json
+2007/2008,fra-person:juninhopernambucano,Juninho Pernambucano,球员助攻,新增已核整季值,,8,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2007,复算/第二轮/2007-juninhopernambucano-player_assists.json
+2007/2008,fra-person:hugolloris,Hugo Lloris,球员扑救,新增已核整季值,,92,https://www.statscrew.com/worldfootball/stats/t-OGCNI952/y-2007,复算/第二轮/2007-hugolloris-player_saves.json
+2008/2009,fra-person:juninhopernambucano,Juninho Pernambucano,球员射正,新增已核整季值,,34,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2008,复算/第二轮/2008-juninhopernambucano-player_shots_on_target.json
+2008/2009,fra-person:claudemakelele,Claude Makélélé,球员射正,新增已核整季值,,1,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2008,复算/第二轮/2008-claudemakelele-player_shots_on_target.json
+2011/2012,fra-person:edenhazard,Eden Hazard,球员射正,新增已核整季值,,61,https://www.statscrew.com/worldfootball/stats/t-LILOS187/y-2011,复算/第二轮/2011-edenhazard-player_shots_on_target.json
+2011/2012,fra-person:alexandrelacazette,Alexandre Lacazette,球员射正,新增已核整季值,,16,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2011,复算/第二轮/2011-alexandrelacazette-player_shots_on_target.json
+2011/2012,fra-person:oliviergiroud,Olivier Giroud,球员射正,新增已核整季值,,78,https://www.statscrew.com/worldfootball/stats/t-MONHS588/y-2011,复算/第二轮/2011-oliviergiroud-player_shots_on_target.json
+2005/2006,fra-person:hugolloris,Hugo Lloris,球员扑救,新增已核整季值,,17,https://www.statscrew.com/worldfootball/stats/p-llorihug001,复算/第二轮/2005-hugolloris-player_saves.json
+2003/2004,fra-person:petrcech,Petr Čech,球员扑救,新增已核整季值,,109,https://www.statscrew.com/worldfootball/stats/p-cech0pet001,复算/第二轮/2003-petrcech-player_saves.json
+1999/2000,fra-person:fabienbarthez,Fabien Barthez,球员扑救,新增已核整季值,,79,https://www.statscrew.com/worldfootball/stats/p-barthfab001,复算/第二轮/1999-fabienbarthez-player_saves.json
+2003/2004,fra-person:fabienbarthez,Fabien Barthez,球员扑救,新增已核整季值,,68,https://www.statscrew.com/worldfootball/stats/p-barthfab001,复算/第二轮/2003-fabienbarthez-player_saves.json
+2005/2006,fra-person:fabienbarthez,Fabien Barthez,球员扑救,新增已核整季值,,78,https://www.statscrew.com/worldfootball/stats/p-barthfab001,复算/第二轮/2005-fabienbarthez-player_saves.json
+2006/2007,fra-person:fabienbarthez,Fabien Barthez,球员扑救,新增已核整季值,,64,https://www.statscrew.com/worldfootball/stats/p-barthfab001,复算/第二轮/2006-fabienbarthez-player_saves.json
+2007/2008,fra-club:auxerre,AJ Auxerre,球队扑救,新增已核整季值,,131,https://www.statscrew.com/worldfootball/stats/t-AJAAU378/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:bordeaux,Girondins Bordeaux,球队扑救,新增已核整季值,,95,https://www.statscrew.com/worldfootball/stats/t-GIRBO064/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:caen,SM Caen,球队扑救,新增已核整季值,,139,https://www.statscrew.com/worldfootball/stats/t-SMCCA445/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:lemans,Le Mans FC,球队扑救,新增已核整季值,,118,https://www.statscrew.com/worldfootball/stats/t-LEMFC115/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:lens,RC Lens,球队扑救,新增已核整季值,,120,https://www.statscrew.com/worldfootball/stats/t-RCLLE554/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:lille,LOSC,球队扑救,新增已核整季值,,107,https://www.statscrew.com/worldfootball/stats/t-LILOS187/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:lorient,FC Lorient,球队扑救,新增已核整季值,,120,https://www.statscrew.com/worldfootball/stats/t-FCLLO085/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:lyon,Olympique Lyonnais,球队扑救,新增已核整季值,,100,https://www.statscrew.com/worldfootball/stats/t-OLYLY008/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:marseille,Olympique Marseille,球队扑救,新增已核整季值,,128,https://www.statscrew.com/worldfootball/stats/t-OLYMA012/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:metz,FC Metz,球队扑救,新增已核整季值,,132,https://www.statscrew.com/worldfootball/stats/t-FCMME119/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:monaco,AS Monaco,球队扑救,新增已核整季值,,116,https://www.statscrew.com/worldfootball/stats/t-ASMMO800/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:nancy,AS Nancy Lorraine,球队扑救,新增已核整季值,,95,https://www.statscrew.com/worldfootball/stats/t-ASNLO804/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:nice,OGC Nice,球队扑救,新增已核整季值,,126,https://www.statscrew.com/worldfootball/stats/t-OGCNI952/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:parissg,Paris SG,球队扑救,新增已核整季值,,119,https://www.statscrew.com/worldfootball/stats/t-PARGE131/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:rennes,Stade Rennais,球队扑救,新增已核整季值,,128,https://www.statscrew.com/worldfootball/stats/t-STARE757/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:saintetienne,AS Saint-Etienne,球队扑救,新增已核整季值,,118,https://www.statscrew.com/worldfootball/stats/t-ASSET817/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:sochaux,FC Sochaux,球队扑救,新增已核整季值,,118,https://www.statscrew.com/worldfootball/stats/t-FCSSO239/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:strasbourg,RC Strasbourg,球队扑救,新增已核整季值,,116,https://www.statscrew.com/worldfootball/stats/t-RCSST558/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:toulouse,Toulouse FC,球队扑救,新增已核整季值,,138,https://www.statscrew.com/worldfootball/stats/t-TOUFC279/y-2007,复算/第二轮/2007-team_saves.json
+2007/2008,fra-club:valenciennes,Valenciennes FC,球队扑救,新增已核整季值,,114,https://www.statscrew.com/worldfootball/stats/t-VALFC806/y-2007,复算/第二轮/2007-team_saves.json
+2019/2020,fra-person:neymar,Neymar,球员关键传球,新增已核整季值,,33,https://www.statmuse.com/fc/ask/neymar-key-passes-by-season?l=ligue1,复算/第二轮/2019-neymar-player_key_passes.json
+2019/2020,fra-person:neymar,Neymar,球员射正,新增已核整季值,,36,https://www.statmuse.com/fc/ask/neymar-key-passes-by-season?l=ligue1,复算/第二轮/2019-neymar-player_shots_on_target.json
+2024/2025,fra-person:masongreenwood,Mason Greenwood,球员关键传球,新增已核整季值,,43,https://www.statmuse.com/fc/ask?l=ligue1&q=Mason+Greenwood+total+key+passes+and+shots+on+target+by+season+in+ligue+1,复算/第二轮/2024-masongreenwood-player_key_passes.json
+2018/2019,fra-person:radamelfalcao,Radamel Falcao,球员射正,新增已核整季值,,42,https://as.com/resultados/futbol/francia/2018_2019/ranking/jugadores/disparos-a-puerta/,复算/第二轮/2018-radamelfalcao-player_shots_on_target.json

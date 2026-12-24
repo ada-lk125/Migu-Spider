@@ -1,0 +1,198 @@
+﻿league,season,points,position,team_id,team,head_to_head_points,head_to_head_goal_difference,goal_difference,goals_for,status
+EPL,2018/2019,52,9,fjelstul:T-036,Leicester City,2,0,3,51,一致
+EPL,2018/2019,52,10,fjelstul:T-063,West Ham United,2,0,-3,52,一致
+EPL,2018/2019,45,13,fjelstul:T-032,Newcastle United,4,1,-6,42,一致
+EPL,2018/2019,45,14,fjelstul:T-102,Bournemouth,1,-1,-14,56,一致
+EPL,2017/2018,44,10,fjelstul:T-032,Newcastle United,5,0,-8,39,一致
+EPL,2017/2018,44,11,fjelstul:T-068,Crystal Palace,3,-1,-10,45,一致
+EPL,2017/2018,44,12,fjelstul:T-102,Bournemouth,6,1,-16,45,一致
+EPL,2017/2018,33,18,fjelstul:T-083,Swansea City,0,-2,-28,28,一致
+EPL,2017/2018,33,19,fjelstul:T-010,Stoke City,6,2,-33,35,一致
+EPL,2016/2017,46,8,fjelstul:T-081,Southampton,4,2,-7,41,一致
+EPL,2016/2017,46,9,fjelstul:T-102,Bournemouth,1,-2,-12,55,一致
+EPL,2016/2017,45,10,fjelstul:T-011,West Bromwich Albion,4,2,-8,43,一致
+EPL,2016/2017,45,11,fjelstul:T-063,West Ham United,1,-2,-17,47,一致
+EPL,2016/2017,44,12,fjelstul:T-036,Leicester City,4,2,-15,48,一致
+EPL,2016/2017,44,13,fjelstul:T-010,Stoke City,1,-2,-15,41,一致
+EPL,2016/2017,41,14,fjelstul:T-068,Crystal Palace,0,-2,-13,50,一致
+EPL,2016/2017,41,15,fjelstul:T-083,Swansea City,6,2,-25,45,一致
+EPL,2016/2017,40,16,fjelstul:T-005,Burnley,3,1,-16,39,一致
+EPL,2016/2017,40,17,fjelstul:T-085,Watford,3,-1,-28,40,一致
+EPL,2015/2016,66,4,fjelstul:T-021,Manchester City,1,-1,30,71,一致
+EPL,2015/2016,66,5,fjelstul:T-022,Manchester United,4,1,14,49,一致
+EPL,2015/2016,47,11,fjelstul:T-007,Everton,1,-1,4,59,一致
+EPL,2015/2016,47,12,fjelstul:T-083,Swansea City,4,1,-10,42,一致
+EPL,2015/2016,42,15,fjelstul:T-068,Crystal Palace,1,-1,-12,39,一致
+EPL,2015/2016,42,16,fjelstul:T-102,Bournemouth,4,1,-22,45,一致
+EPL,2014/2015,47,11,fjelstul:T-007,Everton,6,2,-2,48,一致
+EPL,2014/2015,47,12,fjelstul:T-063,West Ham United,0,-2,-3,44,一致
+EPL,2014/2015,38,16,fjelstul:T-013,Sunderland,1,-4,-22,31,一致
+EPL,2014/2015,38,17,fjelstul:T-002,Aston Villa,4,4,-26,31,一致
+EPL,2013/2014,38,14,fjelstul:T-013,Sunderland,1,-1,-19,41,一致
+EPL,2013/2014,38,15,fjelstul:T-002,Aston Villa,4,1,-22,39,一致
+EPL,2012/2013,46,9,fjelstul:T-083,Swansea City,3,2,-4,47,一致
+EPL,2012/2013,46,10,fjelstul:T-063,West Ham United,3,-2,-8,45,一致
+EPL,2012/2013,41,14,fjelstul:T-081,Southampton,9,4,-11,49,一致
+EPL,2012/2013,41,15,fjelstul:T-002,Aston Villa,1,-5,-22,47,一致
+EPL,2012/2013,41,16,fjelstul:T-032,Newcastle United,7,1,-23,45,一致
+EPL,2011/2012,89,1,fjelstul:T-021,Manchester City,6,6,64,93,一致
+EPL,2011/2012,89,2,fjelstul:T-022,Manchester United,0,-6,56,89,一致
+EPL,2011/2012,52,8,fjelstul:T-030,Liverpool,0,-2,7,47,一致
+EPL,2011/2012,52,9,fjelstul:T-055,Fulham,6,2,-3,48,一致
+EPL,2011/2012,47,10,fjelstul:T-011,West Bromwich Albion,3,-4,-7,45,一致
+EPL,2011/2012,47,11,fjelstul:T-083,Swansea City,6,1,-7,44,一致
+EPL,2011/2012,47,12,fjelstul:T-076,Norwich City,9,3,-14,52,一致
+EPL,2011/2012,45,13,fjelstul:T-013,Sunderland,6,5,-1,45,一致
+EPL,2011/2012,45,14,fjelstul:T-010,Stoke City,0,-5,-17,36,一致
+EPL,2010/2011,71,2,fjelstul:T-051,Chelsea,3,1,36,69,一致
+EPL,2010/2011,71,3,fjelstul:T-021,Manchester City,3,-1,27,60,一致
+EPL,2010/2011,47,10,fjelstul:T-013,Sunderland,0,-2,-11,45,一致
+EPL,2010/2011,47,11,fjelstul:T-011,West Bromwich Albion,6,2,-15,56,一致
+EPL,2010/2011,46,12,fjelstul:T-032,Newcastle United,1,-9,-1,56,一致
+EPL,2010/2011,46,13,fjelstul:T-010,Stoke City,9,6,-2,46,一致
+EPL,2010/2011,46,14,fjelstul:T-004,Bolton Wanderers,7,3,-4,52,一致
+EPL,2010/2011,39,18,fjelstul:T-015,Birmingham City,6,3,-21,37,一致
+EPL,2010/2011,39,19,fjelstul:T-038,Blackpool,0,-3,-23,55,一致
+EPL,2009/2010,50,9,fjelstul:T-015,Birmingham City,3,0,-9,38,一致
+EPL,2009/2010,50,10,fjelstul:T-003,Blackburn Rovers,3,0,-14,41,一致
+EPL,2009/2010,30,18,fjelstul:T-005,Burnley,6,5,-40,42,一致
+EPL,2009/2010,30,19,fjelstul:T-052,Hull City,0,-5,-41,34,一致
+EPL,2008/2009,51,8,fjelstul:T-058,Tottenham Hotspur,6,3,0,45,一致
+EPL,2008/2009,51,9,fjelstul:T-063,West Ham United,0,-3,-3,42,一致
+EPL,2008/2009,45,11,fjelstul:T-122,Wigan Athletic,1,-2,-11,34,一致
+EPL,2008/2009,45,12,fjelstul:T-010,Stoke City,4,2,-17,38,一致
+EPL,2008/2009,41,13,fjelstul:T-004,Bolton Wanderers,5,0,-12,41,一致
+EPL,2008/2009,41,14,fjelstul:T-078,Portsmouth,6,-1,-19,38,一致
+EPL,2008/2009,41,15,fjelstul:T-003,Blackburn Rovers,5,1,-20,40,一致
+EPL,2008/2009,32,19,fjelstul:T-045,Middlesbrough,0,-4,-29,28,一致
+EPL,2008/2009,32,20,fjelstul:T-011,West Bromwich Albion,6,4,-31,36,一致
+EPL,2007/2008,36,17,fjelstul:T-055,Fulham,6,4,-22,38,一致
+EPL,2007/2008,36,18,fjelstul:T-080,Reading,0,-4,-25,41,一致
+EPL,2006/2007,68,3,fjelstul:T-030,Liverpool,3,0,30,57,一致
+EPL,2006/2007,68,4,fjelstul:T-029,Arsenal,3,0,28,63,一致
+EPL,2006/2007,38,17,fjelstul:T-122,Wigan Athletic,3,0,-22,37,一致
+EPL,2006/2007,38,18,fjelstul:T-026,Sheffield United,3,0,-23,32,一致
+EPL,2004/2005,58,5,fjelstul:T-030,Liverpool,3,0,11,52,一致
+EPL,2004/2005,58,6,fjelstul:T-004,Bolton Wanderers,3,0,5,49,一致
+EPL,2004/2005,52,8,fjelstul:T-021,Manchester City,0,-2,8,47,一致
+EPL,2004/2005,52,9,fjelstul:T-058,Tottenham Hotspur,6,2,6,47,一致
+EPL,2004/2005,44,13,fjelstul:T-055,Fulham,3,1,-8,52,一致
+EPL,2004/2005,44,14,fjelstul:T-032,Newcastle United,3,-1,-10,47,一致
+EPL,2004/2005,33,18,fjelstul:T-068,Crystal Palace,2,0,-21,41,一致
+EPL,2004/2005,33,19,fjelstul:T-076,Norwich City,2,0,-35,42,一致
+EPL,2003/2004,56,5,fjelstul:T-032,Newcastle United,2,0,12,52,一致
+EPL,2003/2004,56,6,fjelstul:T-002,Aston Villa,2,0,4,48,一致
+EPL,2003/2004,53,7,fjelstul:T-090,Charlton Athletic,1,-1,0,51,一致
+EPL,2003/2004,53,8,fjelstul:T-004,Bolton Wanderers,4,1,-8,48,一致
+EPL,2003/2004,45,13,fjelstul:T-078,Portsmouth,3,1,-7,47,一致
+EPL,2003/2004,45,14,fjelstul:T-058,Tottenham Hotspur,3,-1,-10,47,一致
+EPL,2003/2004,33,18,fjelstul:T-036,Leicester City,4,2,-17,48,一致
+EPL,2003/2004,33,19,fjelstul:T-071,Leeds United,6,-2,-39,40,一致
+EPL,2003/2004,33,20,fjelstul:T-012,Wolverhampton Wanderers,7,0,-39,38,一致
+EPL,2002/2003,49,11,fjelstul:T-045,Middlesbrough,1,-1,4,48,一致
+EPL,2002/2003,49,12,fjelstul:T-090,Charlton Athletic,4,1,-11,45,一致
+EPL,2002/2003,48,13,fjelstul:T-015,Birmingham City,4,1,-8,41,一致
+EPL,2002/2003,48,14,fjelstul:T-055,Fulham,1,-1,-9,41,一致
+EPL,2001/2002,50,8,fjelstul:T-002,Aston Villa,2,0,-1,46,一致
+EPL,2001/2002,50,9,fjelstul:T-058,Tottenham Hotspur,2,0,-4,49,一致
+EPL,2001/2002,45,11,fjelstul:T-081,Southampton,4,2,-8,46,一致
+EPL,2001/2002,45,12,fjelstul:T-045,Middlesbrough,1,-2,-12,35,一致
+EPL,2001/2002,44,13,fjelstul:T-055,Fulham,2,0,-8,36,一致
+EPL,2001/2002,44,14,fjelstul:T-090,Charlton Athletic,2,0,-11,38,一致
+EPL,2001/2002,40,16,fjelstul:T-004,Bolton Wanderers,0,-3,-18,44,一致
+EPL,2001/2002,40,17,fjelstul:T-013,Sunderland,6,3,-22,29,一致
+EPL,2000/2001,52,9,fjelstul:T-090,Charlton Athletic,2,0,-7,50,一致
+EPL,2000/2001,52,10,fjelstul:T-081,Southampton,2,0,-8,40,一致
+EPL,2000/2001,42,14,fjelstul:T-045,Middlesbrough,8,3,0,44,一致
+EPL,2000/2001,42,15,fjelstul:T-063,West Ham United,8,0,-5,45,一致
+EPL,2000/2001,42,16,fjelstul:T-007,Everton,9,2,-14,45,一致
+EPL,2000/2001,42,17,fjelstul:T-006,Derby County,6,-5,-22,37,一致
+EPL,2000/2001,34,18,fjelstul:T-021,Manchester City,1,-1,-24,41,一致
+EPL,2000/2001,34,19,fjelstul:T-060,Coventry City,4,1,-27,36,一致
+EPL,1999/2000,58,6,fjelstul:T-002,Aston Villa,1,-1,11,46,一致
+EPL,1999/2000,58,7,fjelstul:T-013,Sunderland,4,1,1,57,一致
+EPL,1999/2000,55,8,fjelstul:T-036,Leicester City,0,-3,0,55,一致
+EPL,1999/2000,55,9,fjelstul:T-063,West Ham United,6,3,-1,52,一致
+EPL,1999/2000,52,11,fjelstul:T-032,Newcastle United,4,1,9,63,一致
+EPL,1999/2000,52,12,fjelstul:T-045,Middlesbrough,1,-1,-6,46,一致
+EPL,1999/2000,44,14,fjelstul:T-060,Coventry City,1,-1,-7,47,一致
+EPL,1999/2000,44,15,fjelstul:T-081,Southampton,4,1,-17,45,一致
+EPL,1998/1999,46,12,fjelstul:T-027,Sheffield Wednesday,2,0,-1,41,一致
+EPL,1998/1999,46,13,fjelstul:T-032,Newcastle United,2,0,-6,48,一致
+EPL,1998/1999,42,15,fjelstul:T-060,Coventry City,3,0,-12,39,一致
+EPL,1998/1999,42,16,fjelstul:T-121,Wimbledon,3,0,-23,40,一致
+EPL,1997/1998,44,13,fjelstul:T-032,Newcastle United,7,-3,-9,35,一致
+EPL,1997/1998,44,14,fjelstul:T-058,Tottenham Hotspur,10,5,-12,44,一致
+EPL,1997/1998,44,15,fjelstul:T-121,Wimbledon,7,-2,-12,34,一致
+EPL,1997/1998,44,16,fjelstul:T-027,Sheffield Wednesday,8,0,-15,52,一致
+EPL,1997/1998,40,17,fjelstul:T-007,Everton,4,1,-15,41,一致
+EPL,1997/1998,40,18,fjelstul:T-004,Bolton Wanderers,1,-1,-20,41,一致
+EPL,1996/1997,68,2,fjelstul:T-032,Newcastle United,4,-1,33,73,一致
+EPL,1996/1997,68,3,fjelstul:T-029,Arsenal,3,-3,30,62,一致
+EPL,1996/1997,68,4,fjelstul:T-030,Liverpool,10,4,25,62,一致
+EPL,1996/1997,46,10,fjelstul:T-058,Tottenham Hotspur,5,-1,-7,44,一致
+EPL,1996/1997,46,11,fjelstul:T-071,Leeds United,3,-1,-10,28,一致
+EPL,1996/1997,46,12,fjelstul:T-006,Derby County,6,2,-13,45,一致
+EPL,1996/1997,42,13,fjelstul:T-003,Blackburn Rovers,7,2,-1,42,一致
+EPL,1996/1997,42,14,fjelstul:T-063,West Ham United,4,-1,-9,39,一致
+EPL,1996/1997,42,15,fjelstul:T-007,Everton,5,-1,-13,44,一致
+EPL,1996/1997,41,16,fjelstul:T-081,Southampton,2,0,-6,50,一致
+EPL,1996/1997,41,17,fjelstul:T-060,Coventry City,2,0,-16,38,一致
+EPL,1995/1996,63,4,fjelstul:T-002,Aston Villa,1,-2,17,52,一致
+EPL,1995/1996,63,5,fjelstul:T-029,Arsenal,4,2,17,49,一致
+EPL,1995/1996,61,6,fjelstul:T-007,Everton,8,4,20,64,一致
+EPL,1995/1996,61,7,fjelstul:T-003,Blackburn Rovers,6,-2,14,61,一致
+EPL,1995/1996,61,8,fjelstul:T-058,Tottenham Hotspur,2,-2,12,50,一致
+EPL,1995/1996,43,12,fjelstul:T-045,Middlesbrough,4,1,-15,35,一致
+EPL,1995/1996,43,13,fjelstul:T-071,Leeds United,1,-1,-17,40,一致
+EPL,1995/1996,38,16,fjelstul:T-060,Coventry City,5,0,-18,42,一致
+EPL,1995/1996,38,17,fjelstul:T-081,Southampton,5,0,-18,34,一致
+EPL,1995/1996,38,18,fjelstul:T-021,Manchester City,5,0,-25,33,一致
+EPL,1994/1995,54,10,fjelstul:T-081,Southampton,3,1,-2,61,一致
+EPL,1994/1995,54,11,fjelstul:T-051,Chelsea,3,-1,-5,50,一致
+EPL,1994/1995,51,12,fjelstul:T-029,Arsenal,1,-2,3,52,一致
+EPL,1994/1995,51,13,fjelstul:T-027,Sheffield Wednesday,4,2,-8,49,一致
+EPL,1994/1995,50,14,fjelstul:T-063,West Ham United,1,-4,-4,44,一致
+EPL,1994/1995,50,15,fjelstul:T-007,Everton,5,-1,-7,44,一致
+EPL,1994/1995,50,16,fjelstul:T-060,Coventry City,10,5,-18,44,一致
+EPL,1993/1994,60,8,fjelstul:T-030,Liverpool,6,3,4,59,一致
+EPL,1993/1994,60,9,fjelstul:T-079,Queens Park Rangers,0,-3,1,62,一致
+EPL,1993/1994,45,15,fjelstul:T-058,Tottenham Hotspur,6,3,-5,54,一致
+EPL,1993/1994,45,16,fjelstul:T-021,Manchester City,0,-3,-11,38,一致
+EPL,1993/1994,43,18,fjelstul:T-081,Southampton,0,-2,-17,49,一致
+EPL,1993/1994,43,19,fjelstul:T-112,Ipswich Town,6,2,-23,35,一致
+EPL,1992/1993,59,6,fjelstul:T-030,Liverpool,7,3,7,62,一致
+EPL,1992/1993,59,7,fjelstul:T-027,Sheffield Wednesday,7,3,4,55,一致
+EPL,1992/1993,59,8,fjelstul:T-058,Tottenham Hotspur,3,-6,-6,60,一致
+EPL,1992/1993,56,10,fjelstul:T-029,Arsenal,3,0,2,40,一致
+EPL,1992/1993,56,11,fjelstul:T-051,Chelsea,3,0,-3,51,一致
+EPL,1992/1993,52,14,fjelstul:T-026,Sheffield United,8,5,1,54,一致
+EPL,1992/1993,52,15,fjelstul:T-060,Coventry City,3,-2,-5,52,一致
+EPL,1992/1993,52,16,fjelstul:T-112,Ipswich Town,3,-3,-5,50,一致
+EPL,1992/1993,49,19,fjelstul:T-056,Oldham Athletic,2,0,-11,63,一致
+EPL,1992/1993,49,20,fjelstul:T-068,Crystal Palace,2,0,-13,48,一致
+ESP,2017/2018,51,9,wyscout:701,Eibar,6,6,-6,44,一致
+ESP,2017/2018,51,10,wyscout:756,Girona,0,-6,-9,50,一致
+ESP,2017/2018,49,11,wyscout:691,Espanyol,8,2,-6,36,一致
+ESP,2017/2018,49,12,wyscout:687,Real Sociedad,4,-1,7,66,一致
+ESP,2017/2018,49,13,wyscout:692,Celta de Vigo,4,-1,-1,59,一致
+ESP,2017/2018,43,16,wyscout:678,Athletic Club,3,1,-8,41,一致
+ESP,2017/2018,43,17,wyscout:712,Leganés,3,-1,-17,34,一致
+ITA,2017/2018,72,4,wyscout:3161,Internazionale,4,1,36,66,一致
+ITA,2017/2018,72,5,wyscout:3162,Lazio,1,-1,40,89,一致
+ITA,2017/2018,54,9,wyscout:3185,Torino,2,0,8,54,一致
+ITA,2017/2018,54,10,wyscout:3164,Sampdoria,2,0,-4,56,一致
+ITA,2017/2018,40,13,wyscout:3165,Chievo,4,1,-23,36,一致
+ITA,2017/2018,40,14,wyscout:3163,Udinese,1,-1,-15,48,一致
+ITA,2017/2018,39,15,wyscout:3166,Bologna,2,0,-12,40,一致
+ITA,2017/2018,39,16,wyscout:3173,Cagliari,2,0,-28,33,一致
+GER,2017/2018,55,3,wyscout:2482,Hoffenheim,4,-2,18,66,一致
+GER,2017/2018,55,4,wyscout:2447,Borussia Dortmund,7,3,17,64,一致
+GER,2017/2018,55,5,wyscout:2446,Bayer Leverkusen,5,-1,14,58,一致
+GER,2017/2018,36,14,wyscout:2460,Mainz 05,3,1,-14,38,一致
+GER,2017/2018,36,15,wyscout:2453,Freiburg,3,-1,-24,32,一致
+FRA,2017/2018,55,6,wyscout:3772,Bordeaux,6,5,5,53,一致
+FRA,2017/2018,55,7,wyscout:3782,Saint-Étienne,0,-5,-3,47,一致
+FRA,2017/2018,38,15,wyscout:3779,Strasbourg,4,0,-23,44,一致
+FRA,2017/2018,38,16,wyscout:3783,Caen,7,3,-25,27,一致
+FRA,2017/2018,38,17,wyscout:3776,Lille,6,-3,-26,41,一致

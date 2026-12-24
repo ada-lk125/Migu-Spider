@@ -1,0 +1,32 @@
+﻿来源,查询字段,链接,审计范围与采用条件,快照目录,访问日期
+Lega Serie A,历史荣誉与当前赛事档案,https://www.legaseriea.it/serie-a/albo,官方，核对赛事身份、冠军与行政裁定,赛历与官方/league.html,2026-12-09
+FIGC,战时赛事和联赛裁决,https://www.figc.it/it/federazione/news/caso-conversano-punto-di-partenza-la-ricostruzione-storica-degli-eventi-jlmlset6,官方，战时赛事与过渡赛季分开,赛历与官方/figc.html,2026-12-09
+RSSSF,历史赛历、比赛及终表,https://www.rsssf.org/tablesi/italchamp.html,逐季核查，部分现代赛果由其他来源补齐,来源原始/historical/,2026-12-09
+Football-Data,近现代逐场比分,https://www.football-data.co.uk/italym.php,用于逐场对照，赛果冲突按裁决核对,来源原始/historical/,2026-12-09
+Zafronix,部分历史赛季第二套赛程及比分,https://api.zafronix.com/seriea-explorer/matches/?year=,上游独立性未知，作为补证,来源原始/zaf/,2026-12-09
+11footy,固定版本赛果、比赛及技术统计,https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10,逐场核赛程、比分和姓名，发布所列许可 CC BY-NC 4.0,球员/11footy逐场/,2026-12-09
+Opta/Pannadata,球员逐场助攻、射正、关键传球及门将扑救,https://github.com/peteowen1/pannadata/releases/tag/opta-latest,逐场比分、出场、归属和字段完整性通过后采用,球员/Opta逐场/,2026-12-09
+Understat,赛季射门、出场、进球、助攻及关键传球,https://understat.com/league/Serie_A,整季覆盖闸门及供应商内逐场复算；不同转存按同源计,技术/Understat/,2026-12-09
+StatMuse,逐季球员、球队技术数据及出场,https://www.statmuse.com/fc,专业数据站，来源方法与原表在逐人及球队证据中,球员/StatMuse/,2026-12-09
+球员职业档案,出场赛季、出生信息、转会和历史进球,https://www.rsssf.org/players/players.html,逐人以生涯表、专业记录和球队档案补核,球员/逐季/,2026-12-09
+FBref,技术数据候选,https://fbref.com/en/comps/11/Serie-A-Stats,只将查到的职业生涯、当季记录作为旁证；未取得可审计整季技术榜,,2026-12-09
+Sofascore,技术数据候选,https://www.sofascore.com/football/tournament/italy/serie-a/23,赛季及部分赛事页面有统计，未取得可审计完整分页,,2026-12-09
+WhoScored,技术数据候选,https://www.whoscored.com/Regions/108/Tournaments/5/Italy-Serie-A,未取得适用的完整历史快照,,2026-12-09
+Transfermarkt,技术数据候选,https://www.transfermarkt.com/serie-a/startseite/wettbewerb/IT1,生涯和参赛旁证，未采用未确认口径的助攻排行,,2026-12-09
+国际米兰官方球员档案,梅阿查、维埃里及米利托联赛逐季出场和进球,https://www.inter.it/it/archivio_giocatore/G0404,按国内联赛栏，修正整季数值,补查/,2026-12-09
+Opta Analyst,C 罗、卡瓦尼联赛逐季出场、进球和助攻,https://theanalyst.com/players/13574/cristiano-ronaldo/career,完整赛季字段对照，早期零值留待核,补查/,2026-12-09
+BDFutbol,各历史意甲射手前序和参赛范围,https://www.bdfutbol.com/en/t/trgppita.html,校对前序及同分。不同口径或无法确认的赛季保留旧值,补查/,2026-12-09
+Historical Lineups,早期历史射手前序,https://www.historical-lineups.com/wp-content/uploads/2022/11/Top-Scorers-Italy-1923-2022-2.pdf,保存可复查榜单摘录和可核名次,补查/,2026-12-09
+桑普多利亚官方赛季报告,2019/20 球员射正及扑救,https://www.sampdoria.it/wp-content/uploads/2020/08/2019-20_Sampdoria.pdf,Opta 赛季终值与逐季交付互校,补查/,2026-12-09
+StatsCrew,布冯出场、被射正及扑救,https://www.statscrew.com/worldfootball/stats/p-buffogia001,按完整出场比对，部分年代差异仍待核,补查/,2026-12-09
+尤文图斯官方历史回顾,皮尔洛意甲整季助攻,https://www.juventus.com/it/news/articoli/le6end-sei-anni-di-record,2011/12 13 次助攻,补查/,2026-12-09
+历史关键传球二次检索,C 罗 2020/21 关键传球,https://www.messivsronaldo.app/club-stats/2020-2021/,站方标明部分比赛缺数据，其他候选的 KP 仅有 22 场覆盖，维持未取得整季值,补查/,2026-12-09
+FotMob / myKhel,2025/26 控球率、普通拦截和普通解围,https://www.fotmob.com/it/leagues/55/stats/season/27044/teams/possession_percentage_team/team/10171/como,逐队以整季进失球核范围，保留两站可对照值及链接,补查/,2026-12-09
+RSSSF 历史档案、意大利附加赛索引,历史附加赛比分与赛后归属,https://it.wikipedia.org/wiki/Incontri_di_spareggio_del_campionato_italiano_di_calcio,比赛独立记录，未混入三张正式表常规统计,全量复核/,2026-12-09
+意甲联赛官方裁决通报,2000/01 保级次回合日期和比分,https://img.legaseriea.it/vimages/16fdc31fc7ddc24f/cu506__comunicato_506_del_26_giugno_2001.pdf#page=1,官方核定次回合时间为 2001-06-24,全量复核/,2026-12-09
+RSSSF、罗马官方和桑普多利亚官方,托蒂联赛出场、延期比赛前段和续赛,https://rsssf.org/players/tottidata.html,更正 24 场，射正证据覆盖 23 场,全量复核/,2026-12-09
+FBref 罗马整季统计,托蒂 2008/09 进球及助攻,https://fbref.com/en/squads/cf74a709/2008-2009/Roma-Stats,按完整 24 场采用 13 球、4 助攻,全量复核/,2026-12-09
+Opta/Pannadata 完整榜,C 罗 2018/19 助攻名次,https://github.com/peteowen1/pannadata/releases/tag/opta-latest,同一整季前序与并列数据重新计算第5,全量复核/,2026-12-09
+《团结报》、国米官方与 RSSSF,普拉蒂尼1982/83进球裁定,https://archivio.unita.news/assets/derived/1983/05/19/issue_full.pdf#page=20,核对意甲正式裁定，扣除两粒取消的进球，逐场复算16球及第1名。,全量复核/普拉蒂尼1982-1983正式进球与名次.json,2026-12-09
+RSSSF,历季射手王、并列与最高值,https://www.rsssf.org/tablesi/italtops.html,1945/46仅公布决赛阶段射手王，94个常规赛季的最高值可直接用于对照。,全量复核/RSSSF历季射手王提取.psv,2026-12-09
+俱乐部及历史专业档案,历史个人进球差异,https://www.inter.it/it/archivio_giocatore/G0404,采用俱乐部、同时期年鉴及逐球档案，保留四条已能验证的现有个人进球数。,全量复核/历史个人进球差异裁定.json,2026-12-09

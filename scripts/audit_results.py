@@ -194,7 +194,7 @@ def write_review(path, folder, results, teams, samples, receipts):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--delivery", type=Path, default=ROOT / "当前交付")
+    parser.add_argument("--delivery", type=Path, default=ROOT / "英超" / "审核资料")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     report = audit_results(args.delivery)

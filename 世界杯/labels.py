@@ -92,7 +92,7 @@ def old_labels():
         if r['birth_date']:
             identities[norm(r['player']),r['birth_date'][:10]].add(f"opta:{r['player_id']}")
     labels={}
-    for r in csv_read(ROOT.parent/'当前交付/球员统计榜.csv'):
+    for r in csv_read(ROOT.parent/'英超/球员统计榜.csv'):
         typ=r.get('名称映射状态','')
         if typ in ('官方中文译名','公开中文译名') and r.get('球员中文名') and r.get('名称映射证据'):
             labels[r['球员编号']]=(r['球员中文名'],r.get('球员别名',''),typ,r['名称映射证据'])

@@ -185,7 +185,7 @@ def review_candidate(candidate, parent):
         manifest["batch"] = batch
         manifest["reviewed_source_batch"] = source_batch
         manifest["reviewed_at"] = now().isoformat()
-        manifest["inputs"][Path(__file__).name] = digest(Path(__file__))
+        manifest["inputs"][str(Path(__file__).resolve().relative_to(ROOT))] = digest(Path(__file__))
         for observed in sorted((ROOT / ".cache" / "复核").iterdir()):
             manifest["inputs"][str(observed.relative_to(ROOT))] = digest(observed)
         write_csv(work / "逐场赛果复核汇总.csv", list(match_checks[0]), match_checks)
@@ -210,7 +210,7 @@ def review_candidate(candidate, parent):
 
 
 def prepare_baseline(work):
-    command = [sys.executable, str(ROOT / "backfill.py"), "--offline", "--output-dir", str(work)]
+    command = [sys.executable, str(Path(__file__).with_name("backfill.py")), "--offline", "--output-dir", str(work)]
     result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True)
     if result.returncode:
         raise RuntimeError(f"Base collection failed: {result.stderr.strip()}")

@@ -977,9 +977,9 @@ def main():
     parser.add_argument("--review", action="store_true")
     args = parser.parse_args()
     if not args.worldcup and (re.search(r'CBA|中国男子篮球职业联赛',args.question,re.I) or (not re.search('NBA|世界杯|中超|法甲|英超|西甲|德甲|意甲',args.question,re.I) and re.search('朱芳雨|易建联|郭艾伦|王治郅|马布里|周琦|广东队|辽宁队|Stephon Marbury',args.question,re.I))):
-        result=cba_answer(args.question,args.delivery or Path(__file__).resolve().parent/'CBA'/'当前交付')
+        result=cba_answer(args.question,args.delivery or ROOT/'CBA'/'当前交付')
     elif re.search(r'NBA|姚明|库里|科比|勒布朗|迈克尔·乔丹|约基奇|字母哥|东契奇|金州勇士|洛杉矶湖人',args.question,re.I) and not args.worldcup:
-        result=nba_answer(args.question,args.delivery or Path(__file__).resolve().parent/'NBA'/'当前交付')
+        result=nba_answer(args.question,args.delivery or ROOT/'NBA'/'当前交付')
     elif re.search(r'中超|Chinese Super League|\bCSL\b|山东鲁能|山东泰山|艾克森|埃尔克森', args.question, re.I) and not args.worldcup:
         import historical_csl
         result = historical_csl.answer(args.question,args.delivery or historical_csl.OUT/'当前交付')

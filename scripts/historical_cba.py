@@ -1,7 +1,7 @@
 import re,requests,time,os,sys,csv,collections,hashlib,json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-root=Path(__file__).resolve().parent
+from sources import ROOT as root
 os.chdir(root/'.cache/cba')
 url='https://cba.sports.sina.com.cn/cba/'
 years=dict(enumerate('1 2 9 44 56 69 83 107 136 158 171 180 189 198 205 206 210 211 212 215 216 217'.split(),2005))
@@ -844,7 +844,6 @@ with ThreadPoolExecutor(12) as workers:snapshots=list(workers.map(snap,sorted(so
 save('来源与快照','缓存键 URL 北京时间 字节 SHA256 状态',snapshots)
 from basketball_sources import add_urls
 add_urls(root,'CBA')
-sys.path.insert(0,str(root))
 import query
 tests=[]
 for q,expected in [('姚明在CBA生涯一共得到多少分',3161),('易建联的CBA生涯总得分是多少',12781),('王治郅的CBA生涯场均得分是多少',22.478),('郭艾伦2022-23赛季场均得分',17),('周琦2023-24赛季场均篮板',11.6786),('马布里在CBA一共得到多少分',7001),('朱芳雨职业生涯命中了多少个三分球',1607),('广东队获得过多少次CBA总冠军',11),('辽宁队2023-24赛季常规赛赢了多少场',43),('2023-24赛季CBA得分王是谁','高登'),('2023-24赛季CBA总得分排名前十的球员有哪些',1496),('2023-24赛季CBA三分命中数排名前十的球员有哪些',178),('2023-24赛季CBA总决赛球员得分情况如何',105),('CBA历史单场最高得分是多少','82'),('Yao Ming在CBA生涯总得分',3161),('Stephon Marbury在CBA生涯总得分',7001),('广东东莞银行获得多少次CBA冠军',11)]:
@@ -936,7 +935,7 @@ def describe():
 
 关键缺项表有 {gc['待核验']} 项待核验、{gc['未取得']} 项未取得，按字段计，另有 {len(extra_missing)} 类整体缺项。差异明细 {len(delta)} 条，跨站比分冲突 {cc['来源冲突']} 场，球员逐场对照差异 {sum(r[15]=='来源冲突' for r in pa)} 条，各口径有重合。补采数量详见补采及新增核验记录。中文及双语查询通过 {sum(r[4] for r in tests)}/{len(tests)}，只校验预期首值及指定榜单长度，不等于全榜独立核验。
 
-在项目根运行 .cache/nba/v/bin/python historical_cba.py 从 .cache/cba 快照重建。依赖 requests 和 pypinyin。官网为浏览器页面渲染提取，按索引 URL 的赛季参数识别，页面默认下拉标题不作为赛季。缓存键 players、tot1、tot2、standing 分别指球员、球队、对手、排名，后缀 1 和 2 分别为常规赛和季后赛。logP、logT 为个人和球队日志，bio 为主页，g、b、u 为新浪赛程、技术表、个人页。新闻补证在对应审核表中直接列网址。投篮缺失不影响有独立加总依据的得分。未出场球员的官方零值只在累计表保留，不计算其场均。保留原缓存，清空后单靠主脚本无法重新获取官网全部渲染页。
+在项目根运行 .cache/nba/v/bin/python scripts/historical_cba.py 从 .cache/cba 快照重建。依赖 requests 和 pypinyin。官网为浏览器页面渲染提取，按索引 URL 的赛季参数识别，页面默认下拉标题不作为赛季。缓存键 players、tot1、tot2、standing 分别指球员、球队、对手、排名，后缀 1 和 2 分别为常规赛和季后赛。logP、logT 为个人和球队日志，bio 为主页，g、b、u 为新浪赛程、技术表、个人页。新闻补证在对应审核表中直接列网址。投篮缺失不影响有独立加总依据的得分。未出场球员的官方零值只在累计表保留，不计算其场均。保留原缓存，清空后单靠主脚本无法重新获取官网全部渲染页。
 """
 (F/'CBA验收报告.md').write_text(describe(),encoding='utf8')
 def signature(f):

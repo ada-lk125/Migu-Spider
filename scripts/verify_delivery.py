@@ -912,7 +912,7 @@ def report_worldcup(folder, audit, s):
         f"发现 {s['ambiguous_aliases']} 个关联多个编号的中文名或别名，查询按届次、国家队和候选消歧。"
         "中文名填充率和中文问句测试通过率限于这批数据和已执行用例，音译译名和历史称谓仍有逐名复核空间。",'',
         '查询测试覆盖凯恩及简称、库尔图瓦、世界杯金靴、历史国家队、罗纳尔多同名、比分和点球大战、1962 六名并列射手、'
-        f'1950 决赛组、1982 第二阶段、1994 小组积分、未举办和技术指标缺失。可在「爬取数据」根目录通过 {mark}python3 query.py "2018年世界杯射手榜前1"{mark} 复跑。','',
+        f'1950 决赛组、1982 第二阶段、1994 小组积分、未举办和技术指标缺失。可在仓库根目录通过 {mark}python3 scripts/query.py "2018年世界杯射手榜前1"{mark} 复跑。','',
         "2022 和 2026 届本轮仅运行本地历史查询的范围提示测试。"
         "咪咕内部编号无实证，交付采用带来源命名空间的项目编号，并附可证的 FIFA 球员编号。",'',
         '## 留档与复现','',
@@ -924,7 +924,7 @@ def report_worldcup(folder, audit, s):
         "对照数据为定义一致或可讨论的参考时，均标明采用来源、数值差异和范围。",'',
         f"审核资料单独保存逐场赛果、逐球、点球大战、事件编号、奖项、实体对照、210 项覆盖、差异与 {s['raw_files']} 个原始快照的 SHA-256。"
         f"《集成来源差异.csv》含 {s['diff']} 条取数或口径更正，包含同源复算和官网对照的不同结果。"
-        f"在「爬取数据」根目录运行 {mark}python3 世界杯/build.py{mark} 可从现存缓存复算。FIFA PDF 抽取和开放源采集脚本也在项目目录内。",'',
+        f"在仓库根目录运行 {mark}python3 世界杯/build.py{mark} 可从现存缓存复算。FIFA PDF 抽取和开放源采集脚本也在项目目录内。",'',
         'Fjelstul World Cup Database（Joshua C. Fjelstul）部分衍生数据使用 CC BY-SA 4.0。StatsBomb Open Data 的使用与署名依其公开条款。'
         f" [Fjelstul 数据库](https://github.com/jfjelstul/worldcup)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)、"
         f"[StatsBomb Open Data]({SB})",'',

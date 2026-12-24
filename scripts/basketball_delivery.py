@@ -5,7 +5,7 @@ from itertools import groupby
 import csv,json,hashlib,re,shutil,os
 from decimal import Decimal,ROUND_HALF_UP
 
-root=Path(__file__).resolve().parent
+from sources import ROOT as root
 work=root/'.cache/篮球整改'
 live=work/'live'
 reg='常规赛'

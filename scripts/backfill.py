@@ -15,7 +15,7 @@ from metrics import (
     CHINESE, DEFENCE_METRICS, WYSCOUT, defence_2018, footystats_2018, metric_row,
     other_league_standings, ranking, wyscout_2017,
 )
-from sources import digest, EVIDENCE, write_csv, CACHE, ROOT, SourceError, Sources, now
+from sources import SCRIPTS, digest, EVIDENCE, write_csv, CACHE, ROOT, SourceError, Sources, now
 from standings import OPENFOOTBALL, STANDING_FIELDS, STANDING_SOURCE, epl_inputs, reconcile_epl, season_name
 
 PASSED = "已通过"
@@ -247,7 +247,7 @@ def deliver(audit, sources, parent, batch, selected):
             "eligibility": "local_validation_only", "production_imported": False,
             "inputs": {
                 str(path.relative_to(ROOT)): digest(path)
-                for path in sorted([*ROOT.glob("*.py"), *((EVIDENCE).glob("*.csv"))])
+                for path in sorted([*SCRIPTS.glob("*.py"), *((EVIDENCE).glob("*.csv"))])
             },
             "outputs": {path.name: digest(path) for path in sorted(staging.iterdir())},
         }

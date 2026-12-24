@@ -8,6 +8,7 @@ import hashlib
 import io
 import json
 import os
+import sys
 import tempfile
 import time
 import urllib.error
@@ -18,9 +19,13 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parent
+SCRIPTS = Path(__file__).resolve().parent
+ROOT = SCRIPTS.parent
+# Standalone commands also import the World Cup modules from the repository root.
+if str(ROOT) not in sys.path:
+    sys.path.append(str(ROOT))
 CACHE = ROOT / ".cache"
-EVIDENCE = ROOT / "审核资料" / "核验证据"
+EVIDENCE = ROOT / "英超" / "审核资料" / "核验证据"
 FJELSTUL_REV = "ff3c37698065476e1852243685da6b756a580b9f"
 OPENFOOTBALL_REV = "52b7e5f5f37b28db72dba1fdc8dbec1adae4c8d0"
 GITHUB = "https://raw.githubusercontent.com"

@@ -4,7 +4,7 @@ import csv,json,hashlib,subprocess,datetime,re,os,tempfile,zipfile,gzip
 from collections import Counter,defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
-ROOT=Path(__file__).resolve().parent
+from sources import ROOT
 CACHE=ROOT/'.cache/csl/raw'
 OUT=ROOT/'中超'
 YEARS=range(2004,2027)
@@ -1389,11 +1389,11 @@ def report(c,a,rows,goals,qa,possible,review,seasons,counts,balance,pending,diff
 新增 historical_csl.py，修改 historical_delivery.py、verify_delivery.py、query.py，复用 sources.digest、delivery_layout 发布锁及失败回滚、法甲表头。项目根目录执行以下命令。
 
 ```sh
-python3 historical_delivery.py --csl
-python3 historical_delivery.py --csl --check-only
-python3 verify_delivery.py --csl
-python3 historical_delivery.py --csl --replay
-python3 query.py "2018年中超武磊进了多少球？"
+python3 scripts/historical_delivery.py --csl
+python3 scripts/historical_delivery.py --csl --check-only
+python3 scripts/verify_delivery.py --csl
+python3 scripts/historical_delivery.py --csl --replay
+python3 scripts/query.py "2018年中超武磊进了多少球？"
 ```
 
 离线复算使用本批 ZIP、快照索引与本项目法甲列头。保留缓存，--retry 可重试本机失败清单。仅对照现有交付，未向生产发布。

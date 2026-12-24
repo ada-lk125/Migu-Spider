@@ -1,10 +1,10 @@
 """NBA replay from pinned snapshots. Run from project root with .cache/nba/v/bin/python."""
-import csv, os, sys, json, re, hashlib, shutil, zipfile, datetime, collections, unicodedata
+import csv, os, json, re, hashlib, shutil, zipfile, datetime, collections, unicodedata
 from pathlib import Path
 import duckdb
 from bs4 import BeautifulSoup
 from name_transliteration import Transliterator, simplify
-root=Path(__file__).resolve().parent
+from sources import ROOT as root
 os.chdir(root/'.cache/nba')
 A=root/'NBA/审核资料'
 F=root/'NBA/当前交付'
@@ -591,8 +591,34 @@ for kind in ('球员','球队'):
  print(rows(f"select count(*) from done where kind='{kind}'"))
 from basketball_sources import add_urls
 add_urls(root,'NBA')
-import subprocess
-subprocess.run([sys.executable,'-c',"import sys,csv,json\nfrom pathlib import Path\nfrom query import nba_answer\nfolder=Path('NBA/当前交付')\nwith open('NBA/审核资料/中文问句实测.csv','w',encoding='utf-8-sig') as f:\n w=csv.writer(f);w.writerow(('问句','返回','断言'))\n for q,e in [('NBA 2015-16赛季库里常规赛三分命中多少个？',402),('NBA 2015-16赛季勇士赢了几场？',73),('NBA 2005-06科比场均得分',35.4),('NBA 姚明常规赛生涯得分',9247),('NBA 2008-09赛季姚明总篮板',761),('NBA 乔丹几次得分王',10),('NBA 2019-20湖人季后赛胜场',16),('NBA 2019-20总冠军','洛杉矶湖人'),('NBA 2026-27赛季得分王',None),('NBA 2015-16 Stephen Curry 季后赛三分命中',80),('NBA 2023-24常规赛总得分前十',10),('NBA 2008-09 姚明季后赛篮板',98)]:\n  a=nba_answer(q,folder);r=a['记录'];v=(len(r) if '前十' in q else list(r[0].values())[-1] if isinstance(r[0],dict) else r[0]) if r else None\n  print(q,v,e);w.writerow((q,json.dumps(a,ensure_ascii=False),'通过' if v==e else '失败'))\n"],cwd=root,check=True)
+from query import nba_answer
+
+questions = [
+    ('NBA 2015-16赛季库里常规赛三分命中多少个？', 402),
+    ('NBA 2015-16赛季勇士赢了几场？', 73),
+    ('NBA 2005-06科比场均得分', 35.4),
+    ('NBA 姚明常规赛生涯得分', 9247),
+    ('NBA 2008-09赛季姚明总篮板', 761),
+    ('NBA 乔丹几次得分王', 10),
+    ('NBA 2019-20湖人季后赛胜场', 16),
+    ('NBA 2019-20总冠军', '洛杉矶湖人'),
+    ('NBA 2026-27赛季得分王', None),
+    ('NBA 2015-16 Stephen Curry 季后赛三分命中', 80),
+    ('NBA 2023-24常规赛总得分前十', 10),
+    ('NBA 2008-09 姚明季后赛篮板', 98),
+]
+with (A/'中文问句实测.csv').open('w', encoding='utf-8-sig', newline='') as stream:
+    writer = csv.writer(stream)
+    writer.writerow(('问句', '返回', '断言'))
+    for question, expected in questions:
+        answer = nba_answer(question, F)
+        rows = answer['记录']
+        value = rows[0] if rows else None
+        if isinstance(value, dict):
+            value = next(reversed(value.values()))
+        if '前十' in question:
+            value = len(rows)
+        writer.writerow((question, json.dumps(answer, ensure_ascii=False), '通过' if value == expected else '失败'))
 assert len([r for r in read(A/'中文问句实测.csv') if r['断言']=='通过'])==12
 manifest=A/'批次清单.json'
 files=[p for p in (A.parent).rglob('*') if p.is_file() and p!=manifest and p.name!='.DS_Store']

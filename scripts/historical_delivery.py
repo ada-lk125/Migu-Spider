@@ -1438,7 +1438,7 @@ def spanish_report(teacher,coverage,standings,clubs,players,matches,focus,labels
         '## 复核文件', '',
         '- [覆盖矩阵](../审核资料/覆盖矩阵.csv) · [完全未取得](../审核资料/完全未取得的项目.csv) · [来源取数](../审核资料/来源取数记录.csv)',
         '- [积分与比分复算](../审核资料/积分和比分复算.csv) · [同分名次](../审核资料/同分名次复核.csv) · [重点球员](../审核资料/重点球员三轮核验.csv) · [中文问句](../审核资料/中文问句实测.csv) · [2017/2018 原始样板比对](../审核资料/旧西甲样板比对.csv)',
-        '', '从项目根目录运行 `python3 historical_delivery.py --laliga --check-only` 复算，运行 `python3 verify_delivery.py --laliga` 校验已发布文件，运行 `python3 query.py "2018/19 西甲武磊进球"` 查询。',
+        '', '从项目根目录运行 `python3 scripts/historical_delivery.py --laliga --check-only` 复算，运行 `python3 scripts/verify_delivery.py --laliga` 校验已发布文件，运行 `python3 scripts/query.py "2018/19 西甲武磊进球"` 查询。',
         '',
         '## 可发给老师的汇报', '',
         f"老师，西甲已按全范围核查 95 个正式赛季并独立整理成三张表。本轮核查 {len(played):,} 场实赛，"
@@ -1576,9 +1576,9 @@ def italian_intake_report(teacher, audit, totals, tests):
         '数据使用中文列名和 UTF-8 BOM。球队、球员保留中文名、原文、别名和项目稳定编号。'
         f'名单译名分类为 {"、".join(f"{label} {count} 人" for label,count in sorted(by_name.items()))}，'
         '咪咕内部 ID 等待内部对照。',
-        '- 在项目根目录运行 `python3 query.py "2018/19 C罗意甲进了多少球"`。'
-        '运行 `python3 historical_delivery.py --serie-a --check-only` 可从审核留档重新生成并验收。'
-        '运行 `python3 verify_delivery.py --serie-a` 重开正式文件，核查哈希、比分复算及查询。',
+        '- 在项目根目录运行 `python3 scripts/query.py "2018/19 C罗意甲进了多少球"`。'
+        '运行 `python3 scripts/historical_delivery.py --serie-a --check-only` 可从审核留档重新生成并验收。'
+        '运行 `python3 scripts/verify_delivery.py --serie-a` 重开正式文件，核查哈希、比分复算及查询。',
         f'- 实际执行 {len(tests)} 个中文查询断言，全部通过，覆盖已发布的全部个人整季统计值，'
         '以及冠军裁定、零进球、同名、转会、缺项、名单外与越界。结果为本地查询实测。',
         '- 审核资料含固定名单、逐人逐季复核、覆盖矩阵、逐场赛果、更正与差异、原始来源快照和批次哈希。'
@@ -1653,9 +1653,9 @@ def german_intake_report(teacher, audit, totals, tests):
     lines += [
         '', '## 中文查询与验收', '',
         f'- 本地实际执行 {len(tests):,} 项查询，全部通过。包含每条发布的球员整季进球、球队统计、并列范围和缺失状态。',
-        '- 在根目录运行 `python3 query.py "1971/72 德甲盖德·穆勒进球"` 可验证球员整季进球及名次。'
-        '运行 `python3 verify_delivery.py --bundesliga` 可重开正式文件并核验。'
-        '运行 `python3 historical_delivery.py --bundesliga --check-only` 可从留档重新生成和验收。', '',
+        '- 在根目录运行 `python3 scripts/query.py "1971/72 德甲盖德·穆勒进球"` 可验证球员整季进球及名次。'
+        '运行 `python3 scripts/verify_delivery.py --bundesliga` 可重开正式文件并核验。'
+        '运行 `python3 scripts/historical_delivery.py --bundesliga --check-only` 可从留档重新生成和验收。', '',
         '## 可直接发给老师', '',
         f'老师，德甲 {totals["seasons"]} 个赛季的积分和球队进球榜已逐场复算。'
         f'重点 50 位球员的整季进球已核实 {len(goals)}/{goal_target} 条，其中 {goal_ranks} 条核实了全联赛名次。'
@@ -1844,8 +1844,8 @@ def french_intake_report(teacher, audit, totals, tests):
         '资料暂缺的译名按原文补录，咪咕内部编号等待业务侧匹配。',
         f'- 运行了 {len(tests):,} 个中文查询检查并通过。覆盖每条可查询的正式整季球员与球队进球记录、'
         '历史赛制、转会、零进球、并列第一、名单外球员及缺指标。',
-        '- 在项目根目录运行 `python3 verify_delivery.py --ligue1` 可重新打开文件并核验。'
-        '运行 `python3 historical_delivery.py --ligue1 --check-only` 可从审核归档重建三张榜。',
+        '- 在项目根目录运行 `python3 scripts/verify_delivery.py --ligue1` 可重新打开文件并核验。'
+        '运行 `python3 scripts/historical_delivery.py --ligue1 --check-only` 可从审核归档重建三张榜。',
         '', '## 可直接发给老师', '',
         f'老师，法甲 {totals["seasons"]} 个正式赛季已完成核查。50 位常问球员的整季联赛进球已核实 '
         f'{len(accepted)}/{len(goals)} 条，{goal_ranks} 条有已核实的全联赛名次。'

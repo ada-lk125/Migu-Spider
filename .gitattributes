@@ -1,8 +1,8 @@
-爬取数据/NBA/审核资料/来源快照/PlayByPlay.parquet filter=lfs diff=lfs merge=lfs -text
-爬取数据/NBA/审核资料/来源快照/all.zip filter=lfs diff=lfs merge=lfs -text
-爬取数据/NBA/当前交付/NBA球员统计榜.csv filter=lfs diff=lfs merge=lfs -text
-爬取数据/法甲/审核资料/法甲入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
-爬取数据/中超/审核资料/中超入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
-爬取数据/中超/当前交付/中超球员统计榜.csv filter=lfs diff=lfs merge=lfs -text
-爬取数据/西甲/审核资料/西甲入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
-爬取数据/西甲/审核资料/原始来源与快照.zip filter=lfs diff=lfs merge=lfs -text
+NBA/审核资料/来源快照/PlayByPlay.parquet filter=lfs diff=lfs merge=lfs -text
+NBA/审核资料/来源快照/all.zip filter=lfs diff=lfs merge=lfs -text
+NBA/当前交付/NBA球员统计榜.csv filter=lfs diff=lfs merge=lfs -text
+法甲/审核资料/法甲入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
+中超/审核资料/中超入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
+中超/当前交付/中超球员统计榜.csv filter=lfs diff=lfs merge=lfs -text
+西甲/审核资料/西甲入库来源快照.zip filter=lfs diff=lfs merge=lfs -text
+西甲/审核资料/原始来源与快照.zip filter=lfs diff=lfs merge=lfs -text

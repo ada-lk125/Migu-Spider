@@ -8,7 +8,7 @@ import argparse
 import sys
 
 if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from delivery_layout import publication_lock, replace_delivery_views, verify_files
 from metrics import competition_ranks

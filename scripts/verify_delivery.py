@@ -392,7 +392,6 @@ def validate_worldcup(folder, audit, matches, coverage, standing, players, teams
     for r in players:
         labels[r['球员编号']].add(r['球员中文名'])
     assert all(len(x)==1 for x in labels.values())
-    write_compact_csv(audit/'交付数据SHA256.csv',checks_files)
     c=Cup(folder,audit)
     queries=worldcup_query_tests(c,csv_rows(audit/'重点球员三轮核验.csv'))
     write_compact_csv(audit/'中文问句实测.csv',queries)
